@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Upshur County — Unmapped Historical Markers</name>
-  <description>THC markers in Upshur County without an HMDB id (isMissing excluded). 28 with THC coords; 0 geocoded from address; 17 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Upshur County without an HMDB id (isMissing excluded). 27 with THC coords; 0 geocoded from address; 17 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -97,12 +97,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[1 mi. E of courthouse on SH 154<br/><br/><b>Address:</b> Gilmer<br/><br/><b>Marker Text:</b> - -]]></description>
     <Point><coordinates>-94.9281051806063,32.7274859535548,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Murry Institute</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Ore City Cemetery, N. Wisteria St. off E. Main (FM 450)<br/><br/><b>Address:</b> Ore City<br/><br/><b>Marker Text:</b> In community called Murry League, for original land grantee. First school in Upshur County (1853-61). Founded by Tennesseans, Rev. Joshua Clark and Wm. L. Coppedge. Coeducational boarding school. Famous for excellence. Taught engineering, higher mathematics, Greek, Latin, along with common subjects. Was closed during Civil War.]]></description>
-    <Point><coordinates>-94.7071944572055,32.8021088906906,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Parson McClelland School</name>

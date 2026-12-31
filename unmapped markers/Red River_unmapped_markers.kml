@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Red River County — Unmapped Historical Markers</name>
-  <description>THC markers in Red River County without an HMDB id (isMissing excluded). 13 with THC coords; 0 geocoded from address; 0 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Red River County without an HMDB id (isMissing excluded). 9 with THC coords; 0 geocoded from address; 0 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -14,12 +14,6 @@
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/orange-dot.png</href></Icon>
     </IconStyle>
   </Style>
-  <Placemark>
-    <name>Andrew Thompson House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 706 N. Walnut St., Clarksville<br/><br/><b>Marker Text:</b> This Gothic revival home was built in 1874 for the family of Andrew Thompson. It was constructed by W. Otto Glossnop, a German cabinetmaker who came to Clarksville in the 1860s. The home was sold to George Burdett in 1882 and remained in that family until 1947. A good example of an unusual style of architecture in Texas, the house features steeply pitched gables with three triangular dormers and diamond-shaped panes in the side dormers. Recorded Texas Historic Landmark - 1984]]></description>
-    <Point><coordinates>-95.0515630896133,33.6155104267979,0</coordinates></Point>
-  </Placemark>
   <Placemark>
     <name>Bluff Cemetery</name>
     <styleUrl>#normal</styleUrl>
@@ -37,12 +31,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[From Bogata, take FM 909 and proceed north 6.5 to FM 1487 by the Country Store. Turn right (south) on FM 1487 and go 3.7 miles until you see the Cuthand Cemetery sign. Turn right onto County Road 1412 and the cemetery is on the right.<br/><br/><b>Address:</b> CR 1412, Bogata]]></description>
     <Point><coordinates>-95.056246062805,33.4610244677952,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>First Presbyterian Church of Clarksville</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[First Presbyterian Church, NW corner Pecan and Church streets. RTHL medallion and plate at entrance facing Pecan St.<br/><br/><b>Address:</b> 106 Pecan St., Clarksville<br/><br/><b>Marker Text:</b> Organized at Old Shiloh, 1833; moved here 1858. This church built 1905. Recorded Texas Historic Landmark - 1966]]></description>
-    <Point><coordinates>-95.0521413050187,33.6102372814065,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>James Cellum</name>
@@ -63,22 +51,10 @@
     <Point><coordinates>-95.107419,33.590831,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>New Shamrock Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[4 mi. W of Clarksville, .25 mi. N of intersection of Why 82 &amp; Mabry Rd. (CR 2123)<br/><br/><b>Address:</b> Clarksville<br/><br/><b>Marker Text:</b> New Shamrock Cemetery, established 1918. Historic Texas Cemetery-2001]]></description>
-    <Point><coordinates>-95.1181255468445,33.6152664936044,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Old Shamrock Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[from Clarksville, travel W on Hwy 82, then N on FM 2573 for 1 mi., cemetery is on the rt., approx. .2 mi. off FM 2573<br/><br/><b>Address:</b> Clarksville<br/><br/><b>Marker Text:</b> Old Shamrock Cemetery, established 1860. Historic Texas Cemetery-2001]]></description>
     <Point><coordinates>-95.1420505597944,33.6348026204518,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Old W. L. Nunnely Home</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 507 Locust St., Clarksville<br/><br/><b>Marker Text:</b> Built in 1868 by W. L. Nunnely. Hand-hewn oak logs over bois d'arc wood blocks are joined by wooden pegs and square nails. Spacious 22 x 20-foot rooms have oak floors and high, 12-foot ceilings. Distinctive design in ornate, hand-carved mantel is repeated in cornices and wainscoting (half paneling). As Baptist parsonage, 1912-1927, was scene of hundreds of weddings. Restored by Mr. and Mrs. J. A. Strickland, present owners. Recorded Texas Historic Landmark - 1969]]></description>
-    <Point><coordinates>-95.0489849661372,33.6078256531798,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Ringo Ferry and Ringo Cemetery</name>

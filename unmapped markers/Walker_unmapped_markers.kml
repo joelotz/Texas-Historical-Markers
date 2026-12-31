@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Walker County — Unmapped Historical Markers</name>
-  <description>THC markers in Walker County without an HMDB id (isMissing excluded). 25 with THC coords; 0 geocoded from address; 4 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Walker County without an HMDB id (isMissing excluded). 22 with THC coords; 0 geocoded from address; 4 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -19,18 +19,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[<b>Address:</b> 1556 Southwood Dr., Huntsville<br/><br/><b>Marker Text:</b> James Samuel Angier (1872-1954) was born adjacent to the old Hightower Plantation to Eugene L. Angier, Sr., and Ida Hightower Robertson Angier. The Angier family first moved to Texas as one of Austin’s old 300 colonists. In 1910, James S. and his brother, Dr. E.L. Angier, Jr., purchased a section from his father. Three years later, in 1913, James Angier moved his family here to run the farm. Built by C.H. Allen, the home includes six rooms and a double fireplace to heat the entire house. Throughout the generations, the Angier Farm has stood as a fine example of early 20th century rural architecture. RECORDED TEXAS HISTORIC LANDMARK – 2016]]></description>
     <Point><coordinates>-95.486620350871,30.67734321977,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Bethea Creek</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[From the intersection of SH 19 and FM 980 (Riverside) take FM 980 SE approximately 1.8 miles.<br/><br/><b>Marker Text:</b> A tributary of the Trinity River, Bethea Creek (pronounced Buh-thay) is named for John and Elizabeth Bethea, pioneer settlers of the area. John settled in present-day Walker County in the 1830s and was an early gristmill operator and postmaster in the nearby riverport settlement of Newport, now a ghost town. Soon after Riverside was established along a rail line in the early 1870s, the Betheas moved to the town and operated a gristmill. This stream, which bears their name, remains as a symbol of the contributions made by the area's earliest settlers.]]></description>
-    <Point><coordinates>-95.393327,30.840372,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Broyles Chapel Missionary Baptist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 42 Lake Road, Riverside<br/><br/><b>Marker Text:</b> Following the Civil War, many African Americans sought refuge, identity and spirituality through the organization of churches. According to oral tradition, a church site for the African American community was donated by James Broyles, a businessman and contractor at the local mine. A church building was erected and named after its benefactor. The doors of the church opened in 1895 under the leadership of Reverend Nemon. Broyles Chapel Missionary Baptist Church was the first African American church in Riverside and is a reminder of the struggle and determination of our ancestors. The church congregation remains active in the community.]]></description>
-    <Point><coordinates>-95.3949046349176,30.8523471675991,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Capt. Benjamin I. Harper</name>
@@ -145,12 +133,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[From the intersection of FM 980 and FM 3454 take FM 3454 N approx. 3 miles to Walker Ln., take Walker up the hill approx. .5 miles (cemetery is located between homes at Box 396 and Box 390).<br/><br/><b>Marker Text:</b> This cemetery marks the site of Thomas Plantation and Steamboat Landing. John R. Thomas, a native of Alabama, settled here in 1854. A Confederate soldier during the Civil War, he was captured at the Battle of Arkansas in 1863 and transferred to Camp Chase, Ohio. He died there one month later. Graves include those of his mother Lucy Day Thomas (1794-1869) and brothers Budd Fry Thomas (1838-1862), also a veteran of the Confederate army, and Leroy Thomas (d. 1871), who owned land across the river. A nephew, Jack Thomas, sold this property by 1883 and moved to Polk County.]]></description>
     <Point><coordinates>-95.349112,30.861909,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Town of Riverside</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[From the intersection of SH 19 and FM 980 (Riverside) take FM 980 E approximately .5 miles.<br/><br/><b>Marker Text:</b> Founded 1872 when Houston &amp; Great Northern Railroad (later, International &amp; Great Northern) was being built into the area. Walker County landowners gave earth, timber, and rock to the road in order to gain shipping facilities. Post office was moved here Feb. 23, 1872, from Newport (6 mi. SE), where wharves were idle when Trinity River was low. Riverside developed churches, a 4-teacher school, and two blocks of businesses, including stores, blacksmith shop, livery stable, saloon, barber shop, 2-story hotel, cotton gin. In the 1920s, Fuller's earth refining plants were built.]]></description>
-    <Point><coordinates>-95.399215,30.852683,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Walker County</name>

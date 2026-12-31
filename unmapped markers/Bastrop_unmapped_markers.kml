@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Bastrop County — Unmapped Historical Markers</name>
-  <description>THC markers in Bastrop County without an HMDB id (isMissing excluded). 40 with THC coords; 0 geocoded from address; 6 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Bastrop County without an HMDB id (isMissing excluded). 36 with THC coords; 0 geocoded from address; 6 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -33,12 +33,6 @@
     <Point><coordinates>-97.3580467984238,30.0988326271465,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Antioch Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[6 mi. east of Bastrop, 3 mi. north on CR 154 at intersection w/CR 146<br/><br/><b>Address:</b> Bastrop<br/><br/><b>Marker Text:</b> This cemetery is the only remaining physical evidence of a once thriving farming community. Originally located 1.25 miles northwest of here, it was in use before the Civil War. The cemetery and an associated church-school building were moved to this site on the Gotier Trace in 1882. The earliest marked grave, that of infant Benno Goerner, dates to that year. Among the nearly 100 graves are those of pioneer families of Bastrop County; veterans, including Confederate soldiers of the Civil War; and victims of many diseases, a majority of them children. (1996)]]></description>
-    <Point><coordinates>-97.1843659847805,30.1136996976698,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>B. D. Orgain House</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[SW corner Church and Cedar streets<br/><br/><b>Address:</b> 1508 Church St., Bastrop<br/><br/><b>Marker Text:</b> This double-galleried Victorian residence was constructed in 1888 for Benjamin Darby Orgain (1843 - 1917), a prominent area banker, attorney, and civic leader. His wife Drucilla (Johnston) (d. 1931) was an assistant teacher in the local Colorado Institute. The exterior of their home features intricate detailing and fishscale shingling. The interior includes woodwork of pine, cherry, mahogany, and walnut. Orgain family members owned the house until 1947. Recorded Texas Historic Landmark - 1981]]></description>
@@ -57,22 +51,10 @@
     <Point><coordinates>-97.3207455881629,30.1114711870065,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Camp Swift</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[8 miles south of Elgin on SH 95 at Texas Army National Guard<br/><br/><b>Address:</b> Elgin<br/><br/><b>Marker Text:</b> Named for Major General Eben Swift (1854-1935), Camp Swift, established primarily for infantry division training, was a major military training facility for 300,000 men and women during World War II. The camp was active from May 1942 until July 1946, and covered nearly 56,000 acres. Shaped like a triangle, the reservation was like a self-contained city and included 2,750 buildings. The camp had the capacity to house and train 45,000 people. The 95th, the 97th, and the 102nd Infantry divisions and the 10th Mountain Division trained here during the war. The 2nd Infantry Division was processed through the camp after the war. More than 32,000 casualties were suffered by these five divisions. The camp also provided training for more than 100 separate non-divisional combat and other support units, and the only nurses combat training program in Texas. About 4,800 German prisoners of war were also held at Swift. At the end of world War II the camp shifted from war-time training to processing more than 12,400 officers and enlisted personnel from the service to civilian life. On June 30, 1946, the camp became inactive, and utilization was transferred from the U.S. Army to the State of Texas in December 1948. (1996)]]></description>
-    <Point><coordinates>-97.3148112096931,30.2191063838587,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>D. O. Hill House</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Olive St., E side between NE 5th and NE 6th streets<br/><br/><b>Address:</b> 502 Olive St., Smithville<br/><br/><b>Marker Text:</b> RTHL medallion only]]></description>
     <Point><coordinates>-97.1572377886684,30.0099727426412,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>First Christian Church (Disciples of Christ) of Smithville</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[4th and Burleson, Smithville<br/><br/><b>Address:</b> 400 Burleson St, Smithville<br/><br/><b>Marker Text:</b> Formed in 1896, this congregation worshiped originally at Maney's Opera House and later shared the Cumberland Presbyterian facility. The Disciples erected this church structure in 1903. Builders were Chester H. Turney, a member of this fellowship, and his brother Major M. Turney, of the Presbyterian congregation. The building has a bell tower above the entrance vestibule. Stained glass transoms decorate the windows. Recorded Texas Historic Landmark - 1979]]></description>
-    <Point><coordinates>-97.1559764579736,30.0081188223039,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Governor Sayers House</name>
@@ -115,12 +97,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[806 Jefferson St., Bastrop<br/><br/><b>Address:</b> 806 Jefferson St., Bastrop<br/><br/><b>Marker Text:</b> Located among a number of homes built in the 19th century by German immigrants to Bastrop, this house was built between 1887 and 1890 for Charles and Maria Kleinert. Fellow German immigrant and local innkeeper A. L. Hoppe bought the property in 1890, and it remained in his family until 1961. A fine example of eclectic Victorian-era design, the house features pedimented architraves, jigsawn porch details, and a distinctive octagonal bay. Recorded Texas Historic Landmark - 1990]]></description>
     <Point><coordinates>-97.3164090906502,30.1089714770194,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Leah Moncure, P.E.</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/><b>Address:</b> 1601 Main St., Bastrop]]></description>
-    <Point><coordinates>-97.320068,30.116888,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Margaret Chambers Home</name>

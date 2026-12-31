@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Fayette County — Unmapped Historical Markers</name>
-  <description>THC markers in Fayette County without an HMDB id (isMissing excluded). 37 with THC coords; 0 geocoded from address; 9 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Fayette County without an HMDB id (isMissing excluded). 34 with THC coords; 0 geocoded from address; 9 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -43,12 +43,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Gay Hill Cemetery, 7 mi. ESE on SH 71<br/><br/><b>Address:</b> La Grange<br/><br/><b>Marker Text:</b> A San Jacinto veteran; first permanent German settler of Fayette County. Born in Germany; died, 1852.]]></description>
     <Point><coordinates>-96.7589530126045,29.8878302524294,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Compton-Zapp House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Market &amp; Washington St., Fayetteville.<br/><br/><b>Address:</b> Fayetteville<br/><br/><b>Marker Text:</b> This property has been owned by a number of Fayetteville residents over the years, including William Compton, Dr. Jethro Jackson, Antone and Minnie Pohl, and Hugo Zapp, Sr. Dr. Jackson was a charter member of the Fayetteville Masonic Lodge, and Hugo Zapp was a prominent merchant. This home dates to the 19th century, and its central hall plan is typical of Texas vernacular homes of the time. It remained in the Zapp family from 1865 until 1945. Recorded Texas Historical Landmark-1985.]]></description>
-    <Point><coordinates>-96.6775526915692,29.9051479356121,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Dr. William P. Smith</name>
@@ -177,12 +171,6 @@
     <Point><coordinates>-96.9208441451578,29.6843582473134,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Spacek House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Town Square, one house north of corner of Main &amp; Washington St., Fayetteville.<br/><br/><b>Address:</b> Fayetteville<br/><br/><b>Marker Text:</b> A good example of an evolutionary structure, this home was probably half its current size when it was built in the late 19th century for members of the Forres family. It was occupied by Otto and Laura Forres when a 1920s fire in a neighboring saloon spread to the south wall of the house, requiring replacement of siding and windows. The Forres' daughter, Minna Spacek, inherited the German vernacular home in 1933, and it remained in the family until 1978. Recorded Texas Historic Landmark - 1983]]></description>
-    <Point><coordinates>-96.6761443030034,29.9037008191013,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Stephen's Chapel Methodist Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[<b>Address:</b> 104 Schulz Ave., Schulenburg]]></description>
@@ -211,12 +199,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[E. Travis St.<br/><br/><b>Address:</b> La Grange<br/><br/><b>Marker Text:</b> --]]></description>
     <Point><coordinates>-96.8773884068721,29.9053566847591,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>The Sladek-Hillman House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[SW corner of N. Rusk St. (SH 159) and W. Market St. (FM 955).<br/><br/><b>Address:</b> 209 N. Rusk St., Fayetteville<br/><br/><b>Marker Text:</b> R. J. Sladek, a Bohemian immigrant, built this home about 1896. In 1899 ownership was transferred to Anna Hillman, the widow of Ludwig Hillman, one of the early settlers of the Fayetteville area. She lived in the house until her death in 1923. The interior of the Victorian cottage features 12-foot ceilings and millwork carvings of intricate detail. The front porch columns are bracketed and the bay window is decorated with fish scale siding. Recorded Texas Historic Landmark - 1979]]></description>
-    <Point><coordinates>-96.6782046629418,29.9039727756491,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Townsend-Bremer House</name>

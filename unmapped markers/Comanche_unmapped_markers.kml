@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Comanche County — Unmapped Historical Markers</name>
-  <description>THC markers in Comanche County without an HMDB id (isMissing excluded). 14 with THC coords; 0 geocoded from address; 9 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Comanche County without an HMDB id (isMissing excluded). 10 with THC coords; 0 geocoded from address; 8 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -45,28 +45,10 @@
     <Point><coordinates>-98.602871,31.898579,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Hanging Oak</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Comanche County Museum, W. city limits, on Moorman Road, .2 mile west of intersection with Hilcrest, Comanche.<br/><br/><b>Address:</b> Comanche<br/><br/><b>Marker Text:</b> Oak used 1874 by mob to hang Joe Hardin, Tom and Bud Dixon, kinsmen of John Wesley Hardin in reprisal for murder of Deputy Chas. Webb. Recorded Texas Historic Landmark - 1967]]></description>
-    <Point><coordinates>-98.6188285989358,31.8981210153207,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Hardin, John Wesley</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Comanche County Museum, located west of city limits, on Moorman Road, 2 miles west of intersection with Hilcrest, Comanche.<br/><br/><b>Address:</b> Comanche<br/><br/><b>Marker Text:</b> Champion gunfighter in personal combat, Hardin was brought to justice for first time for murder of Deputy Sheriff Charles Webb here in Comanche in 1874. Served 15 years in prison. On release, opened law office in El Paso, 1894. Killed at age of 42 when shot in back, 1895. (1966)]]></description>
-    <Point><coordinates>-98.6188285989358,31.8981210153207,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>L. B. Russell Home</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[<b>Address:</b> 801 N. Elm, Comanche<br/><br/><b>Marker Text:</b> Two original rooms built 1877 of rubblestone hauled to site by ox wagons. Purchased 1886 by Texas pioneers L. B. and Alice Beeman Russell, who added rooms as children grew older. Home is still occupied by descendants. Mr. Russell, who survived until 1940, was lawyer, judge, mayor, editor, historian, genealogist, linguist, poet, fiddler, Bible student and a Mason--in his late years known as "The Grand Old Philosopher of Comanche." Recorded Texas Historic Landmark - 1967]]></description>
     <Point><coordinates>-98.61241012753,31.9044818874477,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Mount Pleasant Baptist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[From Comanche, take FM 2247 north about 2.5 miles to church (east side of road).<br/><br/><b>Address:</b> Comanche vicinity<br/><br/><b>Marker Text:</b> Organized under a brush arbor, with 21 charter members, Oct. 16, 1892. First pastor, F. M. Herring, and E. M. Moore, Jesse Cunningham and C. C. McCurdy composed the presbytery. Will Dewitt gave land, Nov. 26, 1892, on which the first building was dedicated, May 1893. Tabernacle was built in 1906 and present church, 1913. The charter members were The Revs. and Mmes. Frank Herring and Jim Fagan; Messrs. and Mmes. Will Dewitt, Jake Hodges, John Cameron, Dave Coker, Alfred Loftis and J. A. Payne; also Mrs. E. B. Farmer, Beckie Leech, Green West, Cordelia McNutt, Z. K. Smith. (1969)]]></description>
-    <Point><coordinates>-98.6114966912795,31.9362321525539,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Site of Indian Creek Community</name>
@@ -79,12 +61,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[From Energy, take FM 2486 3 miles west near CR 252.<br/><br/><b>Address:</b> FM 2486, Energy<br/><br/><b>Marker Text:</b> John Henry Swann deeded this land about 1900 for educational purposes so that area children would not have to travel to Little Valley (3 mi. N) to school. In response, the Little Valley School closed and its building was relocated here. At its peak, Swann Hill offered ten grades of instruction to more than 100 students. In 1929, it was consolidated with the Pettit School (2 mi. W), and the schoolhouse was relocated again to enlarge that institution. Though operating only briefly, Swann Hill School was typical of early rural schools of the period. (1992)]]></description>
     <Point><coordinates>-98.426072,31.790257,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Taylor's Chapel Congregational Methodist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Comanche, 9.5 mi. NW at intersection of CR 140 and CR 144<br/><br/><b>Address:</b> Comanche<br/><br/><b>Marker Text:</b> Taylor's Chapel Congregational Methodist Church Under a brush arbor in 1901, Rev. J.V. Havner, a Methodist circuit preacher, led area residents as they organized a Methodist congregation. In January 1902, Hood Taylor deeded approximately two acres to the church, which thereafter became known as Taylor's Chapel. Although the earliest church records have been lost, those involved in the congregation during its formative years included the Robertson, Bingham, Chapman, Vaughn and Power families. Jim Power, Jim Robertson and Sam Vineyard were important early leaders. In 1914, Rev. Hutchins S. Anglin, known as the "walking preacher," was elected pastor of the church, a position he held until 1920. Rev. Brady Claud "B.C." Slate served in the 1920s, and Rev. William Sineon "Will" Clark served in the 1930s and 1940s. In combined years of service, Rev. Gloyd Horton and Rev. J.l. Jones pastored more than 30 years, from 1949 until 1981. Although construction on the congregation's first church house began in January 1902, members have often held services outside, under brush arbors and tabernacles, since their earliest meeting in 1901. Their first sanctuary served until 1948, when a new building was dedicated. Since that time, membership has fluctuated, with rising numbers at the church's centennial anniversary in 2001. The Taylor's Chapel Congregational Methodist Church, a part of the Soda Springs Community, continues to serve as a focal point and place of worship for the surrounding rural area. (2003)]]></description>
-    <Point><coordinates>-98.6751669694074,32.0028897352047,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Toliver Cemetery</name>

@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Fannin County — Unmapped Historical Markers</name>
-  <description>THC markers in Fannin County without an HMDB id (isMissing excluded). 20 with THC coords; 0 geocoded from address; 4 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Fannin County without an HMDB id (isMissing excluded). 17 with THC coords; 0 geocoded from address; 4 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -51,12 +51,6 @@
     <Point><coordinates>-95.9557410908601,33.5718630513216,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Home of T. H. Sears</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[from Whitewright, FM 151 S one mi. to site<br/><br/><b>Address:</b> 6694 FM 151, Whitewright<br/><br/><b>Marker Text:</b> Colonial style home built by T. H. Sears, son of Christopher C. Sears, pioneer. Situated on part of original land grant. Show place since 1909. Recorded Texas Historic Landmark - 1967]]></description>
-    <Point><coordinates>-96.3733573362969,33.5122108495785,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>James Fowler Biggers</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[from Bailey take SH 78 north approx. 1.5 miles to FM 1553; then west on 1553 approx. .8 miles to CR 4245; then north on 4245 approx. 1 mile to gravel road going west; go west on gravel road .8 miles.<br/><br/><b>Address:</b> Bailey<br/><br/><b>Marker Text:</b> (January 21, 1829 - October 26, 1914) A native of South Carolina, James Fowler Biggers grew up in Mississippi. In 1869 he and other members of his family traveled to Texas by wagon train and settled in Fannin County. Biggers helped establish the White Rock Primitive Baptist Church and often serve the congregation as a lay preacher. He was also instrumental in organizing a school in the church building and in establishing the White Rock Community Cemetery.]]></description>
@@ -67,12 +61,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[from Leonard take FM 1553 north 3.5 miles to Grove Hill Cemetery<br/><br/><b>Address:</b> Leonard<br/><br/><b>Marker Text:</b> Star and Wreath Texas War for Independence veteran. Member Shackelford's Company, Colonel Fannin's command, 1836. Erected by the State of texas, 1962]]></description>
     <Point><coordinates>-96.219024078555,33.4323199193338,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>McClellan-Cunningham House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 304 W. 7th Street, Bonham<br/><br/><b>Marker Text:</b> McCLELLAN-CUNNINGHAM HOUSE DISTRICT JUDGE EUGENE DAVID McCLELLAN AND HIS WIFE, CARLTON COLLEGE PIANO TEACHER ALICE (HUNT), BUILT THIS HOME IN 1879. IN 1907, THE McCLELLANS’ DAUGHTER CORNELIA MARRIED ATTORNEY HENRY ALLEN CUNNINGHAM, AND THE COUPLE MOVED INTO THE HOUSE, WHICH STAYED IN THE FAMILY UNTIL THE 1960s. THE EXTERIOR OF THE TWO-STORY QUEEN ANNE-STYLE HOUSE FEATURES A PROJECTING BAY AND FULL-GALLERY VERANDA PORCHES WITH ELABORATE JIGSAWN TRIM. DORMERS AND GABLES ARE PROMINENT, AS ARE PATTERNS OF FISH-SCALE SHINGLES AND SUNBURST DESIGNS IN THE GABLES, BACK PORCH AND INTERIOR STAIRWAY. RECORDED TEXAS HISTORIC LANDMARK – 2011]]></description>
-    <Point><coordinates>-96.1817366129225,33.5802187840426,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>McCraw's Chapel</name>
@@ -91,12 +79,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[from Whitewright take FM 151 east .5 miles<br/><br/><b>Address:</b> 1008 FM 151, Whitewright<br/><br/><b>Marker Text:</b> Victorian architecture. Built 1899 by family of Rev. W. A. Kirkpatrick. Still has original cypress roof, bois d'Arc foundation, some of first furnishings. Center, social life old Grayson College, and Presbyterian community. RTHL - 1967]]></description>
     <Point><coordinates>-96.3802853218917,33.5126695688815,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Old W. W. Brownlee Home</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 220 W. 6th, Bonham<br/><br/><b>Marker Text:</b> Built 1872 with lumber hauled from Jefferson. Second story was added later. Bought 1946 by Alex Longmire. RTHL - 1968]]></description>
-    <Point><coordinates>-96.1811445426292,33.5793169528671,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Rehobeth Cemetery Chapel</name>

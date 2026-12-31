@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Henderson County — Unmapped Historical Markers</name>
-  <description>THC markers in Henderson County without an HMDB id (isMissing excluded). 27 with THC coords; 0 geocoded from address; 6 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Henderson County without an HMDB id (isMissing excluded). 20 with THC coords; 0 geocoded from address; 6 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -21,18 +21,6 @@
     <Point><coordinates>-96.0345402436205,32.1398375305132,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Barker Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[5 mi. E of Athens on US 175; 1.25  N on CR 4705<br/><br/><b>Address:</b> Athens<br/><br/><b>Marker Text:</b> Hester (Stovall) and Armstead R. Barker struggled to buy the lands they worked for their former masters, W. C. Larkin and Nat Coleman. When Mrs. Barker died in 1893, her husband set aside 4 previous acres of land to be used as a cemetery by the settlers of the Gum Creek community and their descendants. Although Hester was the first person to be interred on this land, several earlier graves were relocated from their original sites. John Ellick, originally buried on the Barker farm in 1866, is the oldest of these. During the Depression, Lazarus Barker was forced to offer the four acres for sale. Concerned citizens of the Gum Creek and Lease Springs communities formed the Barker Cemetery Association in August of 1933, and by December Barker deeded the land to the association. Others donated land for a driveway to the road. Cemetery maintenance proved difficult for the farming families of the area, but in 1958 the Barker Cemetery Improvement Club sparked new development. A chain link fence, an organized list of graves, and a brick entrance were all completed by 1985. In 1997, over 300 graves had been counted in Barker Cemetery. Still in use, the site is a monument to the vision of Hester and Armstead Barker. (1997)]]></description>
-    <Point><coordinates>-95.7730771122257,32.1832147445615,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Beck's Chapel Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 3960 CR 1114, Athens<br/><br/><b>Marker Text:</b> As the final resting place for many of the area’s nineteenth century pioneers, the Beck’s Chapel Cemetery was established near Beck’s Chapel and Beck’s Chapel School, deeded from Stonewall Riddlesperger in 1901. The first recorded burial in the cemetery is that of Nancy Jane (Sherwood) Ward (1848-1900), the first wife of pioneer James “John Henry” Ward (1847-1941). Many of John Henry’s descendants are also buried here. The first son of 1850s pioneer William H. Beck, Robert Lee Beck (1867-1925), and his wife, Josephine (Anding) Beck (1865-1935), are buried here. Robert Beck and the Beck family were farmers in the area and supported the Beck’s Chapel for the community as well as education. A frame schoolhouse existed on the property until 1946. Robert went on to serve as justice of the peace for five terms between 1909 and 1924 and was involved in education as a school trustee. Another pioneer family buried here is the Anding family. Bud David “Buddie” Anding (1887-1946), a school trustee and school board member, and his wife, Lillie (Mills) Anding (1883-1956), are buried here along with family. In addition to pioneer families and civic leaders, there are also veteran burials and woodmen of the world burials and markers. The Beck’s Chapel Cemetery Association formed in 1997 to care for the Cemetery. Situated among the crepe myrtle trees and a large magnolia tree, this historic cemetery is a reminder of the pioneer families of Henderson County and their descendants, citizens dedicated to their families and community. Historic Texas Cemetery – 2016]]></description>
-    <Point><coordinates>-95.9201006811996,32.056471753303,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Bush W. Wofford Home</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[<b>Address:</b> 1601 Patterson Rd., Athens<br/><br/><b>Marker Text:</b> (RTHL medallion only)]]></description>
@@ -45,28 +33,10 @@
     <Point><coordinates>-95.8795791279378,32.2127976940792,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Carroll Springs Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[12 mi. S on SH 19, then E on CR 4600 1.8 mi.<br/><br/><b>Address:</b> SH 19, CR 4600, Athens<br/><br/><b>Marker Text:</b> The Carroll Springs Methodist Church and a school began meeting at this site in 1883. The following year, A.M. Carroll, who owned property in Henderson and Anderson counties, set aside nearly five acres here to be used for a school, church and cemetery. The community, which derived its name from the Carroll family and nearby springs, began using this site for burials as early as 1859. The earliest marked grave is that of John Buck Hogg, who died in March 1859, although several others are believed to date to that same year. Generations of area pioneer families are buried in the cemetery, which is also the final resting place of veterans of American conflicts dating to the Civil War. Other area residents buried in Carroll Springs Cemetery include ministers and schoolteachers. Although the Carroll Springs School consolidated with the Athens district in 1947, the Methodist Church continues to serve the area. Today, the cemetery is maintained as a perpetual care burial ground, and members and friends of the community gather annually to remember those who have passed on. Historic Texas Cemetery - 2003]]></description>
-    <Point><coordinates>-95.7674751641321,32.0490179135847,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Carroll Springs Methodist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[take SH 19 11.6 mi. south to CR 4600, go east 1.8 mi.<br/><br/><b>Address:</b> Athens<br/><br/><b>Marker Text:</b> This congregation traces its history through several Henderson County Methodist churches. Earliest worship services in Carroll Springs were held in private homes, with the Rev. William D. Sansom occasionally leading them. Worshipers went to county line after a Methodist church was organized there in 1859. The church was moved to New Hope in 1865 with the Rev. Joseph Franklin Lambright as pastor. He continued as the minister when the congregation moved to Coolsprings in 1872. In 1883, the Methodist congregation relocated to Carroll Springs, where it has remained since that time. The forty charter members were served by J. F. Lambright until his resignation in 1891. Other pastors have included his son, the Rev. J. M. M. Lambright, and the Rev. R. E. Gibbs. Carroll Springs Methodist Church traditionally has held a revival under the brush arbor beginning the first Sunday in August. An important part of this rural community, the church continues to reflect the ideals and traditions of its founders. Descendants of many of the charter members still worship here.]]></description>
-    <Point><coordinates>-95.7671520879707,32.0487557612192,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Cockerell Hospital</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[NW corner Front and Meredith streets<br/><br/><b>Address:</b> 217 E. Front Street, Eustace<br/><br/><b>Marker Text:</b> In 1929, Dr. Lonnie Lee Cockerell (1879-1969) bought second-story building space on the northeast corner of the Eustace city square. The next year, he opened the first hospital in Henderson County. Dr. Cockerell offered a wide variety of services, ranging from vaccinations to dental work to surgery. Eustace residents came to the hospital for both acute and chronic health issues, and Dr. Cockerell accepted all patients, regardless of their ability to pay for services. In 1937, Dr. Cockerell began construction on a new hospital in Athens. He maintained the Eustace location until completion of the new structure. Although Cockerell Hospital closed in 1937, the physician continued to care for his Eustace patients. (2008)]]></description>
     <Point><coordinates>-96.005634635429,32.3064895964341,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Corporal David Brady Shelton American Legion Post No. 173</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[At the Adult Education Building, in the southwest corner of the Trinity Valley Community College campus. On Park Drive, to the right,  just before you get to the Athens County Club entrance.<br/><br/><b>Address:</b> 412 Park Drive, Athens]]></description>
-    <Point><coordinates>-95.8612568804681,32.1944273836003,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Davis Cemetery</name>
@@ -117,12 +87,6 @@
     <Point><coordinates>-95.5517494915728,32.2925155065479,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Rome Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[CR 1109, south of FM 753, 7 mi. SW of Athens<br/><br/><b>Address:</b> Athens]]></description>
-    <Point><coordinates>-95.8895599710895,32.1136947554965,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Science Hill</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[RR 3273 E, ROW; 3.5 mi. SE of Cross Roads, off FM 59S<br/><br/><b>Address:</b> Cross Roads<br/><br/><b>Marker Text:</b> A group of pioneers from Tennessee, Mississippi, Arkansas, and Louisiana founded the Science Hill community when they arrived in this area in 1846. Their hope for the settlement was that it would become a cultural and educational center for the county. Soon after their arrival, the residents started mills, cotton gins, mercantile businesses, churches, and schools. The decade of the 1850s was one of growth and progress for Science Hill. A Methodist church was organized by the Rev. William D. Sansom, and the Science Hill Masonic Lodge began meeting in 1857. Members of the Lodge and other citizens helped found Science Hill academy, which opened in 1858. The first school of higher education in Henderson County, the academy offered classes in arithmetic, geography, history, elocution, Latin, Greek, natural science, and logic. Educator A. J. Fowler (1815-1886) was instrumental in its founding and served as first principal. During the harsh years of the Civil War and reconstruction, families began moving away from Science Hill. The academy closed in 1872. By 1878 the Masonic Lodge had only 12 members, and its charter was surrendered. Science Hill became a ghost town, leaving only its history as a reminder of the community.]]></description>
@@ -157,12 +121,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[S. Palestine Street<br/><br/><b>Address:</b> Athens]]></description>
     <Point><coordinates>-95.8514989101231,32.1871146058353,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Walnut Creek Community</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Athens, SH 31 W to FM 753, left to CR 1500, then left to Walnut Creek Cemetery<br/><br/><b>Address:</b> FM 753 at CR 1500, Athens<br/><br/><b>Marker Text:</b> Walnut Creek Community As early as 1850, farm families inhabited this area along Walnut Creek. Growing grains, cotton and sugar cane for cash crops, residents also raised livestock and planted family gardens in what became known as the Walnut Creek community. For shipping local products, the closest rail stop to the settlement's center was west, at Daufin. In 1859, residents began worshiping in a brush arbor on a hill above the creek. Nearly 30 years later, in 1884, Mrs. C.T. Scott sold two acres here to trustees of a local Methodist congregation for a sanctuary site. A cemetery developed on land adjoining the church building, used by local Methodists and Baptists, and the first marked grave is that of Sallie E. Weir (d. 1889). In 1899, Henderson County purchased from J.W. Williams an acre adjacent to the church property for Walnut Creek School, which served area children from October through March each year, allowing students to work family lands during the growing season. In 1921, the school district built a brick schoolhouse here; students attended classes in it until consolidation with Athens schools in 1941. As Athens grew and the local economy changed, the Walnut Creek settlement declined in population, but use of the cemetery, which eventually comprised most of the original community center, continued. After a fire in 1939, church members transferred furnishings from the 1914 sanctuary to a congregation that became Crescent Heights Methodist Church. A cemetery board, organized in 1945, maintains and protects the grounds of the graveyard, designated a Historic Texas Cemetery in 2001. In use today, it serves as a reminder of the early agricultural community, a link to the area's history and settlers. (2003) Incising on bottom rim: Researched by John A. &amp; Iona Pinckard Miller]]></description>
-    <Point><coordinates>-95.9225594575707,32.17928945658,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Willow Springs Cemetery</name>

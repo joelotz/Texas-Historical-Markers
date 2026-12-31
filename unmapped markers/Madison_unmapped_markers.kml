@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Madison County — Unmapped Historical Markers</name>
-  <description>THC markers in Madison County without an HMDB id (isMissing excluded). 5 with THC coords; 0 geocoded from address; 2 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Madison County without an HMDB id (isMissing excluded). 4 with THC coords; 0 geocoded from address; 2 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -37,12 +37,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[<b>Address:</b> Midway<br/><br/><b>Marker Text:</b> HAYES CEMETERY IRISH NATIVE PATRICK HAYES ARRIVED IN TEXAS CA. 1836 BY WAY OF NEW YORK AND MARYLAND. SHORTLY AFTER HIS ARRIVAL HE ENLISTED IN THE TEXAS ARMY AND FOUGHT IN THE WAR FOR TEXAS INDEPENDENCE. AFTER BEING HONORABLY DISCHARGED FOR HIS SERVICE, HE MOVED TO THIS AREA. IN THE FOLLOWING YEARS HAYES AMASSED LARGE TRACTS OF LAND THAT HE USED FOR COTTON FARMING AND HORSE BREEDING. HE ESTABLISHED THREE PLANTATIONS—SEVEN OAKS, CAIRO AND BOGGY CREEK—ALONG THE TRINITY RIVER. HAYES WAS KNOWN AS “DR. HAYES” AND PRACTICED HERBAL MEDICINE AS A RESPECTED RURAL DOCTOR. THE CEMETERY AT THIS SITE BEGAN IN 1857 AS A PRIVATE FAMILY BURIAL GROUND ON THE SEVEN OAKS PLANTATION. THE FIRST BURIAL OCCURRED CA. 1857, WHEN HAYES’ SON, JAMES FRANK, DIED. APPROXIMATELY TWO YEARS LATER, PATRICK HAYES’ WIFE, AMANDA MELISSA JOHNSTON, DIED AT OLD WAVERLY. HAYES LATER REQUESTED IN HIS WILL THAT SHE BE REINTERED AT THIS SITE; HE DIED IN 1863 AND IS ALSO BELIEVED TO BE BURIED HERE. THE CEMETERY’S ONLY MARKED GRAVE IS THAT OF PATRICK AND AMANDA’S DAUGHTER, MELISSA ELIZABETH HAYES GOREE, AND HER INFANT CHILD, WHO DIED DURING CHILDBIRTH IN 1865 AT THE GOREE FAMILY PLANTATION, RAVEN HILL, AND WERE LATER REINTERRED HERE. IT IS ALSO BELIEVED THAT HAYES FAMILY SLAVES AND SERVANTS WERE BURIED AT THE SITE, ALTHOUGH WRITTEN DOCUMENTATION HAS NOT BEEN FOUND. PATRICK HAYES’ REMAINING CHILDREN AND LATER DESCENDANTS CHOSE TO BE BURIED IN THE NEARBY MIDWAY CEMETERY, AND THE HAYES CEMETERY BECAME INACTIVE, BUT REMAINS TODAY AS A SYMBOL OF AN EARLY PIONEERING TEXAS FAMILY. HISTORIC TEXAS CEMETERY – 2005]]></description>
     <Point><coordinates>-95.7123011999173,31.0655180697751,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Thomas Beck</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Madison County Courthouse Square (SW Corner, at the intersection of S Elm and W Trinity).<br/><br/><b>Address:</b> 101 W Main St, Madisonville<br/><br/><b>Marker Text:</b> [Part of the special series of 23 markers produced to fulfill SB667 The Texas Black Reconstruction Legislators Recognition Act]]]></description>
-    <Point><coordinates>-95.913795,30.949101,0</coordinates></Point>
   </Placemark>
 </Document>
 </kml>

@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Collin County — Unmapped Historical Markers</name>
-  <description>THC markers in Collin County without an HMDB id (isMissing excluded). 18 with THC coords; 0 geocoded from address; 6 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Collin County without an HMDB id (isMissing excluded). 14 with THC coords; 0 geocoded from address; 5 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -39,12 +39,6 @@
     <Point><coordinates>-96.6185335019489,33.1911611156829,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Cottage Hill Methodist Church and Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[4 mi East of Celina on FM 455. then South about 2 miles on 2478 to cemetery on E. Side of Rd (church and marker are behind cemetery)<br/><br/><b>Address:</b> Celina<br/><br/><b>Marker Text:</b> According to local tradition this Methodist Church traces its origin to pioneer religious gatherings organized by the Rev. John Culwell and held in the home of his brother, Andrew J. Culwell, about 1846, and to the establishment of Methodist campground meetings held at nearby Honey Creek about 1848. The first documentary mention of Cottage Hill Methodist Church is contained in the minutes of the Trinity Conference held in Plano in 1874. A church structure was built on land donated by F.F. Morrill at this site in 1881; H.H. Sullivan served as pastor. The sizable number of early headstones bearing the name Culwell and the many unmarked graves surrounding the gravesite of Martha Culwell (d.1870), the cemetery's earliest recorded interment, suggests that the Cottage Hill Cemetery began as a family cemetery. Although located adjacent to each other and believed to have been connected as part of land deeded to the Cottage Hill Church during the 1880s and 1890s, the church and cemetery have not been formally associated since the establishment of the Cottage Hill Cemetery Association in 1890. The church structure, renovated in 1946, continues to serve the Cottage Hill Methodist Church.]]></description>
-    <Point><coordinates>-96.7108327029336,33.3102346383365,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Dallas Depot of the H. &amp; T. C.</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Museum of the American Railroad. Moved from Fair Park, Dallas, in 2012.<br/><br/><b>Address:</b> 8004 N. Dallas Pkwy #400, Frisco<br/><br/><b>Marker Text:</b> In July 1872 the Houston &amp; Texas Central became the first railroad to reach Dallas. This frame depot was constructed for the H. &amp; T.C. and the Texas &amp; New Orleans in 1903, when both lines were part of the Southern Pacific system. Originally located on Eakin Street (1.25 mi. W), this structure served as a passenger station until 1918 and as yardmasters office until 1963. Threatened with demolition, it was then moved to this site. Recorded Texas Historic Landmark - 1979]]></description>
@@ -69,18 +63,6 @@
     <Point><coordinates>-96.7001828302228,33.0197582097267,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>[PENDING] Granville Lively</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>marker pending<br/><br/><b>Address:</b> 500 Throckmorton St, McKinney<br/><br/><b>Marker Text:</b> marker pending]]></description>
-    <Point><coordinates>-96.608406,33.201806,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>John Elias and Ida May Herrington House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 1425 Lone Star Road, Celina<br/><br/><b>Marker Text:</b> Missouri native John Elias Herrington (1863-1926), and his wife, Ida May (Douglas) (1870-1951), built this Queen Anne house in 1902 in the Lone Star community. John raised wheat, corn and cotton on this Blackland Prairie farm and dealt in real estate. In 1894, he gave one acre of land to built the Lone Star School. In 1919, the Herringtons moved to Van Alstyne, where John was a banker. The home remained in the family until 1979; it features a wrapped porch, bracketed posts and hipped roof with shingled gables. Recorded Texas Historic Landmark - 2007]]></description>
-    <Point><coordinates>-96.67991,33.372624,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Melissa Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[<b>Address:</b> 422 Melissa Rd. East, Melissa<br/><br/><b>Marker Text:</b> HTC Medallion only]]></description>
@@ -91,12 +73,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Coords Updated<br/><br/><b>Address:</b> 12th St at H Ave, Plano<br/><br/><b>Marker Text:</b> HTC Medallion HTC - 2002]]></description>
     <Point><coordinates>-96.7034783989557,33.0152146911559,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Old Union Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> Corner of Texas and W. FM 455, J.K. Rice Survery, Abst., 767, Tract 36, Celina<br/><br/><b>Marker Text:</b> Established 1877 Historic Texas Cemetery – 2016]]></description>
-    <Point><coordinates>-96.7795419644435,33.3234621382245,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Site of Collin McKinney Homestead</name>

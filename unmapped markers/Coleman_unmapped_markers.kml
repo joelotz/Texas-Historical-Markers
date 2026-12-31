@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Coleman County — Unmapped Historical Markers</name>
-  <description>THC markers in Coleman County without an HMDB id (isMissing excluded). 5 with THC coords; 0 geocoded from address; 3 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Coleman County without an HMDB id (isMissing excluded). 4 with THC coords; 0 geocoded from address; 3 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -31,12 +31,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[From Coleman go west on Hwy 153 12 miles. Turn south on CR 444 for 1 mile. Turn right (west) at Glen Cove Cemetery sign. Go west 0.2 miles which runs into the cemetery.<br/><br/><b>Address:</b> Coleman]]></description>
     <Point><coordinates>-99.6249906988907,31.849573639286,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Trickham Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[RR 1176 at CR 216<br/><br/><b>Address:</b> Trickham<br/><br/><b>Marker Text:</b> Trickham Cemetery Established c. 1870s Historic Texas Cemetery - 2004]]></description>
-    <Point><coordinates>-99.23527,31.589479,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Western Trail Marker</name>

@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Erath County — Unmapped Historical Markers</name>
-  <description>THC markers in Erath County without an HMDB id (isMissing excluded). 23 with THC coords; 0 geocoded from address; 3 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Erath County without an HMDB id (isMissing excluded). 21 with THC coords; 0 geocoded from address; 3 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -14,12 +14,6 @@
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/orange-dot.png</href></Icon>
     </IconStyle>
   </Style>
-  <Placemark>
-    <name>Bluff Dale Tabernacle</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Corner of Glenn and Dennis streets<br/><br/><b>Address:</b> Bluff Dale<br/><br/><b>Marker Text:</b> This tabernacle was built about 1906 on land given by Andrew Jackson Glenn, donor of the Bluff Dale townsite. The scene of many community events, including plays, singings, funerals and a high school graduation, the structure was primarily used for early camp meetings. Conducted for all area denominations and lasting for days, the revivals served as a source of community identity. The tabernacle is now used for an annual homecoming celebration. Recorded Texas Historic Landmark - 1982]]></description>
-    <Point><coordinates>-98.0210630867772,32.3483110020379,0</coordinates></Point>
-  </Placemark>
   <Placemark>
     <name>Bowman Ridge Cemetery</name>
     <styleUrl>#normal</styleUrl>
@@ -37,12 +31,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[From Stephenville, take FM 205 E. about 10 mi. to junction with FM 2481.<br/><br/><b>Address:</b> Stephenville vicinity<br/><br/><b>Marker Text:</b> Originally known as Elm Grove School, the Cedar Point School began about 1860 in a log cabin nearly 2 miles east of this site. In 1894 J. J. Davidson donated three acres of land here to the community. The school built on this site housed one teacher and 40-50 students. The first building was destroyed by a windstorm in 1908, and the rebuilt structure was destroyed by fire in 1928. The school was a meeting place for the surrounding area, and was deeded to the community after the school closed in 1948. Cedar Point School continues to be used as a center for local events and activities. (1996)]]></description>
     <Point><coordinates>-98.0301729418044,32.2626256477379,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Chalk Mountain Masonic Lodge #894 A.F. &amp; A.M.</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[327 CR 198. Map dot approximate.<br/><br/><b>Address:</b> 327 CR 198, Stephenville<br/><br/><b>Marker Text:</b> Fourteen charter members organized Chalk Mountain Masonic Lodge on Dec. 8, 1904. Joe Dotson was elected the first worshipful master. Lodge member J.H. Underwood built a two-story frame building by 1908 with a first floor grocery store and second story lodge assembly space. Meetings occurred on Saturdays on or after a full moon. The store closed in the 1930s but the lodge continued to meet on the upper floor until 1989. Stacy Bright donated a new one-acre site about 1/4 mile away. At the new location, the lodge built a concrete block first floor, then moved the original historic second floor on May 6, 1989. The lodge continues with a dedicated band of masons in service to the area. (2022)]]></description>
-    <Point><coordinates>-97.9079571134093,32.1541896111355,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Clairette Cemetery</name>

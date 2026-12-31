@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Washington County — Unmapped Historical Markers</name>
-  <description>THC markers in Washington County without an HMDB id (isMissing excluded). 54 with THC coords; 0 geocoded from address; 16 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Washington County without an HMDB id (isMissing excluded). 46 with THC coords; 0 geocoded from address; 16 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -14,12 +14,6 @@
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/orange-dot.png</href></Icon>
     </IconStyle>
   </Style>
-  <Placemark>
-    <name>African American Catholic Community</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[From Brenham, take SH 105 about 12 miles NE to Sweed Rd. (CR 100), go W about 1.8 miles (veer left on Conner Road - follow around) to church and marker.<br/><br/><b>Address:</b> 17320 Sweed Road, Washington<br/><br/><b>Marker Text:</b> Believed to be the oldest African American Catholic community in Texas, this settlement traces its history to the late 1840s. The Spann families migrated to Hidalgo from South Carolina in 1848, bringing several slaves to the area. A Catholic mission was established for the new settlers and the slave families worshipped with them at a log cabin called the Holy Rosary or the Old Spann Chapel. The Old Catholic Cemetery, located near the log cabin, was the Spann family cemetery. The Spanns and the Sweeds (the slave families) are buried there, and it is still in use today. In 1888 Father Martin Francis Huhn organized a mission specifically for the African American community, conducting Mass monthly in the log chapel. A separate chapel was constructed in 1936 by Father George Elmendorf and named Sacred Heart. In 1969 a church building and community hall were constructed at Post Oak on land deeded from Spann descendants to the Sweeds. The church structure was named the Blessed Virgin Mary Chapel. A new church building was completed in 1995 to serve the African American community in the Brenham area, descendants of the original Sweed families.]]></description>
-    <Point><coordinates>-96.2001110440456,30.3261594192404,0</coordinates></Point>
-  </Placemark>
   <Placemark>
     <name>Allcorn-Kokemoor Farmstead</name>
     <styleUrl>#normal</styleUrl>
@@ -37,12 +31,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[At the Barrington Living History Farm, SE of The Star of the Republic Museum in Washington on the Brazos State Park, Washington.<br/><br/><b>Address:</b> Washington<br/><br/><b>Marker Text:</b> --]]></description>
     <Point><coordinates>-96.1507486976441,30.3214742487843,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Applewhite House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[SW corner Church St. and Chestnut St. (FM 2447)<br/><br/><b>Address:</b> 5081 Church St., Chappell Hill<br/><br/><b>Marker Text:</b> Built 1852 by minister, lawyer and teacher, Isaac Applewhite, whose hobby was carpentry. Hand-hewn native cedar construction. Typical Victorian architecture. Builder also operated a steam saw mill and grist mill with F. J. Cooke. Recorded Texas Historic Landmark - 1968]]></description>
-    <Point><coordinates>-96.2526163799078,30.142997423548,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Baylor University for Boys</name>
@@ -117,12 +105,6 @@
     <Point><coordinates>-96.366151,30.319913,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Jacob Haller House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[N. Main St. (2 blocks N of Chesnut), Chappell Hill.<br/><br/><b>Address:</b> Chappell Hill<br/><br/><b>Marker Text:</b> Victorian architecture, with fine wood details. Hand-hewn local cedar was used in framing. Clapboard siding is of cypress. Built 1853 by Chappell Hill's first Postmaster; later the home of "country doctor" W. R. Campbell.]]></description>
-    <Point><coordinates>-96.2573308407282,30.1441679538976,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Jaeger-Witte Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[5810 Jaeger Rd.<br/><br/><b>Address:</b> 5810 Jaeger Rd., Burton<br/><br/><b>Marker Text:</b> A well-preserved example of a family cemetery founded by German immigrants to Texas, the Jaeger-Witte Cemetery begins with two related families, the Hagedorns and the Wittes, settling in Washington County in the 1850s. There were already two graves when Carl Hagedorn died in 1865. The land around the cemetery was given to his daughter Adele. Her son, Paul, inherited the land and sold it to Henry Jaeger Sr. and his wife Alvine. At that time, the cemetery was expanded to a quarter acre. The Jaegers made a section for family graves and the name was changed to Jaeger-Witte Cemetery, since the Hagedorns had married into the Witte family. The cemetery is still in use by the Jaeger family.
@@ -135,18 +117,6 @@ HISTORIC TEXAS CEMETERY – 2019]]></description>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[3 mi. E of Blue Bell Road on Chappell Hill Road<br/><br/><b>Address:</b> 4800 Old Chappell Hill Road, Brenham<br/><br/><b>Marker Text:</b> THIS IS ONE OF THE EARLIEST SURVIVING LOG HOUSES IN TEXAS. IT WAS HOME TO JAMES AND CATHERINE (MILLER) WALKER AND THEIR DESCENDANTS FROM 1824 TO 1888. JAMES WAS ONE OF THE “OLD 300”, ORIGINAL COLONISTS TO SETTLE IN STEPHEN F. AUSTIN’S COLONY. HE AND CATHERINE SETTLED HERE WITH THEIR CHILDREN AFTER JULY 21, 1824, WHEN JAMES RECEIVED A LAND GRANT OF ONE LEAGUE (ABOUT 4,428 ACRES) ON NEW YEAR’S AND WOODWARD’S CREEKS. SONS JOHN AND JAMES, JR., PARTICIPATED IN THE 1836 TEXAS REVOLUTION AND DEVELOPED THE FAMILY LAND AFTER THEIR FATHER’S DEATH. THE HOUSE WAS BUILT AT AN UNKNOWN LOCATION DOWNHILL FROM THE PRESENT SITE. IT WAS MOVED TO THE HILLTOP IN 1888, WHEN JOHN WALLACE ACQUIRED THE PROPERTY. IN 1921 THE HOUSE WAS MOVED ABOUT 250 FEET TO THIS SITE BY THE BOCKHORN FAMILY, WHO USED IT AS A BARN. THE 1 1/2-STORY DOUBLE-PEN LOG HOUSE IS BUILT OF ROUGH-HEWN CEDAR LOGS COVERED BY HORIZONTAL SIDING. THE SQUARE FLOOR PLAN INCLUDES A REAR SHED OF HEAVY TIMBER CONSTRUCTION. THE ORIGINAL ROOMS DATE FROM 1824, AND THE SHED IS ORIGINAL OR AN EARLY ADDITION. THE FRONT FAÇADE, WITH A THREE-BAY PORCH SUPPORTED BY SQUARE WOOD POSTS, HAS A SINGLE DOOR IN THE WEST PEN, AND A DOOR AND 6/6 PANE WINDOW IN THE EAST PEN. WINDOWS AND DOORS HAVE BOARD AND BATTEN SHUTTERS. A RUBBLE STONE CHIMNEY IS THE MAJOR ARCHITECTURAL FEATURE ON THE EAST SIDE. THE HOUSE’S TWO MAIN ROOMS ARE CONNECTED BY A DOORWAY CENTERED IN THE LOG PARTITION WALL. INTACT INTERIOR MATERIALS INCLUDE EXPOSED LOGS CHINKED WITH LIME MORTAR, PINE CEILINGS, AND DOORS WITH ORIGINAL PAINT AND HARDWARE. A SERIES OF HIGH NOTCHES ON THE WALLS INDICATE THERE WAS A LOFT ROOM ABOVE. THE HOUSE WAS RESTORED IN 1986 USING STRUCTURAL EVIDENCE AND PERIOD HISTORIC DETAILS AS DESIGN SOURCES FOR MISSING ELEMENTS. TODAY THE HOUSE IS A MOST VALUABLE REMINDER OF THE EARLY HISTORY AND ARCHITECTURE OF TEXAS.]]></description>
     <Point><coordinates>-96.337315,30.1711,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>John Sterling Smith House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[On Chesnut St. near intersection with Church St., Chappell Hill.<br/><br/><b>Address:</b> Chappell Hill<br/><br/><b>Marker Text:</b> Originally built in 1855 as a one-story dog-trot structure, this house was purchased in 1873 by John Sterling and Claytonia Smith. Their son, John Sterling Smith, Jr., a community leader, businessman, and cotton farmer, had the home remodeled to its current Queen Anne style appearance in 1910. It is the last remaining house of its style in Chappell Hill. Its features include an octagonal tower, second floor gables and dormers, and a curvilinear porch.]]></description>
-    <Point><coordinates>-96.2537049830632,30.1431277267332,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Julius Yanch  Home</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[N. Main St. (2 blocks N of Chesnut), Chappell Hill.<br/><br/><b>Address:</b> Chappell Hill<br/><br/><b>Marker Text:</b> Prime example of pioneer Texas architecture. Built for Yanch in 1854 by M. P. Munyan, contractor for many early Chappell Hill structures. Cedar construction with tongue and groove flooring; chimney, underground cistern of native limestone.]]></description>
-    <Point><coordinates>-96.2570455121987,30.1440990380998,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Leander H. McNelly</name>
@@ -177,12 +147,6 @@ HISTORIC TEXAS CEMETERY – 2019]]></description>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[<b>Address:</b> 2025 South Berlin Rd, Brenham<br/><br/><b>Marker Text:</b> Ludwig and Carolyn (Zeye) Lehmann sailed from Hamburg, Germany for Galveston in 1849 with their four sons and Ludwig's mother, Maria Theresa. The three-month trip was arduous; Maria Theresa died en route and was given a burial at sea. The Lehmanns bought land to farm here, and donated 11 acres for the Ebenezer Evangelical Lutheran Church in the Berlin community. Carolyn (d. 1853) and Ludwig (d. 1855) were the first two family members interred here. Their eldest son Louis took over the family estate, and later served in the Confederate States army. Louis' wife Friederike (Clausmeier) died in 1875, and Louis wrote family in Germany to order grave markers for his wife and parents, and a memorial plaque for his grandmother. Historic Texas Cemetery – 2007]]></description>
     <Point><coordinates>-96.458758,30.148582,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Major William Edward Howth</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Masonic Cemetery, off 2447 on Cemetery Rd., 3/4 mi. NW of Chappell Hill.<br/><br/><b>Address:</b> Chappell Hill<br/><br/><b>Marker Text:</b> Participated in the capture of San Antonio, 1835 and was a major in the Army of Texas, 1836; born in New York City Jan. 14, 1810; died Nov. 1, 1859.]]></description>
-    <Point><coordinates>-96.2607086397098,30.1541380881345,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Margaret Lea Houston Home</name>
@@ -225,12 +189,6 @@ HISTORIC TEXAS CEMETERY – 2019]]></description>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[409 W. Alamo St., Brenham<br/><br/><b>Address:</b> 409 W. Alamo St., Brenham<br/><br/><b>Marker Text:</b> Built 1844. Native pine and sand brick. Hudson River style front wing added in 1875 by T. J. Pampell, Civil War veteran, owner of store and mule-drawn street cars. Home of Pampells and Days for 3 generations. Owned by Mrs. Edwina Day Hallstein.]]></description>
     <Point><coordinates>-96.4026912894676,30.1655350505106,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Permelia Haynie Home</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[N. Main St. (2 blocks N of Chesnut St.), Chappell Hill.<br/><br/><b>Address:</b> Chappell Hill<br/><br/><b>Marker Text:</b> Victorian house built on land deeded Permelia Haynie (Mrs. John Haynie) by sister and her husband. Framework is of hand-hewn cedar with square nails and wooden pegs. After 1900 storm and later, bay window, kitchen, and other rooms were added.]]></description>
-    <Point><coordinates>-96.2573611488397,30.1445552103149,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Pickard High School Home Economics Building and Gym</name>
@@ -321,12 +279,6 @@ HISTORIC TEXAS CEMETERY – 2019]]></description>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[On FM 2447, E of downtown Chappell Hill.<br/><br/><b>Address:</b> Chappell Hill<br/><br/><b>Marker Text:</b> (1850) Antebellum home built by William Leigh Tunstall, a practicing physician 1850-54. Also home of Col. William M. Sledge 1854-60. Sledge built railroad to Chappell Hill and mortgaged his cotton crop 1856 to build bridge over Brazos. Greek Revival architecture; arched cornices; hand hewn cedar sills; native stone.]]></description>
     <Point><coordinates>-96.2512937335011,30.1451953938732,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>William Jones E. Heard</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Masonic Cemetery, off FM 2447 on Cemetery Rd., 3/4 mi. NW of Chappell Hill.<br/><br/><b>Address:</b> Chappell Hill<br/><br/><b>Marker Text:</b> Born in Tennessee in 1803; died at Chappell Hill August 8, 1874; captain of Company F, 1st Regiment of Texas; volunteer at San Jacinto. Erected by the State of Texas]]></description>
-    <Point><coordinates>-96.2607086397098,30.1541380881345,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Wittbecker-Weiss House</name>

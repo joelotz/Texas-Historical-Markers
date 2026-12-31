@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>El Paso County — Unmapped Historical Markers</name>
-  <description>THC markers in El Paso County without an HMDB id (isMissing excluded). 54 with THC coords; 0 geocoded from address; 12 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in El Paso County without an HMDB id (isMissing excluded). 53 with THC coords; 0 geocoded from address; 12 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -19,12 +19,6 @@
     <styleUrl>#pending</styleUrl>
     <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/><b>Address:</b> 801 S. San Marcial St., El Paso]]></description>
     <Point><coordinates>-106.459989,31.764807,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] 1966 Texas Western Basketball National Champions</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>UTEP campus<br/><br/><b>Address:</b> 500 W. University Ave., El Paso]]></description>
-    <Point><coordinates>-106.507865,31.775779,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>African American Suffragists in El Paso</name>

@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Dallas County — Unmapped Historical Markers</name>
-  <description>THC markers in Dallas County without an HMDB id (isMissing excluded). 39 with THC coords; 0 geocoded from address; 5 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Dallas County without an HMDB id (isMissing excluded). 34 with THC coords; 0 geocoded from address; 5 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -25,12 +25,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[2343 Lone Star Drive<br/><br/><b>Address:</b> 2343 Lone Star Drive, Dallas<br/><br/><b>Marker Text:</b> The history of this denominational publication dates to 1888, when Lewis Holland and John H. Boyet founded "The Baptist News" in Fannin County. It moved to Dallas in 1889, and its name cnaged to "The Baptist Standard" in 1892 under the guidance of J.B. Cranfill. The paper moved to Waco that year but returned to Dallas in 1898. It came under the ownership of the Baptist General Convention of Texas in 1914. Under the leadership of such editors as J.B. Gambrell, the publication has grown into the largest state paper in the Southern Baptist Convention.]]></description>
     <Point><coordinates>-96.860519,32.769434,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Big Tex</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>marker pending<br/><br/><b>Address:</b> 3801 Grand Ave., Dallas<br/><br/><b>Marker Text:</b> marker pending]]></description>
-    <Point><coordinates>-96.76194,32.77966,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Bromberg House</name>
@@ -132,30 +126,10 @@ RECORDED TEXAS HISTORIC LANDMARK – 2023]]></description>
     <Point><coordinates>-96.807094,32.749484,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>[PENDING] Greenland Hills</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>marker pending<br/><br/><b>Address:</b> 5111 Vanderbilt Ave., Dallas<br/><br/><b>Marker Text:</b> marker pending [Formerly known as "The M Streets"]]]></description>
-    <Point><coordinates>-96.78395,32.82455,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>[PENDING] Gulf Oil Distribution Facility</name>
     <styleUrl>#pending</styleUrl>
     <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>marker pending<br/><br/><b>Address:</b> 501 S.2nd Ave, Dallas<br/><br/><b>Marker Text:</b> marker pending]]></description>
     <Point><coordinates>-96.77258,32.78204,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Henry Keller</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>Supposed to stand next to the White Rock Chapel marker (5555 Celestial Rd); visited twice (as of 2026-09) and no Henry Keller marker is present -- marker is dated 2022 and has likely not been mounted yet.<br/><br/><b>Address:</b> 5700 Celestial Rd, Dallas<br/><br/><b>Marker Text:</b> Born into slavery in Greenville, Tennessee, Henry Keller became a prosperous Dallas-area landowner and civic leader in the years following the Civil War. After emancipation, Keller married Mary Jane “Jennie” Reed (1845-1898), who had been raised on the same plantation. The couple had ten children: Alice, Minnie, Florence, Laura, John, Henry Jr., Thomas, George and Charles. The Keller family moved to Collin County around 1878 to engage in sharecropping. Despite difficulties African Americans faced with purchasing land of their own during this time, the Kellers saved money for several years and purchased a farm with a natural spring in the new community of Addison, now known as Far North Dallas. The spring provided the family with clean water, which they generously shared with their neighbors at no cost. Later, the road bordering their farm was named Keller Springs Road.
-  Keller purchased additional land in the Upper White Rock area, eventually totaling more than 650 acres, making him one of the largest African American landowners and farmers in Dallas County at the time. He used his resources to uplift the Upper White Rock community. In 1886, Keller helped found Christian Chapel CME Church, which was located on Celestial Road until 1954, when it relocated to Montfort Drive. Three years later, Keller, Giles Armstrong and George Coit purchased land later designated as a cemetery for their community.
-  That cemetery, now known as White Rock Cemetery Garden of Memories, is the final resting place of his wife after her passing in 1898, Keller himself, who died in 1911 at the age of 94, and several of their children. Henry Keller’s legacy of hard work, determination and generosity continues to inspire the community. (2022)]]></description>
-    <Point><coordinates>-96.8108578686971,32.9468157636361,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Hilliard Memorial Golf Course</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>marker pending<br/><br/><b>Address:</b> 6743 Mable St., Dallas<br/><br/><b>Marker Text:</b> marker pending]]></description>
-    <Point><coordinates>-96.834336,32.840156,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Horton Cemetery</name>
@@ -198,12 +172,6 @@ RECORDED TEXAS HISTORIC LANDMARK – 2023]]></description>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[<b>Address:</b> 10 Nonesuch Rd., Dallas<br/><br/><b>Marker Text:</b> After dismissing Frank Lloyd Wright for his failure to produce a suitable design, Stanley Marcus commissioned Dallas architect Roscoe Dewitt to design this International style residence. Recognized worldwide for his innovations in fashion retailing and a significant patron of modern architecture, Marcus hosted hundreds of dignitaries here, including President Lyndon B. Johnson, Princess Grace of Monaco and global leaders in politics, fashion and the arts. Completed in 1938 and home to the Marcus family until 1994, the house is a notable example of its style in Texas. Recorded Texas Historic Landmark - 2001]]></description>
     <Point><coordinates>-96.745753,32.823855,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Martin and Charlotte Weiss</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[marker pending<br/><br/><b>Address:</b> 1241 N. Bishop Ave., Dallas<br/><br/><b>Marker Text:</b> marker pending]]></description>
-    <Point><coordinates>-96.82649,32.75858,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Mountain Creek Interurban Bridge</name>

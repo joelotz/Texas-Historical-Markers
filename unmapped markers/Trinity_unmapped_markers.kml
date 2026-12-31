@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Trinity County — Unmapped Historical Markers</name>
-  <description>THC markers in Trinity County without an HMDB id (isMissing excluded). 17 with THC coords; 0 geocoded from address; 12 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Trinity County without an HMDB id (isMissing excluded). 12 with THC coords; 0 geocoded from address; 8 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -33,18 +33,6 @@
     <Point><coordinates>-95.071937,31.257099,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Carlisle Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[FM 356, then northeast on Carlisle Cemetery Road<br/><br/><b>Address:</b> Carlisle Cemetery Road, Sebastopol<br/><br/><b>Marker Text:</b> This cemetery originally served residents of the Vaughns Mill community (later Bold Springs and then Carlisle). The settlement was named for Moses Bond, who donated property for this burial ground after coming here with family in the 1870s. The oldest marked grave here is of Civil War veteran William Cooper (d. 1867). Others interred here include area pioneers, community leaders, and two original cemetery trustees, W.E. Clark and Charity Hall. The cemetery features grave slabs, vertical stones, A false crypt and curbing. John and Alice Chessher deeded additional land in 1941 and acreage was again added in 1990. Today, the Carlisle Cemetery Association, organized in 1980, cares for this historic burial ground. Historic Texas Cemetery - 2008]]></description>
-    <Point><coordinates>-95.20239,30.871778,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Glendale Congregational Methodist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 184 Glendale Church Road, Trinity]]></description>
-    <Point><coordinates>-95.3001725660313,31.014413462209,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>John Henley Hill House</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[From the town of Trinity, go south on State Highway 19 to East Tatum Street, Turn left (east) go 2/10 mile to Pinecrest Road, turn right (south) and go 9/10 mile to driveway entrance on left.<br/><br/><b>Address:</b> 2005 Pinecrest Road, Trinity<br/><br/><b>Marker Text:</b> Sitting proudly on a hill surrounded by giant southern magnolia, oak, cedar and crepe myrtle trees, the John Henley Hill house is situated on one of the earliest plantation sites located within the Elisha Roberts Survey. John Henley Hill was born on November 30, 1839, in Richmond, Indiana. Following the death of his first wife and the mother of his two children, Phoebe E. Branson, in 1870, John married her sister, Susanna Branson, in 1871. in 1876, John and Susanna met Col. George W. Grant while participating in a knitting machine demonstration at the Centennial International Exposition. He encouraged them to relocate to Grant’s Colony in Walker County, Texas. After one year of managing the settlement, the Hill family moved to Trinity County. It is unknown where the Hills lived when they first arrived but in 1880, John Hill purchased 200 acres from S.T. Robb and began construction on this house for his family. Built from 1880 to 1882, the two-story hill house reflects elements of carpenter gothic architectural style, typical of rural architecture of the period. Features include double hung windows, narrow boxcar siding, curved arches and carved decorative sawn brackets. Multiple porches and entries to the house provide outdoor space and cover from the elements. White limestone fireplaces accent the first floor along with arched entries and natural wood elements. The John Henley Hill house stands as a representation of early Trinity County history and rural architecture. RECORDED TEXAS HISTORIC LANDMARK – 2016]]></description>
@@ -67,12 +55,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Intersection of FM 2501 and FM 2262. Marker reported damaged and in temporary storage Aug. 2020. Replacement marker is pending.<br/><br/><b>Address:</b> FM 2262, Apple Springs<br/><br/><b>Marker Text:</b> Following emancipation, African Americans in the northeast part of Trinity County formed the freedom colony of Nigton, east of Apple Springs. Many stayed close to their former plantations, working as farm laborers, engaging in share cropping or owning their own farms or ranches. The 1880s saw an increase in population and African American land ownership, and the community began to thrive with a diverse agricultural and civic landscape. Nigton was noted for its well-planned farms, fine cattle, hogs, poultry, produce and a high standard of living. Jefferson Calhoun Carter (1855-1936), a landowner, school teacher and progressive leader, was one of the first graduates from Wiley College in Marshall. He promoted pride in the community that continued past his death in 1936. Education was an integral part of the community with land donated in 1888 for a school, named Pine Island School. The community received a Rosenwald grant for a school in 1927-28 and raised over $5000 in bonds and donations. Programs were offered to elementary through high school students with four teachers and a shop room, and acted as a county training school. Noted teacher and scholar, Professor Wayne Wright Johnson (1879-1969), taught at the school from 1910 to 1950. A graduate of Prairie View A&amp;M college and a student of botany, he became the principal of the Nigton school and was committed to the education of Nigton. The community established the Mayo Baptist Church, Pine Grove colored Methodist Episcopal Church (also known as Ligon Chapel), St. John Union, Masonic Lodge and several retail stores and shops. Prohibited from white events, the community formed their own sporting events and celebrations, including baseball, basketball and community barbeques in June in celebration of Juneteenth. (2016)]]></description>
     <Point><coordinates>-94.907677,31.220828,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Pennington Baptist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[junction of FM 358 and FM 2781<br/><br/><b>Address:</b> Pennington<br/><br/><b>Marker Text:</b> In 1860 eight settlers began the Salem Baptist Church. Elder R.A. Clifton served as the first pastor. After landowner Daniel Dailey laid out Pennington in 1866, the congregation bought this land. They moved from the original church house near the cemetery and erected a structure. The name changed at the conference in 1869 to "Pennington Baptist Church". A third building was completed in 1913. The church began in 1947 providing full-time services under the pastorate of The Rev. E.P. Coe. In 1955 the fourth building was dedicated.]]></description>
-    <Point><coordinates>-95.235622,31.190875,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Prairie View United Methodist Church</name>
@@ -103,20 +85,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[5 miles southeast of Trinity on FM 356, then 1 mile south on Taylor Cemetery Road<br/><br/><b>Marker Text:</b> Georgia natives James T. Durdin (b. 1819) and his wife Sarah Washington Ricks (b. 1819) and their five children settled here on a land grant they purchased from Joel Clapp in 1851. Two of their three sons, Washington Bruce and James Francis, died in 1852 and were buried on their property at this site. In their sale of this property to James E. and Mary E. Taylor in 1857, the Durdins set aside this site which they called the Durdin's graveyard. James Durdin died in 1859 and was buried here beside his two sons. The 1860 census shows James and Mary Taylor living here with their six children. The first recorded burial of a Taylor family member was James' and Mary's granddaughter, Ida Arrenia Merrill, in 1873. James (d. 1874) and Mary Taylor (d. 1912) are buried here. The Taylors continued to bury members of their family here and about 1890 opened the graveyard to community burials. The first person outside of the Durbin and Taylor families buried here was Mrs. Joe Barnett, a resident of nearby Pegoda, in the 1890s. Citizens of Pegoda and the surrounding area used the graveyard and by the 1920s were maintaining its grounds. The Taylor Cemetery Association was formed in the 1950s. The property remained in the Taylor family until 1946.]]></description>
     <Point><coordinates>-95.302423,30.912448,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Thornton Church Community</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[10 miles west of Groveton on SH 94, then 1.5 miles on Thornton Cemetery Road<br/><br/><b>Address:</b> 1711 Thornton Church Road, Groveton<br/><br/><b>Marker Text:</b> James D. Thornton (1807-c.1870s) came to this area with his family in 1858. Traveling in a wagon train with other families from their Mississippi home, the Thorntons joined friends and relatives who had preceded them to Trinity County. A farming community was established, and much of life was centered around the Thornton Church and School, built on land donated by James D. Thornton. Farming continued to be the principal economic base until population began to decline after World War II. Many area pioneers are interred in the Thornton Church Cemetery.]]></description>
-    <Point><coordinates>-95.2879640249978,31.0457165366097,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Trinity Volunteer Fire Department</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[203 S. Elm St.<br/><br/><b>Address:</b> 203 S. Elm St., Trinity<br/><br/><b>Marker Text:</b> After a devastating fire destroyed much of the downtown Trinity district in 1910, city leaders chartered the Trinity Volunteer Fire Department on February 14, 1914. The twelve founding members elected Jim Wilkinson as chief, Jesse Renfro as assistant chief and E.C. McDonald as secretary. The additional nine members were A.L. Arnold, C.P. Goyen, S.S. Manry, H.S. McKay, O.V. Ramey, S.E. Vann, C.P. Wade, L.F. Waller and H.E. Warner. The department kept equipment in a barn on what is now Highway 19 between East Main Street and Madison Street. In 1915, the department purchased a Ford Model T, allowing them to rapidly respond to emergencies. 
-  In the 1920s, the department acquired a Ford Model A chemical truck and REO pumper. To house the new equipment, the department relocated to Railroad Street. Firefighters won second place in two pumper race competitive drill contests. By 1931, Trinity had 19 members and was considered one of the best volunteer fire departments in east Texas. The department retired the REO in 1949 and purchased a Chevrolet pumper.
-  After Chief Wilkinson’s death in 1951, others who served as chief included Jesse Renfro, Allen Chamberlin, Bert Smith, Winston Ainsworth, Pete Trow and Coby Smith. Under the leadership of Chief Hayne Huffman in the 1970s, the department made several upgrades, including three new trucks and a new fire station at South Elm Street and Madison Street. From this site, the firefighters responded to a big fire in 1975 that burned half a city block on the west side of Robb Street. The fire was extinguished due to the firefighters’ skill and assistance rendered from Huntsville and Crockett Fire Departments. For over 100 years, the Trinity Volunteer Fire Department has faithfully and skillfully served the city. (2023)]]></description>
-    <Point><coordinates>-95.376259,30.946126,0</coordinates></Point>
   </Placemark>
 </Document>
 </kml>

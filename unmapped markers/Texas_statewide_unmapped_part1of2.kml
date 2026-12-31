@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Texas — Unmapped Historical Markers 1/2</name>
-  <description>Part 1 of 2, cut west to east with counties kept whole. Every THC marker in Texas without an HMDB id, excluding isMissing, isPrivate and isActive=False rows. 1577 placemarks across 148 counties (627 on field-verified coords, the rest on THC estimated coords); statewide, 825 further markers are omitted for having no coordinate at all. Orange pins (74) are isPending=True — the marker may not be installed yet. Split into 1 folders because Google My Maps caps a layer at 2,000 features.</description>
+  <description>Part 1 of 2, cut west to east with counties kept whole. Every THC marker in Texas without an HMDB id, excluding isMissing, isPrivate and isActive=False rows. 1518 placemarks across 146 counties (604 on field-verified coords, the rest on THC estimated coords); statewide, 813 further markers are omitted for having no coordinate at all. Orange pins (69) are isPending=True — the marker may not be installed yet. Split into 1 folders because Google My Maps caps a layer at 2,000 features.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -15,8 +15,8 @@
     </IconStyle>
   </Style>
   <Folder>
-    <name>Archer–Zavala (1577 markers)</name>
-    <description>148 counties: Archer, Armstrong, Atascosa, Bandera, Bastrop, Baylor, Bee, Bell, Bexar, Blanco, Bosque, Brewster, Brown, Burnet, Caldwell, Callahan, Cameron, Carson, Childress, Clay, Cochran, Coleman, Comal, Comanche, Concho, Cooke, Coryell, Cottle, Crane, Crockett, Crosby, Culberson, DeWitt, Deaf Smith, Denton, Dickens, Dimmit, Duval, Eastland, Ector, Edwards, El Paso, Ellis, Erath, Falls, Fayette, Fisher, Frio, Gaines, Garza, Gillespie, Goliad, Gonzales, Gray, Guadalupe, Hale, Hall, Hamilton, Hardeman, Haskell, Hays, Hidalgo, Hill, Hood, Howard, Hudspeth, Irion, Jack, Jeff Davis, Jim Hogg, Jim Wells, Johnson, Jones, Kendall, Kerr, Kimble, King, Kinney, Kleberg, La Salle, Lamb, Lampasas, Lavaca, Lee, Lipscomb, Live Oak, Llano, Lubbock, Mason, Maverick, McCulloch, McLennan, McMullen, Medina, Menard, Midland, Milam, Mills, Mitchell, Montague, Nolan, Nueces, Ochiltree, Oldham, Palo Pinto, Parker, Pecos, Potter, Presidio, Randall, Reagan, Real, Reeves, Refugio, Runnels, San Patricio, San Saba, Schleicher, Scurry, Shackelford, Somervell, Starr, Stephens, Sterling, Stonewall, Sutton, Swisher, Tarrant, Taylor, Throckmorton, Tom Green, Travis, Upton, Uvalde, Val Verde, Victoria, Ward, Webb, Wheeler, Wichita, Wilbarger, Willacy, Williamson, Wilson, Wise, Young, Zapata, Zavala</description>
+    <name>Archer–Zavala (1518 markers)</name>
+    <description>146 counties: Archer, Armstrong, Atascosa, Bandera, Bastrop, Bee, Bell, Bexar, Blanco, Bosque, Brewster, Brown, Burnet, Caldwell, Callahan, Cameron, Carson, Childress, Clay, Cochran, Coleman, Comal, Comanche, Concho, Cooke, Coryell, Cottle, Crane, Crockett, Crosby, Culberson, DeWitt, Deaf Smith, Denton, Dickens, Dimmit, Duval, Eastland, Ector, Edwards, El Paso, Erath, Falls, Fayette, Fisher, Frio, Gaines, Garza, Gillespie, Goliad, Gonzales, Gray, Guadalupe, Hale, Hall, Hamilton, Hardeman, Haskell, Hays, Hidalgo, Hill, Hood, Howard, Hudspeth, Irion, Jack, Jeff Davis, Jim Hogg, Jim Wells, Johnson, Jones, Kendall, Kerr, Kimble, King, Kinney, Kleberg, La Salle, Lamb, Lampasas, Lavaca, Lee, Lipscomb, Live Oak, Llano, Lubbock, Mason, Maverick, McCulloch, McLennan, McMullen, Medina, Menard, Midland, Milam, Mills, Mitchell, Montague, Nolan, Nueces, Ochiltree, Oldham, Palo Pinto, Parker, Pecos, Potter, Presidio, Randall, Reagan, Real, Reeves, Refugio, Runnels, San Patricio, San Saba, Schleicher, Scurry, Shackelford, Somervell, Starr, Stephens, Sterling, Stonewall, Sutton, Swisher, Tarrant, Taylor, Throckmorton, Tom Green, Travis, Upton, Uvalde, Val Verde, Victoria, Ward, Webb, Wheeler, Wichita, Wilbarger, Willacy, Williamson, Wilson, Wise, Young, Zapata, Zavala</description>
   <Placemark>
     <name>Alex Albright</name>
     <styleUrl>#normal</styleUrl>
@@ -36,22 +36,10 @@
     <Point><coordinates>-98.6594827722182,33.5144724162578,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Lake Creek Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[6 mi. N of Scotland on US 281, then E on Lake Creek Rd.<br/><br/><b>Address:</b> Scotland<br/><br/><b>County:</b> Archer<br/><br/><b>Marker Text:</b> In the late 1800s, this part of Texas was open range. After the U.S. government removed Native American tribes to Indian Territory (Oklahoma), new settlers began arriving as early as 1874. Disputes between ranchers, who favored the open range, and homesteading farmers divided the settlers, but Archer County organized in 1880, despite opposition. Early farmers in what became the Lake Creek community included the Gant, Edgin and Presley families, as well as Edward A. and Fannie McDonald, who, c. 1900, buried a visiting relative, known today only as Grandma Crisp, on their land. Hers is the first marked grave at this location, which the McDonalds donated to the county for use as a community cemetery in 1908. A school and church later developed, and residents maintained the burial ground and held Decoration Day services. In 1981, descendants of those buried here joined others from the community to form a cemetery association. Four years later, the county conveyed the property to the group, which continues to preserve the cemetery, the final resting place of military veterans and generations of area residents. Historic Texas Cemetery - 2002]]></description>
-    <Point><coordinates>-98.473257,33.748037,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Sheriff E. Harrison Ikard</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[west side of courthouse lawn, Highway 79, Center Street, Archer City.<br/><br/><b>Address:</b> 100 South Center Street, Archer City<br/><br/><b>County:</b> Archer<br/><br/><b>Marker Text:</b> This stone is erected to the memory of Sheriff E. Harrison Ikard by the Commissioner's Court, American Legion and local friends in recognition of a man who holding sacred a public trust answered duties call; fearless unto death, September 22, 1925.]]></description>
     <Point><coordinates>-98.6255360098425,33.5951274942953,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Site of Early Bowman Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[From Holliday, take FM 368 South 1 mile to FM 1954 and follow FM 1954 about 4 miles east.<br/><br/><b>Address:</b> Holliday<br/><br/><b>County:</b> Archer<br/><br/><b>Marker Text:</b> Organized as "Wichita Class" in Stringtown (now Bowman) by settlers from northern U.S. For years German and English services were held in 1888. A parsonage was built beside the schoolhouse where members worshipped. In 1893 congregation was named "Bowman" in honor of Bishop Thomas Bowman. A church building was erected in 1897. In 1901 both church and parsonage were moved one mile south of town to this site. The church played host to 5 annual church conferences, 1900-1920. In 1932 it merged with First Church of Wichita Falls. (1970) Erected by Walter Ford annd Bowman Community.]]></description>
-    <Point><coordinates>-98.5766693537471,33.8125499460449,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>The D. S. Dudley Show</name>
@@ -150,12 +138,6 @@
     <Point><coordinates>-97.353052,30.098593,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Antioch Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[6 mi. east of Bastrop, 3 mi. north on CR 154 at intersection w/CR 146<br/><br/><b>Address:</b> Bastrop<br/><br/><b>County:</b> Bastrop<br/><br/><b>Marker Text:</b> This cemetery is the only remaining physical evidence of a once thriving farming community. Originally located 1.25 miles northwest of here, it was in use before the Civil War. The cemetery and an associated church-school building were moved to this site on the Gotier Trace in 1882. The earliest marked grave, that of infant Benno Goerner, dates to that year. Among the nearly 100 graves are those of pioneer families of Bastrop County; veterans, including Confederate soldiers of the Civil War; and victims of many diseases, a majority of them children. (1996)]]></description>
-    <Point><coordinates>-97.182830,30.109490,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>B. D. Orgain House</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[SW corner Church and Cedar streets<br/><br/><b>Address:</b> 1508 Church St., Bastrop<br/><br/><b>County:</b> Bastrop<br/><br/><b>Marker Text:</b> This double-galleried Victorian residence was constructed in 1888 for Benjamin Darby Orgain (1843 - 1917), a prominent area banker, attorney, and civic leader. His wife Drucilla (Johnston) (d. 1931) was an assistant teacher in the local Colorado Institute. The exterior of their home features intricate detailing and fishscale shingling. The interior includes woodwork of pine, cherry, mahogany, and walnut. Orgain family members owned the house until 1947. Recorded Texas Historic Landmark - 1981]]></description>
@@ -174,12 +156,6 @@
     <Point><coordinates>-97.3207455881629,30.1114711870065,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Camp Swift</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[8 miles south of Elgin on SH 95 at Texas Army National Guard<br/><br/><b>Address:</b> Elgin<br/><br/><b>County:</b> Bastrop<br/><br/><b>Marker Text:</b> Named for Major General Eben Swift (1854-1935), Camp Swift, established primarily for infantry division training, was a major military training facility for 300,000 men and women during World War II. The camp was active from May 1942 until July 1946, and covered nearly 56,000 acres. Shaped like a triangle, the reservation was like a self-contained city and included 2,750 buildings. The camp had the capacity to house and train 45,000 people. The 95th, the 97th, and the 102nd Infantry divisions and the 10th Mountain Division trained here during the war. The 2nd Infantry Division was processed through the camp after the war. More than 32,000 casualties were suffered by these five divisions. The camp also provided training for more than 100 separate non-divisional combat and other support units, and the only nurses combat training program in Texas. About 4,800 German prisoners of war were also held at Swift. At the end of world War II the camp shifted from war-time training to processing more than 12,400 officers and enlisted personnel from the service to civilian life. On June 30, 1946, the camp became inactive, and utilization was transferred from the U.S. Army to the State of Texas in December 1948. (1996)]]></description>
-    <Point><coordinates>-97.315326,30.219215,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>D. O. Hill House</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Olive St., E side between NE 5th and NE 6th streets<br/><br/><b>Address:</b> 502 Olive St., Smithville<br/><br/><b>County:</b> Bastrop<br/><br/><b>Marker Text:</b> RTHL medallion only]]></description>
@@ -190,12 +166,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[<b>County:</b> Bastrop<br/><br/><b>Marker Text:</b> Texas Cemetery Medallion]]></description>
     <Point><coordinates>-97.377770,30.348770,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>First Christian Church (Disciples of Christ) of Smithville</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[4th and Burleson, Smithville<br/><br/><b>Address:</b> 400 Burleson St, Smithville<br/><br/><b>County:</b> Bastrop<br/><br/><b>Marker Text:</b> Formed in 1896, this congregation worshiped originally at Maney's Opera House and later shared the Cumberland Presbyterian facility. The Disciples erected this church structure in 1903. Builders were Chester H. Turney, a member of this fellowship, and his brother Major M. Turney, of the Presbyterian congregation. The building has a bell tower above the entrance vestibule. Stained glass transoms decorate the windows. Recorded Texas Historic Landmark - 1979]]></description>
-    <Point><coordinates>-97.161812,30.008112,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Governor Sayers House</name>
@@ -238,12 +208,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[806 Jefferson St., Bastrop<br/><br/><b>Address:</b> 806 Jefferson St., Bastrop<br/><br/><b>County:</b> Bastrop<br/><br/><b>Marker Text:</b> Located among a number of homes built in the 19th century by German immigrants to Bastrop, this house was built between 1887 and 1890 for Charles and Maria Kleinert. Fellow German immigrant and local innkeeper A. L. Hoppe bought the property in 1890, and it remained in his family until 1961. A fine example of eclectic Victorian-era design, the house features pedimented architraves, jigsawn porch details, and a distinctive octagonal bay. Recorded Texas Historic Landmark - 1990]]></description>
     <Point><coordinates>-97.3164090906502,30.1089714770194,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Leah Moncure, P.E.</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/><b>Address:</b> 1601 Main St., Bastrop<br/><br/><b>County:</b> Bastrop]]></description>
-    <Point><coordinates>-97.320068,30.116888,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Margaret Chambers Home</name>
@@ -377,24 +341,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[400 Main St., Smithville<br/><br/><b>Address:</b> 400 Main St., Smithville<br/><br/><b>County:</b> Bastrop<br/><br/><b>Marker Text:</b> John C. Yerger, 1840 settler from Mississippi, and son-in-law, John W. Hill (1836 - 1928), native of Bastrop County, built this Colonial home, 1887. Moved family store also from Alum Creek to site of Smithville, laid out as a division point on M. K. &amp; T. Recorded Texas Historic Landmark - 1965]]></description>
     <Point><coordinates>-97.1592279137711,30.009693479076,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Mary's Creek School</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[5 mi. E, cor of FM 1152 and CR 451<br/><br/><b>Address:</b> Bomarton<br/><br/><b>County:</b> Baylor<br/><br/><b>Marker Text:</b> In 1906, the Wichita Valley Railroad built from Seymour to Abilene, establishing the town of Bomarton and consolidating settlement here. Mary's Creek School was one of 38 rural schools in Baylor County. Trustees organized the school in February 1908 and built a schoolhouse soon after. The original building was one room, with a second classroom added about 1926. Additional structures included boys' and girls' outhouses, a coal house, a cistern and a teacherage. The peak attendance for Mary's Creek School was 69 pupils in 1930-31. By 1948 area children attended Bomarton School, and through consolidation, Seymour was the only school district in the county by 1955. (2007)]]></description>
-    <Point><coordinates>-99.340828,33.489112,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Round Timber Baptist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[.5 mi. S of intersection of FM 2374 and FM 1285<br/><br/><b>Address:</b> Seymour<br/><br/><b>County:</b> Baylor<br/><br/><b>Marker Text:</b> The Round Timber community was named by an unknown early settler for a nearby round clump of oaks located near the Salt Fork of the Brazos River. The community became Baylor County's first permanent Anglo settlement when the Stevens, Mills and Hamby families arrived in 1874. By 1879, Round Timber was the home of a store, blacksmith shop and log school, and Alex M. Burnham was appointed as the first postmaster. A church, cotton gin and doctor's office were later added. The community was moved four miles northwest in the mid-1890s. By 1884, non-denominational Sunday services were held in Round Timber. The first written mention of a Baptist congregation was made in church minutes in September 1890. In 1898, the congregation changed its name from Post Oak to Round Timber Church and was later organized as a Missionary Baptist Church. On June 21, 1925, the church was officailly named Round Timber Baptist Church, a name that was retained until the church's closure in the early 1960s. Land was purchased in 1897 by trustees of the Methodist Episcopal Church and a building project that included members of the community from all denominations produced a worhsip facility later that year. Although it is not known when the Methodists stopped holding services, the building was sold to the trusees of the Round Timber Baptist Church in 1934. Church records show consistent activity in support of missions, both foreign and local, as well as support of the Buckner Orphans Home. A community reunion has been held regularly since the 1950s for former citizens and descendants of the community and is now held annually at the Round Timber Cemetery. (2009)]]></description>
-    <Point><coordinates>-99.070704,33.4385,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Round Timber Community</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[from Seymour, take SH 114 SE about 8 mi. to FM 1285 S. - follow FM 1285 to FM 2374, and follow FM 2374 South to Round Timber Cemetery.<br/><br/><b>Address:</b> Seymour<br/><br/><b>County:</b> Baylor<br/><br/><b>Marker Text:</b> Named for round clumps of oaks. Pioneered by C. C. (Lum) Mills, 1863, but soon abandoned to Indians, site became the first permanent settlement in Baylor County when reopened in 1874 by T. K. Hamby, C. C. and W. B. Mills, John W. Stevens and Tom Whitworth. Post Office opened in 1879 with A. C. Burnham as postmaster. In school built in 1879, first teacher was Eliza Mitchell. Town had stores, barber and blacksmith shops, 1880s. The church was built by Methodists, 1879, sold to Baptists, 1933. The burial ground, dating from 1870, was deeded 1962 by J. Hop Parker to the cemetery association. Incise on back: Marker sponsored by Harry and Helen Portwood. 1972.]]></description>
-    <Point><coordinates>-99.071792706523,33.4280820830251,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Benjamin Dudley Tarlton Dougherty</name>
@@ -1357,22 +1303,10 @@ RECORDED TEXAS HISTORIC LANDMARK – 2022]]></description>
     <Point><coordinates>-103.244224523646,30.2080732844011,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Adams-Shaw House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 1100 NE Interstate 410 Loop, Brownwood<br/><br/><b>County:</b> Brown<br/><br/><b>Marker Text:</b> This house was erected about 1876 for George H. Adams (1842-1920), a rancher and former Texas Ranger, whose cattle brand was carved into the front step. English-born stonemason William Frederick Morton (1851-1926) built it of sandstone quarried in nearby Willis Creek. The structure was purchased in 1908 by Laura (d. 1944) and Colin McKeever Shaw (1850-1944). It was restored and enlarged after 1945 by their son, Neil K. Shaw (1901-1969), and his wife, Maud Dabney Shaw. Recorded Texas Historic Landmark - 1975]]></description>
-    <Point><coordinates>-98.995117,31.694355,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Antioch Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[S on FM 1467, 1 mi. E on CR 294<br/><br/><b>Address:</b> Blanket<br/><br/><b>County:</b> Brown<br/><br/><b>Marker Text:</b> This burial ground has served the community of Antioch since the late 19th century. In December 1880, W.H. and Mattie l. Grazier, early area settlers, deeded the land to Brown County for educational and cemetery purposes. Residents built a combination church and school building nearby, and this site became a focal point for community gatherings. The school eventually merged with another local district before becoming part of the Blanket school system. The earliest marked graves in Antioch Cemetery, both dating to 1881, are those of Eugene Bettis and an unnamed individual whose footstone bears the initials J.A.R. The northwest corner of the cemetery includes gravesites, possibly earlier, marked only by fieldstones and believed to date from the Grazier family ownership. A number of important Antioch pioneers are among those interred here, including William Andrew Turner, a Civil War veteran from Florida who received his land grant here; Civil War veteran Jesse Richard Bettis, who participated in the battles of Bull Run and Fredericksburg, and donor of additional land for the cemetery; and the Rev. Joseph Frederick Parsons, a native of Baden-baden, Germany. Veterans of later military conflicts, as well as other community leaders, are also buried here. In 1982, county commissioners deeded this property to the Antioch Cemetery Association for perpetual care of the historic burial ground. Today, the cemetery remains as a visible reminder of the early pioneers of the area who, through challenges and hardships, forged a sense of unity, strengthening the Antioch community.]]></description>
     <Point><coordinates>-98.777120,31.773340,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Bangs Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[SE part of city, bounded by 4th, 6th, and Goodwin streets<br/><br/><b>Address:</b> Bangs<br/><br/><b>County:</b> Brown<br/><br/><b>Marker Text:</b> Bangs Cemetery Established 1905 Historic Texas Cemetery - 2002]]></description>
-    <Point><coordinates>-99.127243,31.707878,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Blake Cemetery</name>
@@ -1399,12 +1333,6 @@ RECORDED TEXAS HISTORIC LANDMARK – 2022]]></description>
     <Point><coordinates>-98.981628,31.665371,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Connell Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[3 mi. SE of Brownwood on FM 2525, right on CR just before FM 2126<br/><br/><b>Address:</b> Brownwood vicinity<br/><br/><b>County:</b> Brown<br/><br/><b>Marker Text:</b> William Connell came to Texas with his family in 1834. He later served in the Republic of Texas Army, the Texas Rangers, and the Confederate Army. Connell Cemetery, believed to be one of the oldest in Brown County, was probably in use before 1861. When William and Loumisa Wills Connell buried their son William Archibald in 1866, they erected what is believed to have been the first headstone on this site. The last was that of Edward Bruce McCallum, dated 1949. Sixteen families are noted; over twenty graves remain unmarked. Connell Cemetery was deeded to Brown County in 1893. (1997)]]></description>
-    <Point><coordinates>-98.938690,31.702150,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Cross Cut Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[SH 279, 24 miles northwest of Brownwood<br/><br/><b>Address:</b> Brownwood vicinity<br/><br/><b>County:</b> Brown<br/><br/><b>Marker Text:</b> Settlement began in this area of Brown County after the Civil War when several families from southern states moved here. They formed a community, initially known as Cross Out. It became Cross Cut in 1897 when an error was made on a post office application. Caroline Pentecost Elsberry was the first person buried in this community cemetery in July 1879. The two-acre plot of land dedicated as a graveyard is believed to have been donated by Mark and Sarah Pentecost. Oil was discovered in 1923 in the Cross Cut sand formation. The small town quickly swelled to accommodate the increase in population and several new businesses were added. By 1940 the population of the town was exceeded by the number of burials in the cemetery. In 1954 the Cross Cut School consolidated with Cross Plains Schools, and the town declined thereafter. Only a few buildings and the cemetery remain. Among those buried here are early settlers and their descendants, and veterans of conflicts from the Civil War through the Vietnam War. A cemetery association was formed in 1976, and a perpetual care trust was established. The site continues to serve the area. (1997)]]></description>
@@ -1427,12 +1355,6 @@ RECORDED TEXAS HISTORIC LANDMARK – 2022]]></description>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[from Brownwood take SH 279 north about 15.5 miles; turn west on FM 1850, cross FM 585 to CR 108/110 intersection - marker at back of cemetery<br/><br/><b>Address:</b> Brownwood vicinity<br/><br/><b>County:</b> Brown<br/><br/><b>Marker Text:</b> This community cemetery has served the people of rural Brown County for more than a century. James Jackson Martin (1847-1898) and Daniel Hulse (1822-1880) each donated land for the cemetery after settling in this area prior to 1878. Later donations by A. A. Martin and F. B. Smiley enlarged the cemetery. The first person buried here was Mrs. M. C. Cain, who died in April 1878. Four months later James William Martin, two-year-old son of J. J. Martin, died and was interred here on land donated by his father. A combination school and church building was built on the west side of the cemetery in the 1870s, and later was replaced by another structure on the east side of the property. Both the Fairview Baptist Church and the Methodist Church met here. Among the more than five hundred graves in the Fairview Cemetery are those of many area pioneers. Also interred here are veterans of the Civil War, World War I, World War II, the Korean War, and the Vietnam War. In 1978, one hundred years after the first burial, a cemetery association was organized to maintain the historic graveyard. The Fairview Cemetery stands as a reminder of the area's early heritage. (1991)]]></description>
     <Point><coordinates>-99.178307,31.874807,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>First Baptist Church of Bangs</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Second and Goodwin Streets, Bangs (south of tracks)<br/><br/><b>Address:</b> Bangs<br/><br/><b>County:</b> Brown<br/><br/><b>Marker Text:</b> This congregation traces its history to 1883, when the Rev. A R. Watson and a small group of worshipers formed a Baptist congregation in the community of Mukewater. The church moved to the new town of Bangs on the Santa Fe Railroad Line in 1890 and became known as First Baptist Church. By 1891 a sanctuary was built on land granted to the church by the railroad. It was replaced by a larger structure in 1923. Throughout its history, First Baptist Church has served the community with a variety of worship, educational, and outreach programs. (1991)]]></description>
-    <Point><coordinates>-99.131294,31.712233,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>George Edward Smith</name>
@@ -1956,12 +1878,6 @@ RECORDED TEXAS HISTORIC LANDMARK – 2022]]></description>
     <Point><coordinates>-99.6249906988907,31.849573639286,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Trickham Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[RR 1176 at CR 216<br/><br/><b>Address:</b> Trickham<br/><br/><b>County:</b> Coleman<br/><br/><b>Marker Text:</b> Trickham Cemetery Established c. 1870s Historic Texas Cemetery - 2004]]></description>
-    <Point><coordinates>-99.235268,31.589479,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Western Trail Marker</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Courthouse square, Walnut at Commerce<br/><br/><b>Address:</b> Coleman<br/><br/><b>County:</b> Coleman<br/><br/><b>Marker Text:</b> This tablet commemorates the Western Trail that passed through Coleman in 1867-1895. D.A.R. Seal. Head of longhorn. "Up the Trail". Erected by the Captain Wm. Buckner Chapter of The Daughters of the American Revolution.]]></description>
@@ -2204,28 +2120,10 @@ RECORDED TEXAS HISTORIC LANDMARK – 2022]]></description>
     <Point><coordinates>-98.602913,31.900276,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Hanging Oak</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Comanche County Museum, W. city limits, on Moorman Road, .2 mile west of intersection with Hilcrest, Comanche.<br/><br/><b>Address:</b> Comanche<br/><br/><b>County:</b> Comanche<br/><br/><b>Marker Text:</b> Oak used 1874 by mob to hang Joe Hardin, Tom and Bud Dixon, kinsmen of John Wesley Hardin in reprisal for murder of Deputy Chas. Webb. Recorded Texas Historic Landmark - 1967]]></description>
-    <Point><coordinates>-98.618752,31.898134,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Hardin, John Wesley</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Comanche County Museum, located west of city limits, on Moorman Road, 2 miles west of intersection with Hilcrest, Comanche.<br/><br/><b>Address:</b> Comanche<br/><br/><b>County:</b> Comanche<br/><br/><b>Marker Text:</b> Champion gunfighter in personal combat, Hardin was brought to justice for first time for murder of Deputy Sheriff Charles Webb here in Comanche in 1874. Served 15 years in prison. On release, opened law office in El Paso, 1894. Killed at age of 42 when shot in back, 1895. (1966)]]></description>
-    <Point><coordinates>-98.618752,31.898134,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>L. B. Russell Home</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[<b>Address:</b> 801 N. Elm, Comanche<br/><br/><b>County:</b> Comanche<br/><br/><b>Marker Text:</b> Two original rooms built 1877 of rubblestone hauled to site by ox wagons. Purchased 1886 by Texas pioneers L. B. and Alice Beeman Russell, who added rooms as children grew older. Home is still occupied by descendants. Mr. Russell, who survived until 1940, was lawyer, judge, mayor, editor, historian, genealogist, linguist, poet, fiddler, Bible student and a Mason--in his late years known as "The Grand Old Philosopher of Comanche." Recorded Texas Historic Landmark - 1967]]></description>
     <Point><coordinates>-98.612778,31.904123,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Mount Pleasant Baptist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[From Comanche, take FM 2247 north about 2.5 miles to church (east side of road).<br/><br/><b>Address:</b> Comanche vicinity<br/><br/><b>County:</b> Comanche<br/><br/><b>Marker Text:</b> Organized under a brush arbor, with 21 charter members, Oct. 16, 1892. First pastor, F. M. Herring, and E. M. Moore, Jesse Cunningham and C. C. McCurdy composed the presbytery. Will Dewitt gave land, Nov. 26, 1892, on which the first building was dedicated, May 1893. Tabernacle was built in 1906 and present church, 1913. The charter members were The Revs. and Mmes. Frank Herring and Jim Fagan; Messrs. and Mmes. Will Dewitt, Jake Hodges, John Cameron, Dave Coker, Alfred Loftis and J. A. Payne; also Mrs. E. B. Farmer, Beckie Leech, Green West, Cordelia McNutt, Z. K. Smith. (1969)]]></description>
-    <Point><coordinates>-98.611565,31.936363,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Site of Indian Creek Community</name>
@@ -2244,12 +2142,6 @@ RECORDED TEXAS HISTORIC LANDMARK – 2022]]></description>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[5.5 miles northwest of Comanche on SH 36, then 2 miles northeast on FM 588, then 1 mile east on CR 144<br/><br/><b>Address:</b> Comanche vicinity<br/><br/><b>County:</b> Comanche<br/><br/><b>Marker Text:</b> This cemetery traces its history to the Concord Primitive Baptist Church, organized near this site prior to 1881. Many early graves are unmarked, though eighteen identifiable burials date from the 19th century. The earliest is that of F. M. Warren, who died in 1881. William T. Keith, who later married Warren's sister Sarah, told of driving the wagon transporting Warren's body to the cemetery. Other early burials include those of Dorcas Jones, interred here in 1883, and Warren's mother, Mary Ann, who died in 1884. Warren's father, Posey W. Warren (d. 1906), was a deacon and likely founder of Concord Church, which disbanded in 1907. R. A. Biggs was an early pastor of the church. George W. Brown (d. 1885) and his father, Confederate veteran Thomas Staton Brown (d. 1887), were members of a large family that owned surrounding lands, including a portion of the cemetery. The remainder of the original site was owned by Isaac Dye. Many early settlers of this area are interred in this graveyard. They include Civil War veterans Henry M. Dingus, James Hughes "Hood" Taylor, Posey W. Warren, Griffin E. Armstrong, James Andrews, Abiram Hiram Beene, John Wesley Bishop, Isaac Neely Brown, William M. Clark, Samuel W. Hartman and Wilburn Lafayette Robertson. Concord Cemetery became known as Taylor's Chapel Cemetery after a congregational Methodist church was organized in 1901 on land acquired from James Hughes "Hood" Taylor, an Alabama native. A tangible reminder of the area's pioneer heritage, the cemetery continues to serve the Soda Springs, Beattie and surrounding communities. (2000)]]></description>
     <Point><coordinates>-98.675540,32.005070,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Taylor's Chapel Congregational Methodist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Comanche, 9.5 mi. NW at intersection of CR 140 and CR 144<br/><br/><b>Address:</b> Comanche<br/><br/><b>County:</b> Comanche<br/><br/><b>Marker Text:</b> Taylor's Chapel Congregational Methodist Church Under a brush arbor in 1901, Rev. J.V. Havner, a Methodist circuit preacher, led area residents as they organized a Methodist congregation. In January 1902, Hood Taylor deeded approximately two acres to the church, which thereafter became known as Taylor's Chapel. Although the earliest church records have been lost, those involved in the congregation during its formative years included the Robertson, Bingham, Chapman, Vaughn and Power families. Jim Power, Jim Robertson and Sam Vineyard were important early leaders. In 1914, Rev. Hutchins S. Anglin, known as the "walking preacher," was elected pastor of the church, a position he held until 1920. Rev. Brady Claud "B.C." Slate served in the 1920s, and Rev. William Sineon "Will" Clark served in the 1930s and 1940s. In combined years of service, Rev. Gloyd Horton and Rev. J.l. Jones pastored more than 30 years, from 1949 until 1981. Although construction on the congregation's first church house began in January 1902, members have often held services outside, under brush arbors and tabernacles, since their earliest meeting in 1901. Their first sanctuary served until 1948, when a new building was dedicated. Since that time, membership has fluctuated, with rising numbers at the church's centennial anniversary in 2001. The Taylor's Chapel Congregational Methodist Church, a part of the Soda Springs Community, continues to serve as a focal point and place of worship for the surrounding rural area. (2003)]]></description>
-    <Point><coordinates>-98.675018,32.000587,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Toliver Cemetery</name>
@@ -2931,12 +2823,6 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <Point><coordinates>-106.459989,31.764807,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>[PENDING] 1966 Texas Western Basketball National Champions</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>UTEP campus<br/><br/><b>Address:</b> 500 W. University Ave., El Paso<br/><br/><b>County:</b> El Paso]]></description>
-    <Point><coordinates>-106.507865,31.775779,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>African American Suffragists in El Paso</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Second Baptist Church<br/><br/><b>Address:</b> 401 S. Virginia St., El Paso<br/><br/><b>County:</b> El Paso]]></description>
@@ -3249,108 +3135,6 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <Point><coordinates>-106.327393674462,31.6909056965016,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Boren Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Cemetery is located 500 feet W of the end of Boren Dr. and 600 feet SW of Old Waxahachie Rd.<br/><br/><b>Address:</b> Boren Dr., Waxahachie<br/><br/><b>County:</b> Ellis<br/><br/><b>Marker Text:</b> Kentucky native Michael Boren and his second wife, Mary Ann (Ridgeway) moved to this part of Texas with their children and slaves in 1847. Hers is believed to be among the earliest graves in Boren Cemetery, as she died in 1857, but 1868 is the earliest death date recorded on a stone marker. It belongs to Sidney T. Boren, the five-year-old grandson of Michael and his first wife, Bettie (Morrow). Boren and his son George donated land for this cemetery for the use of the Reagor Springs and Bethel communities. A reflection of the area's history, it contains the graves of numerous military veterans and members of Ellis county pioneer families. (2001)]]></description>
-    <Point><coordinates>-96.7442858563942,32.3135152936183,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Ellis County Courthouse</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Courthouse Square on Main St., Waxahachie<br/><br/><b>Address:</b> Waxahachie<br/><br/><b>County:</b> Ellis<br/><br/><b>Marker Text:</b> Built 1895-1897 of Texas granite, limestone, marble. Over east door, sculptor carved face of beautiful local girl he admired. Example of Romanesque Revival building, Victorian period. The architect was J. Reilly Gordon.]]></description>
-    <Point><coordinates>-96.8479122248019,32.3856014346352,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Ellis County Farm Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Ellis Co. Farm is at the SE corner of the T-intersection of FM 878 and a NW to SE gravel road connecting FM878 and FM 879.  Cemetery is in the SE corner of the farm bordered by a white iron pipe fence.  It is on FM 879, 1.2 miles N of the intersection with FM 878.<br/><br/><b>Address:</b> Waxahachie<br/><br/><b>County:</b> Ellis<br/><br/><b>Marker Text:</b> Ellis County Farm Cemetery This fenced area marks the boundaries of what has sometimes been called the Pauper Cemetery, one of possibly three burial grounds on old county farm land that served as the final resting place for some of Ellis County's poor farm residents. County officials purchased 450 acres between 1893 and 1895 to create the farm for the support and employment of the needy. The earliest death recorded at the facility was that of Albert Estes in 1890, the last was Dave Madison in 1946. Iron pipes driven into the ground once identified the graves of some of the other 73 individuals whose names are recorded in county records. Historic Texas Cemetery-2002]]></description>
-    <Point><coordinates>-96.7925415523609,32.3889194875413,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>First Baptist Church of Ovilla</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[803 E Main<br/><br/><b>Address:</b> 803 E Main, Ovilla<br/><br/><b>County:</b> Ellis<br/><br/><b>Marker Text:</b> Area residents organized a Baptist church in September 1903. The next year, the community built a wooden tabernacle on Red Oak Creek for use by local churches, including the Baptist congregation, which participated in regular services and revivals. In 1922, the Rev. Bob Burleson became the first full-time pastor for the Baptists. Records are unclear about other early meeting spaces, but in 1936 the congregation built a sanctuary at this site, adding other facilities over time. More than 100 years after its initial organization, First Baptist still serves the community through worship, support and outreach. (2005)]]></description>
-    <Point><coordinates>-96.8857191442414,32.5266261217001,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>First United Baptist Church of Waxahachie</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 450 East U.S. Hwy 287 Bypass, Waxahachie<br/><br/><b>County:</b> Ellis]]></description>
-    <Point><coordinates>-96.822072,32.406658,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Fry - Butcher House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 501 FM 2377, Red Oak<br/><br/><b>County:</b> Ellis<br/><br/><b>Marker Text:</b> Sam and Sarah Jane "Jennie" Fry purchased 150 arces here in 1882. Aided by noted local carpenter Lewis Butcher, the Frys built this farmhouse in 1883. The house is an excellent local example of the Queen Anne architectural style and features a gable roof, turned-wood porch posts, and jig-sawn brackets and porch friezes. The property eventually passed to George A. Butcher, Jennie's son from a previous marriage, and remained in the family until 1986.]]></description>
-    <Point><coordinates>-96.7885087224903,32.5033096226838,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>George Rosson Home</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Off Mike Rd. on private property<br/><br/><b>Address:</b> Mike Rd., Milford<br/><br/><b>County:</b> Ellis<br/><br/><b>Marker Text:</b> RTHL medallion only]]></description>
-    <Point><coordinates>-96.920296,32.113338,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Jay Justin Clarke</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Southwest Corner of the intersection of N. Dallas St. and W. Knox St.<br/><br/><b>Address:</b> 119 N. Dallas St., Ennis<br/><br/><b>County:</b> Ellis<br/><br/><b>Marker Text:</b> On June 15, 1902, at a baseball field in Ennis, Texas, Jay Justin Clarke set two single game professional Minor League Baseball records. The game was unusual because it was scheduled to be played in Corsicana, but was relocated to Ennis due to Corsicana’s “Blue Laws” which prohibited the playing of the game on a Sunday. The Corsicana Oil Citys beat the Texarkana Casketmakers 51-3 that day. Clarke, who played for the Oil Citys, hit eight home runs and tallied sixteen runs batted in, records that still stand as all-time Minor League records. The actual field has been lost to history, but played a major role in Clarke’s records as the fence was estimated to be less than 210 feet from home plate.]]></description>
-    <Point><coordinates>-96.6287324552832,32.3279084126012,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Joshua Chapel A.M.E. Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 109 Aiken St., Waxahachie<br/><br/><b>County:</b> Ellis<br/><br/><b>Marker Text:</b> Organized in 1876, this congregation was named for its first pastor, the Rev. Joshua Goins, who started many African Methodist Episcopal churches across the state. Worshipers met in an old schoolhouse until this sanctuary was constructed in 1917. Designed by noted black architect W. S. Pittman, the building exhibits influences of the Romanesque Revival style and has become a landmark in Waxahachie's black community. Recorded Texas Historic Landmark - 1984]]></description>
-    <Point><coordinates>-96.839355,32.383408,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Mount Zion Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Mount Zion Road, west of Shady Grove Road and US 287<br/><br/><b>Address:</b> Mount Zion Road, Midlothian<br/><br/><b>County:</b> Ellis<br/><br/><b>Marker Text:</b> An Indian who often rested on this hill was killed by his wild prairie horse in the 1850s and buried here. Sarah Witherspoon (1832-1857), an early Anglo-American settler, was interred nearby in the first marked grave. Soon after Coleman Jenkins died in 1861, his brother Alexander (1829-1895) deeded this public burial ground. In 1873, Jenkins helped found the Mount Zion Presbyterian Church here. A church house was erected and used for school. In the early 1900s, as the population shifted, the church and school closed. The cemetery is all that remains of this pioneer community. (1979)]]></description>
-    <Point><coordinates>-96.954369,32.460945,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Phillip R. Pierce</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Crisp Cemetery, W side Shankle Rd., 0.2 mi. NW of FM 660. Map dot approximate.<br/><br/><b>Address:</b> 137 Shankle Rd., Ennis<br/><br/><b>County:</b> Ellis<br/><br/><b>Marker Text:</b> Born September 18, 1813 in North Carolina. Soldier in the Texas War of Independence. Member Madisonville Cavalry, Texas Volunteers. Died in Ellis County December 2, 1891. Erected by the State of Texas 1962]]></description>
-    <Point><coordinates>-96.5925557235803,32.3915487834208,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Sardis School</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Business 287 (Sardis Rd.), in Sardis Community, 6 mi. NW of Waxahachie<br/><br/><b>Address:</b> Sardis<br/><br/><b>County:</b> Ellis<br/><br/><b>Marker Text:</b> Children of the Sardis Community attended school in the Methodist church building from the early 1870s until a small two-room schoolhouse was constructed near this site in 1897. By 1915 the school population had grown such that a larger facility was needed. Over the years, the Sardis School system served as a source of leadership for the community. As the population dwindled and school bus service became available, consolidation with the Waxahachie school district began in 1937 and was completed in 1952. The c. 1915 schoolhouse remains in use as a community center.]]></description>
-    <Point><coordinates>-96.906876,32.432354,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Shiloh Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 7810 Shiloh Rd., Ovilla<br/><br/><b>County:</b> Ellis<br/><br/><b>Marker Text:</b> Burials in this cemetery began with Peters Colony pioneers who founded Ovilla in 1844. The earliest marked grave is that of Mary C. Patton, wife of elder James E. Patton, who died on August 14, 1851. The Pattons were among the original settlers of Ovilla. James S. and Martha Berry and the Rev. Finis E. King formally deeded land for the Shiloh Cumberland Presbyterian church and cemetery. Tombstones record the graves of a number of pastors who served the Shiloh church and many veterans of the Civil War, World Wars I and II, and Korea. Buried here also are members of fraternal lodges and two 19th-century Ovilla postmasters. (2001)]]></description>
-    <Point><coordinates>-96.8953344531512,32.5172156125237,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Shiloh Cumberland Presbyterian Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[intersection of Shiloh Rd. and FM 664, Ovilla<br/><br/><b>Address:</b> Ovilla<br/><br/><b>County:</b> Ellis<br/><br/><b>Marker Text:</b> The first organized church in Ellis county, the Shiloh Cumberland Presbyterian Church congregation was chartered with twenty members on July 25, 1847, two years before the formation of the county. The church was begun under the leadership of the Rev. Finis E. King, a pioneer area minister, with the assistance of the Rev. J.C. Provine of Paris in Lamar County. Worship services were first conducted under a brush arbor and later in a cedar log tabernacle constructed by Matt McElroy and his eight sons. In 1872, during the pastorate of the Rev. D.G. Molloy, the present frame sanctuary was completed. J.P. Laughlin built the structure using lumber from Cherokee County in East Texas. Ministers here have included such prominent early Presbyterian preachers as the Rev. King, pastor from the church's organization until his death in 1859, and the Rev. E.M. White, who was instrumental in the formation of the several Ellis County churches. Since the earliest days of settlement, the Shiloh Cumberland Presbyterian congregation has led in the development of Ovilla and the surrounding area.]]></description>
-    <Point><coordinates>-96.8901107141393,32.5173816633434,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Site of Old Hawkins Springs</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[On FM 1387, one mile east of Midlothian<br/><br/><b>Address:</b> Midlothian<br/><br/><b>County:</b> Ellis<br/><br/><b>Marker Text:</b> William Alden Hawkins (1800-67) and wife Anna Eddy (1800-95), from La Porte, IN., arrived with family at this site in May 1848, becoming first settlers in area. The family included Marcellus Tolbert (1824-96); Mary Melissa (1824-84), with her husband Harrison F. Hinkley and child Annie Lucretia; Benjamin Franklin (1828-91) and wife Mary; James Emerson (1829-1912); William Alden (1831-89); Elizabeth Ann (1838-1903); David Peter (1838-63); John Wesley (1841-76); and George Washington (1842-1931). As a member of Peters Colony, Wm. A Hawkins and adult children claimed about 2500 acres of land. In a critical period of 28 days prior to July 1, 1848, logs were cut and hauled from Dallas County cedar brakes to build five houses, to sustain the claims. Hawkins Spring, about 100 feet from the Wm. A Hawkins' home supplied water for all households and often for passers-by. Upon the organization of Ellis County in 1850, William A. Hawkins (1800-67) was appointed first Chief Justice (County Judge). Currently situated on Hawkins' family lands are part of Midlothian business district east of Santa Fe Railroad, on the Wm. A Hawkins' survey; Northridge Shopping Center, on Harrison Hinkley survey; First United Methodist Church, on B.F. Hawkins' survey.]]></description>
-    <Point><coordinates>-96.9810706160137,32.4880130487545,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Trippet-Shive House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[209 N. Grand Ave., Waxahachie<br/><br/><b>Address:</b> 209 N. Grand Ave., Waxahachie<br/><br/><b>County:</b> Ellis<br/><br/><b>Marker Text:</b> Completed in 1896 for banker and civic leader H.W. Trippet (b.1853), this residence was later sold to Walter E. Shive (b.1873), who owned a successful Waxahachie seed, grain, and coal store. Exhibiting influences of the Queen Anne and Shingle styles of architecture, the Trippet-Shive house is indicative of the houses built in this neighborhood at the turn of the century. Interesting features include the cedar fish-scale shingles, wraparound porch, and octagonal tower.]]></description>
-    <Point><coordinates>-96.862213,32.398426,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Bluff Dale Tabernacle</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Corner of Glenn and Dennis streets<br/><br/><b>Address:</b> Bluff Dale<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> This tabernacle was built about 1906 on land given by Andrew Jackson Glenn, donor of the Bluff Dale townsite. The scene of many community events, including plays, singings, funerals and a high school graduation, the structure was primarily used for early camp meetings. Conducted for all area denominations and lasting for days, the revivals served as a source of community identity. The tabernacle is now used for an annual homecoming celebration. Recorded Texas Historic Landmark - 1982]]></description>
-    <Point><coordinates>-98.021011,32.347828,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Bowman Ridge Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[6 miles south of Stephenville on FM 914, then 1.2 miles southwest on CR 275, then 1.1 mile south on CR 273<br/><br/><b>Address:</b> Stephenville vicinity<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> The namesake of Keith's Branch Community, A. B. Keith, deeded one acre of land to the Primitive Baptist Church around this site for use as a burial ground in February 1885. The earliest known grave in the cemetery is that of Wilson H. Benson, who was born in January 1886 and died that November. Confederate veteran J. N. Hamrick was interred here in 1895. In time, the area became known as Bowman Ridge for pioneer Benjamin Bowman who gave land for a schoolhouse. The graves of children buried before the 20th century are a testament to the often harsh conditions of pioneer life. In the year 2000, there were about 60 graves in the old cemetery and an additional 11 with illegible tombstones. The cemetery continues as a chronicle of Erath County. (2000)]]></description>
@@ -3367,12 +3151,6 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[From Stephenville, take FM 205 E. about 10 mi. to junction with FM 2481.<br/><br/><b>Address:</b> Stephenville vicinity<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> Originally known as Elm Grove School, the Cedar Point School began about 1860 in a log cabin nearly 2 miles east of this site. In 1894 J. J. Davidson donated three acres of land here to the community. The school built on this site housed one teacher and 40-50 students. The first building was destroyed by a windstorm in 1908, and the rebuilt structure was destroyed by fire in 1928. The school was a meeting place for the surrounding area, and was deeded to the community after the school closed in 1948. Cedar Point School continues to be used as a center for local events and activities. (1996)]]></description>
     <Point><coordinates>-98.030243,32.262138,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Chalk Mountain Masonic Lodge #894 A.F. &amp; A.M.</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[327 CR 198. Map dot approximate.<br/><br/><b>Address:</b> 327 CR 198, Stephenville<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> Fourteen charter members organized Chalk Mountain Masonic Lodge on Dec. 8, 1904. Joe Dotson was elected the first worshipful master. Lodge member J.H. Underwood built a two-story frame building by 1908 with a first floor grocery store and second story lodge assembly space. Meetings occurred on Saturdays on or after a full moon. The store closed in the 1930s but the lodge continued to meet on the upper floor until 1989. Stacy Bright donated a new one-acre site about 1/4 mile away. At the new location, the lodge built a concrete block first floor, then moved the original historic second floor on May 6, 1989. The lodge continues with a dedicated band of masons in service to the area. (2022)]]></description>
-    <Point><coordinates>-97.9079571134093,32.1541896111355,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Clairette Cemetery</name>
@@ -3609,12 +3387,6 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <Point><coordinates>-96.762221,29.888203,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Compton-Zapp House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Market &amp; Washington St., Fayetteville.<br/><br/><b>Address:</b> Fayetteville<br/><br/><b>County:</b> Fayette<br/><br/><b>Marker Text:</b> This property has been owned by a number of Fayetteville residents over the years, including William Compton, Dr. Jethro Jackson, Antone and Minnie Pohl, and Hugo Zapp, Sr. Dr. Jackson was a charter member of the Fayetteville Masonic Lodge, and Hugo Zapp was a prominent merchant. This home dates to the 19th century, and its central hall plan is typical of Texas vernacular homes of the time. It remained in the Zapp family from 1865 until 1945. Recorded Texas Historical Landmark-1985.]]></description>
-    <Point><coordinates>-96.677597,29.904909,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Dr. William P. Smith</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Fayetteville Cemetery, FM 1291 South of Tracks, SE side of town, Fayetteville<br/><br/><b>Address:</b> Fayetteville<br/><br/><b>County:</b> Fayette<br/><br/><b>Marker Text:</b> A veteran of the Texas War for Independence and regimental surgeon at San Jacinto Erected by the State of Texas 1962]]></description>
@@ -3747,12 +3519,6 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <Point><coordinates>-96.920710,29.684360,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Spacek House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Town Square, one house north of corner of Main &amp; Washington St., Fayetteville.<br/><br/><b>Address:</b> Fayetteville<br/><br/><b>County:</b> Fayette<br/><br/><b>Marker Text:</b> A good example of an evolutionary structure, this home was probably half its current size when it was built in the late 19th century for members of the Forres family. It was occupied by Otto and Laura Forres when a 1920s fire in a neighboring saloon spread to the south wall of the house, requiring replacement of siding and windows. The Forres' daughter, Minna Spacek, inherited the German vernacular home in 1933, and it remained in the family until 1978. Recorded Texas Historic Landmark - 1983]]></description>
-    <Point><coordinates>-96.676086,29.903744,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Stephen's Chapel Methodist Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[<b>Address:</b> 104 Schulz Ave., Schulenburg<br/><br/><b>County:</b> Fayette]]></description>
@@ -3781,12 +3547,6 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[E. Travis St.<br/><br/><b>Address:</b> La Grange<br/><br/><b>County:</b> Fayette<br/><br/><b>Marker Text:</b> --]]></description>
     <Point><coordinates>-96.877380,29.905056,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>The Sladek-Hillman House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[SW corner of N. Rusk St. (SH 159) and W. Market St. (FM 955).<br/><br/><b>Address:</b> 209 N. Rusk St., Fayetteville<br/><br/><b>County:</b> Fayette<br/><br/><b>Marker Text:</b> R. J. Sladek, a Bohemian immigrant, built this home about 1896. In 1899 ownership was transferred to Anna Hillman, the widow of Ludwig Hillman, one of the early settlers of the Fayetteville area. She lived in the house until her death in 1923. The interior of the Victorian cottage features 12-foot ceilings and millwork carvings of intricate detail. The front porch columns are bracketed and the bay window is decorated with fish scale siding. Recorded Texas Historic Landmark - 1979]]></description>
-    <Point><coordinates>-96.677895,29.903210,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Townsend-Bremer House</name>
@@ -3943,20 +3703,6 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[IS Hwy. 280 and FM 783<br/><br/><b>Address:</b> Harper<br/><br/><b>County:</b> Gillespie<br/><br/><b>Marker Text:</b> Organized in 1881 as the Barnett Spring Presbyterian Church, this congregation originally met in a schoolhouse. The fellowship moved to Harper in 1901 and erected this frame church on land donated by Arch Austin. Sale of property given by R. W. Crosley helped finance the construction. In 1903 a bell was purchased for the belfry. This structure housed the Harper School in 1906 and again in the 1940s. It also served as a worship site for other denominations. Recorded Texas Historic Landmark - 1976]]></description>
     <Point><coordinates>-99.2529019903985,30.3008443519025,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Julius and Sophie Splittgerber</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[302 W. Schubert St.<br/><br/><b>Address:</b> 302 W. Schubert St., Fredericksburg<br/><br/><b>County:</b> Gillespie<br/><br/><b>Marker Text:</b> Julius Theodor Splittgerber (1819-1897) was a German immigrant and prominent member of early Fredericksburg.  He was born in Brandenburg, Germany to David (1741-1823) and Johanna Susanna Sophia Seiffert (1764-1829) von Splittgerber. Julius attended the University of Breslau to study farming. After graduation, he entered required military service and achieved the rank of second lieutenant in 1842. Splittgerber joined an endeavor led by Prince Carl von Solms Braunfels to settle German emigrants in Texas, arriving in 1845 on board the Arminius.  
-   In 1848, newly settled in the outpost town of Fredericksburg, he married Sophie Dorothee Miehe (c. 1832-1906) of Gadenstedt, Hanover. The couple had nine children: Carl (1850-1851), Theodor (1851-1927), Ida (1853-1935), Emma (1856-1943), Clara (1858-1862), Nina (1860-1928), Hulda (1863-1865), Elfriede (1866-1948) and Julius Alex (1869-1946). Julius Theodor operated a quarry and lime kiln. Around 1851, the Splittgerbers constructed a limestone house at what is now the corner of Schubert and Orange Streets. He resigned his Prussian army commission in 1853 and became an American citizen.
-  When the Gillespie County sheriff died in 1862, Julius stepped in to serve the remainder of the term. However, his determination not to fully endorse the Confederates’ cause brought increasing social pressure. Splittgerber decided to move to Menard in the 1870s, but the plan was financially disastrous. He spent the last twenty years of his life writing early historical accounts of Gillespie County and tutoring. Sophie decided to live with their children who had moved to Mason. Julius is buried in the family plot at Pioneer Rest Cemetery in Menard; Sophie is buried in the family plot at Gooch Cemetery in Mason. (2023)]]></description>
-    <Point><coordinates>-98.873866,30.279922,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Krieger-Geyer House</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/><b>Address:</b> 512 W. Creek Street, Fredericksburg<br/><br/><b>County:</b> Gillespie]]></description>
-    <Point><coordinates>-98.881301,30.278084,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Lower South Grape Creek School</name>
@@ -7568,12 +7314,6 @@ RECORDED TEXAS HISTORIC LANDMARK – 2023]]></description>
     <Point><coordinates>-99.962877,31.961276,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>First Methodist Church of Winters</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Corner of Church and Parsonage Streets,  Winters<br/><br/><b>Address:</b> Church &amp; Parsonage St., Winters<br/><br/><b>County:</b> Runnels<br/><br/><b>Marker Text:</b> Site of the first church building at Winters and oldest Methodist church site in Runnels County. The congregation was organized in 1891, under George D. Wilson, pastor. For eight years, they shared the local school building with other denominations. The first church building -- a frame structure -- was erected on this site in 1899 under the pastorate of John Wesley Bowden, pioneer circuit rider. In 1911 a large tabernacle, also frame, was built near the first church, which was moved to Hatchell in 1912. The tabernacle was unique in that its sides could be opened to receive cool breezes in the summer. It was used for services until the third church was erected, in 1913. Subsequently, it housed summer revivals and large community gatherings. It also substituted as a sanctuary at necessary times. The third church -- a steepled, red brick building -- served for 11 years, until the present brick church was erected, at a cost of $40,000. In 1925 parishioners literally placed $8,500.50 in cash on a barrelhead one Sunday to retire the church building debt and, incidentally, to act out the familiar saying. A church building has stood on this corner -- and worship has been held here -- each Sunday since 1899.]]></description>
-    <Point><coordinates>-99.964325,31.958836,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>First United Presbyterian Church</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[<b>Address:</b> Ballinger<br/><br/><b>County:</b> Runnels]]></description>
@@ -7584,12 +7324,6 @@ RECORDED TEXAS HISTORIC LANDMARK – 2023]]></description>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[420 Strong Street, Ballinger<br/><br/><b>Address:</b> 420 Strong St., Ballinger<br/><br/><b>County:</b> Runnels<br/><br/><b>Marker Text:</b> --]]></description>
     <Point><coordinates>-99.943756,31.739416,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>James Petty Flynt</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Evergreen Cemetery (Ballinger) US 67 southwest city limits, Ballinger<br/><br/><b>Address:</b> US 67, SW of Ballinger, Ballinger<br/><br/><b>County:</b> Runnels<br/><br/><b>Marker Text:</b> Sheriff of Runnels County 1908-1914; 1920-1924. Elected at age 30. Last man to hold combined post of tax collector-sheriff in county. His activities as law officer included Texas Ranger service in World Wars I and II. He was elected secretary-treasurer of Runnels County Fair Association at its organization in 1911. He also served with the state game department from 1924 to 1940. In 1899 he married Carrie Jane Patterson. They had 7 children.]]></description>
-    <Point><coordinates>-99.965820,31.716146,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Lynn - Hathaway Building</name>
@@ -8124,13 +7858,6 @@ RECORDED TEXAS HISTORIC LANDMARK – 2023]]></description>
     <Point><coordinates>-99.8276098688965,32.2860563869149,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Hendrick Medical Center</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Hendrick Medical Center at main entrance, facing S toward N. 18th Street<br/><br/><b>Address:</b> 1900 Pine St., Abilene<br/><br/><b>County:</b> Taylor<br/><br/><b>Marker Text:</b> In 1915, Millard A. Jenkens (1872-1962), the new pastor of Abilene’s First Baptist Church, saw a need for a hospital that prioritized serving all people, whether or not they were able to pay for treatment. His congregation shared his vision and donated $35,000 to establish a Baptist hospital. A committee formed of First Baptist congregants and officials from Simmons college (now Hardin-Simmons University). Judge Clifton Mott Caldwell and his wife, Cora (Keathley) Caldwell, donated six acres for a Baptist hospital. David S. Castle designed the 52-bed facility, which opened on September 15, 1924, as the West Texas Baptist Sanitarium. The hospital’s modern facilities included three operating rooms, three elevators and an x-ray department. The hospital also hosted a nursing school. Notable early leaders include Earl Matthew Collier (1898-1981), the longest serving superintendent from 1929-1970.
-  The new hospital experienced strain during the Depression. In 1936, Thomas G. Hendrick (1862-1946) and his wife, Ida (Nations) Hendrick (1866-1946), paid off the hospital’s existing debt and financed a four-story east wing, including two specialty wards for children. The hospital was renamed Hendrick Memorial Hospital in their honor. Regular additions followed, including a four-story west wing (1943), a four-story north wing (1946), a six-story service wing (1957), student nursing housing (1959), the Millie L. Anderson building (1963), Mary Meek School of Nursing building (1966), and more. In 1971, the facility was renamed Hendrick Medical Center to reflect its regional healthcare role. For 100 years, Hendrick has committed to provide high-quality healthcare in west central Texas. (2023)]]></description>
-    <Point><coordinates>-99.731188,32.471638,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>J. G. Higginbotham House</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[<b>Address:</b> Abilene<br/><br/><b>County:</b> Taylor]]></description>
@@ -8141,14 +7868,6 @@ RECORDED TEXAS HISTORIC LANDMARK – 2023]]></description>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[706 N. Cedar Street, Abilene<br/><br/><b>Address:</b> 706 N. Cedar St., Abilene<br/><br/><b>County:</b> Taylor<br/><br/><b>Marker Text:</b> Joined staff, West Texas Chamber of Commerce February 26, 1920; was office manager 40 years. Worked unselfishly through day of death. Her love for West Texas and dedication to W. T. C. ideals did much to develop regional progress. Devoted life to making West Texas a better place to live. Outstanding Women of Texas Series, 1967.]]></description>
     <Point><coordinates>-99.7349274700934,32.457058618175,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>New Light Missionary Baptist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[518 N. 6th St.<br/><br/><b>Address:</b> 518 N. 6th St., Abilene<br/><br/><b>County:</b> Taylor<br/><br/><b>Marker Text:</b> The initial Baptist church to serve African American residents of Abilene was founded in 1885, four years after the town was established by cattlemen as a stock shipping point. New Light Missionary Baptist Church was founded in 1923 by Mary Yates, Mariah Bennett, Lillian Wells and Mr. and Mrs. Sam Weir after separating from Macedonia Baptist Church, which had been established in 1898. The Rev. S.H. Hubbard was the first pastor. The newly formed congregation held worship in a small house located on Magnolia Street (now known as N. Treadway).
-  The Rev. R. F. Bonner served as pastor of New Light from 1927 through 1948. He led efforts in fundraising and construction of a new church building, erected across the street facing the original home where services were first held. This new facility was affectionately referred to as “the Little Cobblestone Church.” Due to the growing congregation, a new building was completed in 1958 under the leadership of the Rev. Alton Hurd.
-  Through its long-serving leadership, New Light is also known for its contribution to community efforts, education and the arts in the city. The church sponsored a daycare center, adult education classes, a young men’s mentoring program and a church choir which was featured on the radio and in the community. The choir was also the special guest of Governor Ann Richards at the Texas Capitol. The Rev. Dr. Leo F. Scott was the first African American to serve on the Abilene City Council. Pastors and the congregation have participated in the progressive West Texas Baptist District Association, Abilene Negro Ministerial Alliance, and the General Baptist State Convention. New Light Missionary Baptist Church continued to be an integral part of the Abilene community. (2023)]]></description>
-    <Point><coordinates>-99.726501,32.454287,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Paramount Theatre</name>
@@ -8329,13 +8048,6 @@ RECORDED TEXAS HISTORIC LANDMARK – 2023]]></description>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[marker pending<br/><br/><b>Address:</b> 1605 Leona St., Austin<br/><br/><b>County:</b> Travis<br/><br/><b>Marker Text:</b> marker pending]]></description>
     <Point><coordinates>-97.722474,30.276558,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Dr. Sidney and Helen White House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[8601 Azalea Trail<br/><br/><b>Address:</b> 8601 Azalea Trail, Austin<br/><br/><b>County:</b> Travis<br/><br/><b>Marker Text:</b> Walter Carrington, a prominent central Texas homebuilder, constructed this 1968 house for African American dentist Dr. Sidney White Jr. (1928-2002) and his wife, Helen (1932-2015). Dr. White had settled in Austin in 1958 unexpectedly, as it was his intention to establish a dentistry practice in San Antonio. A chance encounter with Hobart and Venolia Gaines convinced him to stay. In 1960, he entered general practice. Two years later, he married Helen Marie Fields. As one of the only African American dentists in Austin at the time, Dr. White co-developed the medical plaza complex at 2113 E. MLK Jr. Blvd. He was the first African American member and later president of the Austin Dental Society and later taught at Howard University College of Dentistry in Washington D.C. Helen, a graduate of Samuel Huston College, taught elementary school in the still-segregated Austin ISD, including at the prestigious Highland Park Elementary School. As a socialite, she influenced black professionals to settle in Austin. The couple was committed to racial equality and uplifting African Americans in Austin. In addition to hiring a diverse staff and serving a diverse clientele, he assisted in the establishment of St. James Episcopal Church and Phases, a popular nightclub. 
-  Their sprawling mid-century modern home served as the site of lavish parties, events, meetings and ceremonies, often benefiting charitable or civic causes with key leaders and politicians in attendance. The home features vertical wood siding and arched columns. The front and side gabled roof is a low-pitched L-shape with a weeping mortar brick chimney. The house showcases a unique, upgraded ground-level brick ledge to camouflage the underpinnings of the house. Within its historic walls, Dr. Sidney and Helen White changed the social dynamic of Austin. (Recorded Texas Historic Landmark 2022)]]></description>
-    <Point><coordinates>-97.742638,30.375207,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Driskill Hotel</name>
@@ -8942,13 +8654,6 @@ west side St. Augustine Sq.<br/><br/><b>Address:</b> 202 Flores Ave., Laredo<br/
     <Point><coordinates>-100.249290534815,35.2153247020067,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Athletic Park / Spudder Park</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[701 Farris St.<br/><br/><b>Address:</b> 701 Farris St., Wichita Falls<br/><br/><b>County:</b> Wichita<br/><br/><b>Marker Text:</b> Wichita Falls citizens of the early 1900s enjoyed local games of baseball. In 1914, Bob Carruth formed a team for African Americans, later named the Black Spudders, in the Texas Colored League. As the city experienced an influx of funds due to an oil boom, local businessmen William Harvey and W. Newton Maer purchased the Waco Navigators in 1919 and hired Walter Salm to manage the team. The newly formed Wichita Falls Baseball Association purchased a 20-acre tract of land on 7th Street and built the Athletic Park Complex with a 5,000 person grandstand. The Spudders, named by resident Grace Morse in a public contest, joined the Texas League from 1920-1932. Both the Spudders and the Black Spudders shared the Athletic Park facilities. Baseball greats such as Babe Ruth, Lou Gehrig and Jerome “Dizzy” Dean played in exhibition games.
-  The Spudders enjoyed success in the Texas League, finishing with a winning record ten times and winning the league championship in 1927. However, the Depression and slowing local oil production took a toll on both teams’ profitability. In 1930, the Black Spudders were sold to Galveston. The next year, the Spudders were relocated to Longview. In 1941, the Wichita Falls Baseball Association purchased the Midland Cowboys of the West Texas-New Mexico League and moved them to what locals affectionately referred to as “Spudder Park.” The team later moved to the Big State League, winning the league championship in 1953. Their league closed in 1957, and baseball did not return to Wichita Falls. The city later removed Spudder Park’s grandstands and reworked the site for community recreation and events, including city baseball games on the original baseball diamond. (2023)]]></description>
-    <Point><coordinates>-98.485933,33.916693,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Burkburnett Junior High</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[marker pending<br/><br/><b>Address:</b> 108 S. Ave D, Burkburnett<br/><br/><b>County:</b> Wichita<br/><br/><b>Marker Text:</b> marker pending]]></description>
@@ -8985,18 +8690,6 @@ west side St. Augustine Sq.<br/><br/><b>Address:</b> 202 Flores Ave., Laredo<br/
     <Point><coordinates>-98.498543,33.906866,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Hodges-Hardy House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[1100 Travis, Wichita Falls<br/><br/><b>Address:</b> 1100 Travis, Wichita Falls<br/><br/><b>County:</b> Wichita<br/><br/><b>Marker Text:</b> Local builders W. Lee Moore and James A. Richolt constructed this residence in 1893-95 for Samuel H. Hodges, an attorney and real estate investor. The late Victorian style house has a wraparound porch and Eastlake detailing. Hodges sold the property in 1910 to Dan Hardy, a merchant, oilman, and landowner. Hardy and his wife Myrtle were prominent philthropists and civic leaders. The house remained in their family for over 70 years. Recorded Texas Historic Landmark - 1984.]]></description>
-    <Point><coordinates>-98.4919310233118,33.9074395139063,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Hotter 'N Hell Hundred</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 100 North Scott, Wichita Falls<br/><br/><b>County:</b> Wichita]]></description>
-    <Point><coordinates>-98.4973599771649,33.9181633546694,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>[PENDING] Jimmie Kolp</name>
     <styleUrl>#pending</styleUrl>
     <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>on the west side of the entry door to the Wichita Falls Regional Airport<br/><br/><b>Address:</b> 4000 Armstrong Dr., Wichita Falls<br/><br/><b>County:</b> Wichita]]></description>
@@ -9021,40 +8714,10 @@ west side St. Augustine Sq.<br/><br/><b>Address:</b> 202 Flores Ave., Laredo<br/
     <Point><coordinates>-98.5148131378361,33.9851376473094,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Kemp Public Library</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[1300 Lamar, Wichita Falls<br/><br/><b>Address:</b> 1300 Lamar, Wichita Falls<br/><br/><b>County:</b> Wichita<br/><br/><b>Marker Text:</b> In the 1890s Flora Anderson Kemp (1861-1957) and other women in Wichita Falls circulated books among friends. After many attempts to begin a library, Mrs. Kemp in 1916 asked her husband, pioneer businessman Joseph Alexander Kemp (1861-1930), for a public library building as a Christmas gift. In 1918 Kemp presented the main structure of this building to the citizens of Wichita Falls. The community donated 4,000 books and raised money for furnishings. While the building has been enlarged and remodeled several times, the original structure remains intact. (1979)]]></description>
-    <Point><coordinates>-98.4893593574119,33.9056129660119,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>KMA Oilfield</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Kamay Community, in front of Kamay VFD and EMS building.<br/><br/><b>Address:</b> 8537 State Highway 258 W, Electra<br/><br/><b>County:</b> Wichita<br/><br/><b>Marker Text:</b> Covering 135,000 acres and holding more than 3,000 wells, the KMA Oilfield has impacted the north Texas area since the early twentieth century. In January 1919, four local businessmen, Joseph A. Kemp (1861-1930), S.I. Munger (1855-1921), H.M. Munger (1854-1923) and Reece S. Allen (1874-1946), joined together to form the Kemp-Munger-Allen Oil Company and bought a plot of land in southwestern Wichita County. From its inception, the KMA Oilfield continuously produced oil from depths of 75 to 4,300 feet and almost all major oil companies profited from the operation. KMA's first oil well began flowing in October 1919 and by August 1921, the oilfield produced 7,200 barrels of oil per day. However, with production declining and the appearance of saltwater, investors had to find alternate methods for oil acquisition. Deep Oil Company's 1931 discovery of the 3800-ft. oil zone led to the 1937 Kadane-Mangold 2000-barrel-per-day gusher and the 1942 Ellenberger 4300-ft. oil zone. Pressurized gas and saltwater injection advances in the 1940s and 1950s ensured continued oil recovery in the KMA field. Over the years, the success of the KMA Oilfield led to the boom of the old town of Kemp City. As the town expanded in size, residents called for a post office. Because Kemp, Texas, already existed to the southeast and KMA was not accepted as a word, the postmaster added an "a" and a "y" to KMA to designate the town as Kamay, naming the town after the oilfield that spurred the region's initial boom. (2018)]]></description>
     <Point><coordinates>-98.8141534726868,33.8574595120758,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Lake Wichita</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[At the Kemp Street boat ramp on Lake Wichita, physical address 6102 Kemp Blvd.<br/><br/><b>Address:</b> 6102 Kemp Blvd, Wichita Falls<br/><br/><b>County:</b> Wichita]]></description>
-    <Point><coordinates>-98.5360222702715,33.8430183382645,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Lloyd Ruby</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>Near the intersection of 9th Street and Broad Street<br/><br/><b>Address:</b> 1400 9th St., Wichita Falls<br/><br/><b>County:</b> Wichita]]></description>
-    <Point><coordinates>-98.498543,33.906866,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Midwestern University Desegregation</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[near Ferguson Hall facing quadrangle<br/><br/><b>Address:</b> 3410 Taft Blvd., Wichita Falls<br/><br/><b>County:</b> Wichita<br/><br/><b>Marker Text:</b> In 1948, Emzy Downing and James O. Chandler, both graduates from the African American high school in Wichita Falls, Booker T. Washington High School, applied for admission to Hardin Junior College, a division of Midwestern University. The Board of Trustees denied their admission. In 1950, with encouragement from local NAACP leader Professor C.E. Jackson, Willie Faye Battle, an honor graduate, applied by mail for admission to the two-year nursing school at Hardin Junior College. She was accepted. But when she and Professor Jackson went to the school to complete the application process, she was denied admission. Subsequently she was accepted to Prairie View A&amp;M University. In the fall of 1951, MS. Battle along with Maryland Virginia Menefee, Helen Muriel Davis, Golden E. Mitchell White, Carl Lawrence McBride and Wilma Jean Norris were encouraged to apply in person. Each applicant received rejection letters in the mail. Following this incident, a meeting was held between the University Board of Trustees and Representatives of the Texas State Council. Alternative solutions were discussed such as a College at Booker T. Washington High School or Midwestern paying the tuition for African American students to attend African American colleges. These alternatives were rejected and a suit was filed in United States District Court, the first of its type. Initially, Battle, et al. V. Wichita Falls Junior College Dist., et al. was decided in favor of the students. But, with appeals and injunctions, the final decision came through the Supreme Court in 1954, following the Brown v. Board of Education of Topeka ruling. The first African American students were enrolled in the summer of 1954. (2015)]]></description>
-    <Point><coordinates>-98.521153,33.875591,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Mytinger-Richardson House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 2106 Wenonah, Wichita Falls<br/><br/><b>County:</b> Wichita]]></description>
-    <Point><coordinates>-98.5360345990254,33.895362774019,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Pilgrim Rest Baptist Church</name>
@@ -9067,18 +8730,6 @@ west side St. Augustine Sq.<br/><br/><b>Address:</b> 202 Flores Ave., Laredo<br/
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[From Electra take SH 25 south about 8 miles.  Turn west onto FM 2326, about 3 miles to cemetery on south side of highway.<br/><br/><b>Address:</b> FM 2326, 3 mi. W of SH 25, Electra<br/><br/><b>County:</b> Wichita<br/><br/><b>Marker Text:</b> Application for Listing Private Historical Markers With the State included.]]></description>
     <Point><coordinates>-98.9222157837539,33.9037111639956,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Ralph Harvey Jr.</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/><b>Address:</b> 720 Indiana, Wichita Falls<br/><br/><b>County:</b> Wichita]]></description>
-    <Point><coordinates>-98.491565,33.913285,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Site of Booker T. Washington High School</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[700 Flood St.<br/><br/><b>Address:</b> 700 Flood St, Wichita Falls<br/><br/><b>County:</b> Wichita<br/><br/><b>Marker Text:</b> Records indicate that by 1886, when Cora Robinson was chosen as a teacher, Wichita County operated at least one school for African American students in the Wichita Falls area. Other early teachers included A.L. Hedrick and M.E. Hunter, and students attended classes at different times in facilities on Mill, Park and Sullivan streets. Walter Downing and C.C. Trimble served as principals for many years, but it was during the princaipalship of H.D. Robinson that a three-story brick school building was constructed at this site. In 1921, former Wichita Falls mayor Jim Marlow sold eight acres in this section of town to create a new African American business and social center. The community chose this site for the Booker T. Washinton School, named for the noted educator and author. The school became a neighborhood focal point, and businesses developed around it that further placed it at the center of Wichita Falls' African American community. In 1922, A.E. Holland became the school's principal. He served until 1946, and under his leadership the school became a Class A accredited campus, and additional facilities, including a cafeteria and lighted football field, were constructed. The acclaimed C.E. Jackson served as principal from 1946 to 1963, during which time the district added a gym and an adjacent elementary school, also named for Washington. The high school moved to a site on Harding Street in 1963, and the district integrated in 1969, razing the former Washington High School building in 1971. Since that time, the community has continued using other buildings on the campus, including the cafeteria, which now serves as a center for the school's proud alumni. (2006)]]></description>
-    <Point><coordinates>-98.4777031400538,33.9153052195056,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Site of Cooper School and Church</name>
@@ -9105,22 +8756,10 @@ west side St. Augustine Sq.<br/><br/><b>Address:</b> 202 Flores Ave., Laredo<br/
     <Point><coordinates>-98.7634979121746,33.8713991768419,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Weeks Mansion</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Intersection of Harrison and Kell, Wichita Falls.<br/><br/><b>Address:</b> Harrison &amp; Kell, Wichita Falls<br/><br/><b>County:</b> Wichita<br/><br/><b>Marker Text:</b> A lawyer who made a fortune during the oil boom in this area, Fred Weeks (1888-1977) erected this elegant home in 1924-26. Designed by Kansas City architect J. F. Louck, the mansion stood in the middle of a 13-acre landscaped tract. Local brick mason Walter McAbee laid the specially made Kansas bricks. The Weeks family often hosted musical recitals here. Two later owners, George F. LeBus (1876-1956) and Charles H. Featherston (1886-1969), were also oilmen.]]></description>
-    <Point><coordinates>-98.5130356775122,33.8914547265137,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Wichita Falls High School</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[2149 Avenue H, Wichita Falls inside main doorway<br/><br/><b>Address:</b> 2149 Ave H, Wichita Falls<br/><br/><b>County:</b> Wichita<br/><br/><b>Marker Text:</b> Evolving out of three private schools founded in 1879, the first public school in Wichita Falls opened in 1880 in a log cabin. Five years later the former Wichita County Courthouse was relocated to Tenth and Scott streets for use as a school. The first Wichita Falls High School was built in 1890, and in 1892 the first graduating class, consisting of five students, received diplomas. After undergoing several reorganizations, the Wichita Falls Independent School District was chartered by the Texas Legislature in 1908. A new high school was built and opened in September 1910. Construction of the high school building on Avenue H began on April 24, 1923. The high school changed from an eleven-year curriculum to a twelve-year plan in 1940. Additions to the building occurred in 1953, 1956, and 1977. Since its initial graduating class of five, the student population of Wichita Falls High School has continued to increase. By 1936 4,507 students had graduated from the school. Among the institution's former students are legislators, doctors, attorneys, ministers, entertainers, and business people. The school continues to be a vital part of the community. Texas Sesquicentennial 1836-1986.]]></description>
     <Point><coordinates>-98.5170567057373,33.8939304965552,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Wichita Falls Municipal Zoo</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 1500 N. 1st Street, Wichita Falls<br/><br/><b>County:</b> Wichita]]></description>
-    <Point><coordinates>-98.509625,33.917565,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Youth Opportunities Center</name>

@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Brown County — Unmapped Historical Markers</name>
-  <description>THC markers in Brown County without an HMDB id (isMissing excluded). 29 with THC coords; 0 geocoded from address; 5 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Brown County without an HMDB id (isMissing excluded). 25 with THC coords; 0 geocoded from address; 5 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -14,18 +14,6 @@
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/orange-dot.png</href></Icon>
     </IconStyle>
   </Style>
-  <Placemark>
-    <name>Adams-Shaw House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 1100 NE Interstate 410 Loop, Brownwood<br/><br/><b>Marker Text:</b> This house was erected about 1876 for George H. Adams (1842-1920), a rancher and former Texas Ranger, whose cattle brand was carved into the front step. English-born stonemason William Frederick Morton (1851-1926) built it of sandstone quarried in nearby Willis Creek. The structure was purchased in 1908 by Laura (d. 1944) and Colin McKeever Shaw (1850-1944). It was restored and enlarged after 1945 by their son, Neil K. Shaw (1901-1969), and his wife, Maud Dabney Shaw. Recorded Texas Historic Landmark - 1975]]></description>
-    <Point><coordinates>-98.9948659414725,31.6935863892457,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Bangs Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[SE part of city, bounded by 4th, 6th, and Goodwin streets<br/><br/><b>Address:</b> Bangs<br/><br/><b>Marker Text:</b> Bangs Cemetery Established 1905 Historic Texas Cemetery - 2002]]></description>
-    <Point><coordinates>-99.1273135234365,31.7078142869291,0</coordinates></Point>
-  </Placemark>
   <Placemark>
     <name>Blake Cemetery</name>
     <styleUrl>#normal</styleUrl>
@@ -51,12 +39,6 @@
     <Point><coordinates>-98.981628,31.665371,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Connell Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[3 mi. SE of Brownwood on FM 2525, right on CR just before FM 2126<br/><br/><b>Address:</b> Brownwood vicinity<br/><br/><b>Marker Text:</b> William Connell came to Texas with his family in 1834. He later served in the Republic of Texas Army, the Texas Rangers, and the Confederate Army. Connell Cemetery, believed to be one of the oldest in Brown County, was probably in use before 1861. When William and Loumisa Wills Connell buried their son William Archibald in 1866, they erected what is believed to have been the first headstone on this site. The last was that of Edward Bruce McCallum, dated 1949. Sixteen families are noted; over twenty graves remain unmarked. Connell Cemetery was deeded to Brown County in 1893. (1997)]]></description>
-    <Point><coordinates>-98.9391288644327,31.7025205860283,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Cross Cut Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[SH 279, 24 miles northwest of Brownwood<br/><br/><b>Address:</b> Brownwood vicinity<br/><br/><b>Marker Text:</b> Settlement began in this area of Brown County after the Civil War when several families from southern states moved here. They formed a community, initially known as Cross Out. It became Cross Cut in 1897 when an error was made on a post office application. Caroline Pentecost Elsberry was the first person buried in this community cemetery in July 1879. The two-acre plot of land dedicated as a graveyard is believed to have been donated by Mark and Sarah Pentecost. Oil was discovered in 1923 in the Cross Cut sand formation. The small town quickly swelled to accommodate the increase in population and several new businesses were added. By 1940 the population of the town was exceeded by the number of burials in the cemetery. In 1954 the Cross Cut School consolidated with Cross Plains Schools, and the town declined thereafter. Only a few buildings and the cemetery remain. Among those buried here are early settlers and their descendants, and veterans of conflicts from the Civil War through the Vietnam War. A cemetery association was formed in 1976, and a perpetual care trust was established. The site continues to serve the area. (1997)]]></description>
@@ -79,12 +61,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[from Brownwood take SH 279 north about 15.5 miles; turn west on FM 1850, cross FM 585 to CR 108/110 intersection - marker at back of cemetery<br/><br/><b>Address:</b> Brownwood vicinity<br/><br/><b>Marker Text:</b> This community cemetery has served the people of rural Brown County for more than a century. James Jackson Martin (1847-1898) and Daniel Hulse (1822-1880) each donated land for the cemetery after settling in this area prior to 1878. Later donations by A. A. Martin and F. B. Smiley enlarged the cemetery. The first person buried here was Mrs. M. C. Cain, who died in April 1878. Four months later James William Martin, two-year-old son of J. J. Martin, died and was interred here on land donated by his father. A combination school and church building was built on the west side of the cemetery in the 1870s, and later was replaced by another structure on the east side of the property. Both the Fairview Baptist Church and the Methodist Church met here. Among the more than five hundred graves in the Fairview Cemetery are those of many area pioneers. Also interred here are veterans of the Civil War, World War I, World War II, the Korean War, and the Vietnam War. In 1978, one hundred years after the first burial, a cemetery association was organized to maintain the historic graveyard. The Fairview Cemetery stands as a reminder of the area's early heritage. (1991)]]></description>
     <Point><coordinates>-99.1784717733298,31.8746271854447,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>First Baptist Church of Bangs</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Second and Goodwin Streets, Bangs (south of tracks)<br/><br/><b>Address:</b> Bangs<br/><br/><b>Marker Text:</b> This congregation traces its history to 1883, when the Rev. A R. Watson and a small group of worshipers formed a Baptist congregation in the community of Mukewater. The church moved to the new town of Bangs on the Santa Fe Railroad Line in 1890 and became known as First Baptist Church. By 1891 a sanctuary was built on land granted to the church by the railroad. It was replaced by a larger structure in 1923. Throughout its history, First Baptist Church has served the community with a variety of worship, educational, and outreach programs. (1991)]]></description>
-    <Point><coordinates>-99.1311155829219,31.712326012336,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>George Edward Smith</name>

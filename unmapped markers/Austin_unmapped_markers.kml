@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Austin County — Unmapped Historical Markers</name>
-  <description>THC markers in Austin County without an HMDB id (isMissing excluded). 37 with THC coords; 0 geocoded from address; 4 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Austin County without an HMDB id (isMissing excluded). 33 with THC coords; 0 geocoded from address; 4 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -31,12 +31,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Bellville ISD Administration Building, in front of historic high school off O'Bryant St. entrance<br/><br/><b>Address:</b> 518 S. Matthews St., Bellville<br/><br/><b>Marker Text:</b> Bellville’s 1918 two-story brick schoolhouse served all grades, but by the 1930s had overcrowding and structural problems. An initial application for funds from the Public Works Administration (PWA), a federal New Deal program, was denied in 1936. After H.F. Granau led 40 citizens in signing a petition, the board of trustees voted to issue bonds for $50,000, and a second application to the PWA secured an additional $58,000. Blum E. Hester was the architect and A.N. Evans was the contractor for a new high school and gymnasium (also used as an auditorium), which opened in 1939 with U.S. Senator Tom Connally making the dedicatory address. The facility was the high school until 1970, then served other grades and school used until being renovated in 2006 as the school district’s administration building and BISD school museum. (2018)]]></description>
     <Point><coordinates>-96.2570148453048,29.9442355782674,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Buckhorn Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[8 mi. N on FM 1456 to Buckhorn, right on Ham Kendrick Rd, 0.1 mi. to Buckhorn Church and Cemetery.<br/><br/><b>Address:</b> Bellville<br/><br/><b>Marker Text:</b> Buckhorn Cemetery Established 1880 Historic Texas Cemetery - 2001]]></description>
-    <Point><coordinates>-96.2004701282202,30.0357425111067,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Coshatte Cemetery</name>
@@ -85,12 +79,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Northeast Corner of Highway 159 and Highway 109<br/><br/><b>Address:</b> 16886 Fordtran Blvd., Industry<br/><br/><b>Marker Text:</b> ON FEBRUARY 11, 1911, A GROUP OF LOCAL CITIZENS TOOK THE FIRST STEPS IN FORMING A BANK TO BE CALLED FIRST GUARANTY STATE BANK OF INDUSTRY. DR. B.E. KNOLLE SERVED AS THE BANK’S FIRST PRESIDENT AND E. LINDEMANN SERVED AS FIRST VICE PRESIDENT. BY JUNE OF THAT YEAR, THE BANK OPENED FOR BUSINESS AT 1559 MAIN STREET. SHAREHOLDER AND CASHIER H.L. SCHULZE SERVED AS THE BANK’S ONLY SALARIED EMPLOYEE, WHILE HIS ASSISTANT H.H. BOELSCHE RECEIVED HOURLY PAY. IN SEPTEMBER 1919, SCHULZE’S DAUGHTER, THUSNELDE, WAS HIRED BY THE BANK AND SHE CONTINUED AS AN EMPLOYEE FOR 49 YEARS, UNTIL HER RETIREMENT IN 1968. WHEN H.L. SCHULZE DIED IN 1926, BOELSCHE WAS NAMED AS HIS REPLACEMENT. BOELSCHE MANAGED THE BANK UNTIL HIS DEATH IN 1956, WHEN ARNO KREBS BECAME THE BANK’S PRESIDENT. BECAUSE OF A CHANGE IN THE TEXAS BANKING STRUCTURE, THE BANK’S NAME WAS CHANGED TO INDUSTRY STATE BANK IN 1927. THE DEPRESSION CAUSED A DOWNTURN IN THE DEPOSITS AND INCOME OF INDUSTRY STATE BANK. WHILE DEPOSITS HAD PEAKED AT $206,000 IN 1924, THE LOW POINT FOR DEPOSITS OCCURRED AT THE END OF 1932 WHEN THEY FELL TO $95,000. DEPOSITS WOULD NOT AGAIN REACH THEIR 1924 LEVELS UNTIL 1937. A NEW BANK BUILDING WAS CONSTRUCTED AT THE MAIN STREET LOCATION IN 1957, AND BY 1962, THE BANK’S ASSETS HAD GROWN TO $1,500,000. THE BANK RELOCATED TO A NEW STRUCTURE IN 1973 AT THE CORNER OF HIGHWAY 159 AND HIGHWAY 109. INDUSTRY STATE BANK ACQUIRED ITS FIRST ADDITIONAL BANKING FACILITY, NEW ULM STATE BANK, IN 1989. THE INTEGRATION OF IMPROVED BANKING TECHNOLOGY THROUGHOUT ITS EXISTENCE HAS ENABLED INDUSTRY STATE BANK TO CONTINUE TO SERVE THE CITIZENS OF THE REGION WITH BANKING FACILITIES IN FIFTEEN COMMUNITIES.]]></description>
     <Point><coordinates>-96.5018595829493,29.97241486397,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>John Bell Lewis Home</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 232 Masonic St., Bellville<br/><br/><b>Marker Text:</b> Influential Austin county resident John Bell Lewis (1845-1920) was born on a plantation near Coffeeville, Alabama. His grandmother Betty Washington Lewis was George Washington's sister. Lewis grew up near present Winedale, Texas, and served the Confederate army in several major Civil War battles. During Reconstruction Lewis served as sheriff of Austin County and helped restore law and order to the area. While performing the sheriff's duties as county tax collector, he saw the need for a local bank. He helped found Bellville First National Bank and Austin County State Bank. When Lewis heard that Gulf, Colorado and Santa Fe Railroad planned to bypass Bellville, he persuaded landowners to donate right-of-way for the line and was instrumental in getting the railroad through Bellville. Lewis acquired this property about 1874. The next year, architect J. J. Stopple built this home which displays a transitional style between the Greek Revival and the more ornate Victorian. Lewis shared the residence with his widowed sister and her son. In 1879 Lewis married Mollie Bell Ervin and their children grew up here. Lewis is buried in Oak Knoll Cemetery, Bellville. (1979) Recorded Texas Historic Landmark - 1979]]></description>
-    <Point><coordinates>-96.2595858510759,29.9490288506389,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>John Shelburne Cemetery</name>
@@ -171,22 +159,10 @@
     <Point><coordinates>-96.2610862166268,29.9468551686271,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Sherwood Y. Reamos</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Buckhorn Cemetery, Ham Kendrick Road off FM 1456, Buckhorn<br/><br/><b>Address:</b> Buckhorn<br/><br/><b>Marker Text:</b> Detailed to guard the baggage at Harrisburg April 21, 1836. Born in South Carolina, 1812; died in 1887.]]></description>
-    <Point><coordinates>-96.199959,30.035968,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>St. James Lutheran Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[marker pending<br/><br/><b>Address:</b> 10362 New Wehdem Rd, Brenham<br/><br/><b>Marker Text:</b> marker pending]]></description>
     <Point><coordinates>-96.390036,30.069188,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>St. John Lutheran Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 520 N. Holland Street, Bellville<br/><br/><b>Marker Text:</b> This congregation was organized in 1896 by seven Bellville families assisted by the Rev. O. W. Hartmann, a faculty member of the Evangelical Lutheran College in Brenham (1891-1906). Early worship services were held in the Methodist church building. The Lutheran congregation acquired one acre of land for a church at this site and completed a frame building with a steeple in November 1898. The Rev. P. Gogolin was called as the congregation's first full-time minister in 1899, and remained for two years. A hurricane reached Bellville in 1900, completely destroying the German Methodist Church, and blowing the Lutheran church from its foundation. The congregation repaired the damage to the church structure. For several years the church struggled with part time pastors and a small, inactive membership, until the arrival of Pastor Hans Krause in 1911. Under his leadership the Sunday School expanded, the Ladies Aid Society was reactivated, a parsonage was built, and the church membership more than doubled. The congregation grew steadily, building a brick sanctuary in 1925. The church continues to serve the needs of its membership and the community as it has for more than 100 years. (1996)]]></description>
-    <Point><coordinates>-96.2554036785775,29.955457983231,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>[PENDING] St. John Lutheran Church</name>

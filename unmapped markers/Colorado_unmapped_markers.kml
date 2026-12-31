@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Colorado County — Unmapped Historical Markers</name>
-  <description>THC markers in Colorado County without an HMDB id (isMissing excluded). 11 with THC coords; 0 geocoded from address; 3 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Colorado County without an HMDB id (isMissing excluded). 9 with THC coords; 0 geocoded from address; 3 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -27,22 +27,10 @@
     <Point><coordinates>-96.3328223354984,29.5899363441421,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Harbert's Garage</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[marker pending<br/><br/><b>Address:</b> 535 Walnut Street, Columbus<br/><br/><b>Marker Text:</b> marker pending]]></description>
-    <Point><coordinates>-96.541022,29.706511,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Homesite of Fannie Baker Darden</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[726 Walnut, Columbus<br/><br/><b>Address:</b> 726 Walnut, Columbus<br/><br/><b>Marker Text:</b> (1829-1890) Known as "Poet Laureate of Columbus." Daughter of Texas War for Independence hero, Gen. Mosely Baker, and his wife Eliza; married attorney W. J. Darden, Jan 26, 1847; had two sons. Moved here, 1852. Taught art at Colorado College. Wrote for Columbus, Galveston, Houston, New Orleans newspaper.]]></description>
     <Point><coordinates>-96.5437890985229,29.7066120074261,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Hunt-Cassell House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[904 Travis St., Columbus<br/><br/><b>Address:</b> 904 Travis Street, Columbus<br/><br/><b>Marker Text:</b> On land owned by Capt. William G. Hunt (1813-98), a Virginian who came here about 1831, fought in Texas War of Independence (1836), was a trader, fought in Civil War (1861-65), and was a vestry of St. John's Episcopal Church. He is said to have lived on this site early as 1859. Material in the structure suggest that this house has been greatly modified since that date. After several other occupancies, Mr. and Mrs. Lee Cassell bought the house in 1948.]]></description>
-    <Point><coordinates>-96.539607,29.708486,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Montgomery-Thatcher Cemetery</name>

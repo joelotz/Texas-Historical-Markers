@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Anderson County — Unmapped Historical Markers</name>
-  <description>THC markers in Anderson County without an HMDB id (isMissing excluded). 48 with THC coords; 0 geocoded from address; 6 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Anderson County without an HMDB id (isMissing excluded). 43 with THC coords; 0 geocoded from address; 6 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -45,18 +45,6 @@
     <Point><coordinates>-95.6075570612813,31.6907939220596,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Campbell Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[US 287, about 6 mi. south of Palestine on CR 155<br/><br/><b>Address:</b> Palestine<br/><br/><b>Marker Text:</b> Typical of a number of small family cemeteries located throughout the state of Texas, this graveyard was established by the Campbell family, who moved to the Mound Prairie community in this area in 1844. Albert Gallatin Campbell (1808 - 1876), his wife Jenny Elvira, and their children John Bartlett, Isadore, and James, established a farm. Soon the family grew with the addition of another daughter, Jettie, and another son, Alexander. John Bartlett Campbell (1834 - 1915) returned home after service in the Civil War and worked in a hardware store to earn money to purchase his own farm. He eventually purchased 270 acres and built a large home, where he and his wife Mary Elizabeth (1853 - 1927) reared their twelve children. John Bartlett Campbell set aside one acre of land on his farm for a family burial ground, and in 1876 his father, Albert Gallatin Campbell, became the first person buried here. Albert's was the only burial in the graveyard for twenty-four years, until his grandson, 23-year-old John Bartlett Campbell, Jr., died in 1900 of scarlet fever. The cemetery is still in use by Campbell family descendants.]]></description>
-    <Point><coordinates>-95.5829350575559,31.6925190821751,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Col. G. R. Howard House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[1011 N. Perry St., Palestine<br/><br/><b>Address:</b> 1011 N. Perry St., Palestine<br/><br/><b>Marker Text:</b> Built 1851 by Col. G. R. Howard, merchant and public official. Owned by family until sold to city, 1965, for a museum. Recorded Texas Historic Landmark, 1966]]></description>
-    <Point><coordinates>-95.6262561971631,31.7698615278485,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Concord Baptist Church and Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[2 mi. north of Palestine on FM 3309, 8 mi. north on CR 404<br/><br/><b>Address:</b> Palestine<br/><br/><b>Marker Text:</b> Three families named Fitzgerald moved to Texas in the 1840s and purchased land at Mound Prairie Creek, eleven miles north of Palestine. The area in which they settled became known as Fitzgerald. As other families moved to the area, interest grew in organizing a church. Fifteen charter members met at the Fitzgerald schoolhouse in 1871 and formed a Baptist church. It is believed they named it Concord for a community in Louisiana, the former home of some members of the church. By 1883 the congregation was holding services in its own church building. A wooden frame sanctuary was erected at this site in 1901-02 that served the congregation until 1940 when it was destroyed by fire. A brick structure was begun in 1940. The cemetery and church were located on land previously owned by pioneers William A. and Michael R. Fitzgerald. The oldest marked grave is that of Joel Kelley in 1872, although it is believed the site was in use before that time. Among those buried here are early settlers and their families and three Confederate Civil War veterans. The site continues to serve the Concord community and is maintained by a cemetery association.]]></description>
@@ -79,12 +67,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[southwest corner of US 287 at CR 499, southeast of Cayuga<br/><br/><b>Address:</b> US 287, Cayuga<br/><br/><b>Marker Text:</b> Early Texas settlements were often centered around institutions such as churches and schools. Even those that were short-lived played significant roles in the historical development of the state. When Anderson County organized in 1846, the area west of Catfish Creek was only sparsely populated. Community development began in the 1840s on land owned by Georgia-native Charles Gilmore (1796-1880). His house served as first polling place, first school and location for early meetings of the Gilmore's Chapel Methodist Church, the first area church. He then donated land for its cemetery and sanctuary. In 1854, local Baptists met there and organized Judson Baptist Church, moving later to a nearby site (1 mi. N) and then to Cayuga (3 mi. NW). Wild Cat Bluff (7.5 mi. NW), near the confluence of Wildcat Creek and the Trinity River, was also settled in the 1840s. It was an important ferry crossing and flourished until after the Civil War, when the river became unnavigable. Just over in Henderson County, settlers came as early as 1846 and founded a masonic lodge. In 1852, Bethel Post Office, the first in the area, opened with Gilmore as postmaster. Soon the center of activity moved near the present-day community of Bethel (2.5 Mi. SE), and Gilmore's Chapel Community disappeared. Although some of these communities and institutions did not survive, their stories demonstrate early settlement patterns and reflect the goals and needs of area pioneers, who established schools, churches and businesses, relying on mutual support and effort to develop Anderson County. (2002)]]></description>
     <Point><coordinates>-95.948322,31.943138,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Elkhart Garden of Memories Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Elkhart, 105 Howell St.<br/><br/><b>Address:</b> 105 Howell St., Elkhart<br/><br/><b>Marker Text:</b> ELKHART GARDEN OF MEMORIES CEMETERY SITUATED AMONG OAK, PINE AND CREPE MYRTLES, THIS CEMETERY IS THE RESTING PLACE FOR DESCENDANTS OF ELKHART SETTLERS. THE FIRST BURIAL WAS THAT OF LEWIS HUNTER IN 1887, ALTHOUGH THE CEMETERY WAS NOT OFFICIAL UNTIL J.D. FULLER AND HIS WIFE, GERTRUDE FULLER, DONATED TWO ACRES OF LAND IN 1906. A NUMBER OF VETERANS FROM THE CIVIL WAR TO DESERT STORM ARE BURIED HERE, INCLUDING E.V. DOUTHIT, A CIVIL WAR VETERAN, ELKHART POSTMASTER AND CO-OWNER OF THE FIRST STORE IN ELKHART. GRAVESTONE MATERIALS INCLUDE MARBLE, GRANITE, CEMENT AND LIMESTONE. THE ELKHART GARDEN OF MEMORIES CEMETERY ASSOCIATION, ORGANIZED IN 1962, CARES FOR THIS HISTORIC CEMETERY. HISTORIC TEXAS CEMETERY – 2011]]></description>
-    <Point><coordinates>-95.5802644609627,31.6403781119831,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Elkhart Myrtle Springs Cemetery</name>
@@ -201,12 +183,6 @@
     <Point><coordinates>-95.608789,31.734108,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>McClure-McReynolds-Fowler Home</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[921 N. Perry St., Palestine<br/><br/><b>Address:</b> 921 N. Perry St., Palestine<br/><br/><b>Marker Text:</b> Built in 1849 by Judge Alexander E. McClure (1815 - 1870), who came from Tennessee to Texas in 1840 and lived for a number of years at Old Fort Houston. Judge McClure was the first district clerk in Anderson County, co-owner of the "Trinity Advocate," and one of the most prominent lawyers in East Texas. The house was purchased from the McClures in 1884 by Zachariah Aycock McReynolds (1846 - 1928), who immigrated to Texas in 1875 from Adairsville, Georgia. He was a Confederate veteran who had fought in the sieges at Vicksburg and Atlanta in the Civil War, 1861-1865. About 1890 the house was remodeled using the old timber, including well preserved hand-hewn sills. From 1880 to 1908, Z. A. McReynolds held the offices of district clerk, county clerk, county judge, tax collector, and postmaster. In 1934 Colonel Godfrey Rees Fowler (1876 - 1958) and his wife Ella Sue (McReynolds) returned to Palestine to retire to her old family home. Colonel Fowler was a grandson of Judge John H. Reagan (first Texas Railroad Commission chairman). Fowler had fought in the Spanish-American War, the Philippine insurrection, the Nicaraguan uprising, and World War I. The McClures and McReynoldses have been the only property owners since 1848. (1970)]]></description>
-    <Point><coordinates>-95.6260044565572,31.7690106831177,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Mt. Moriah Baptist Church</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[the marker will be seven feet from the entrnce of the church building on the right side (the right as you enter the church)<br/><br/><b>Address:</b> 6015 FM 322, Palestine<br/><br/><b>Marker Text:</b> The first members of this historically African American Church congregated from the Beulah community and the South Sycamore area in the 1870s, often holding prayer meetings and church services under an arbor on the land of Jimmy and Moriah Nixon. In the early 1880s, Mount Moriah Baptist Church was erected, named in honor of one of the founding members, Moriah Nixon. Rev. Burgess was the first pastor for the newly organized congregation. Although the original church was destroyed by a tornado on January 4, 1946, a new structure was built in its place where it has continued to serve the area. The church mission auxiliary was established in 1937 under the leadership of the Reverend W. A. Alexander, who was the longest-serving pastor of the church for 33 years (1914-47). Reverend G. H. Wilson served for 22 years (1947-69), and during his term in 1951 the mission formed Star Light Band (renamed Youth Mission) to address the spiritual training of young people within the community. A school built next to the church taught grades one through eight, with a curriculum focused on basic reading, writing and arithmetic. Hattie Jamerson, a Mt. Moriah church member, and John Henry Sims, who lived in the community, helped establish henry high school within the Elkhart Independent School District in 1938 to serve African American students in grades seven through twelve. Several church members have served in Sunday school, church choir, youth mission and other ministries for many years. Descendants of early members still worship here, continuing the legacy that the early families left for future generations.]]></description>
@@ -259,12 +235,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[just west of junction FM 837 and FM 2961 on FM 2961, 4 mi. west of Bradford<br/><br/><b>Address:</b> Bradford<br/><br/><b>Marker Text:</b> The family of Uriah Monroe and Elizabeth Hanks Stafford came to Texas in the 1840s. In 1851 their son, George Washington, married Susan Woolverton and raised his family in Anderson County. After George W. Stafford's death in 1876 his land passed to his three children, William Uriah, Mary Louisa, and James Monroe Stafford. William later sold his interest to his brother and sister and left the area. The Stafford family became important in the life of the community of Price's Chapel, which was later renamed Springfield. Mary Louisa married John Lewis Tucker in 1871, and in 1897 this cemetery was begun on the family farm with the burial of their infant son, James D. Tucker. James Monroe Stafford was the next person buried here, after he was killed in the line of duty as Anderson County deputy sheriff in 1899. Mary Louisa Stafford Tucker died of pneumonia in 1900 and was buried in the family plot. Those interred in this cemetery include members of the Stafford and Tucker families, as well as a few neighbors. The graveyard has been cared for by members of the family since its beginning. It serves as a physical reminder of the area's early history. (1988) Incise on base: Sponsored by James H. and Mamie R. Stafford]]></description>
     <Point><coordinates>-95.824851,31.987596,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Starr Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[off US 287/SH 19 about 3 mi. north of Elkhart on cemetery road<br/><br/><b>Address:</b> Elkhart<br/><br/><b>Marker Text:</b> Family graveyard of the descendants of John Starr (1797 - 1872), Texas pioneer. First person buried here, Starr lies beside wife Susannah. Interred nearby are 6 of their 8 children; 2 of the sons here served in the Confederate Army, Civil War. Ancestral home is on nearby Starr Hill. (1969)]]></description>
-    <Point><coordinates>-95.5842946140739,31.666226727009,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Tennessee Colony</name>

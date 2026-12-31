@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Hopkins County — Unmapped Historical Markers</name>
-  <description>THC markers in Hopkins County without an HMDB id (isMissing excluded). 13 with THC coords; 0 geocoded from address; 1 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Hopkins County without an HMDB id (isMissing excluded). 10 with THC coords; 0 geocoded from address; 1 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -19,12 +19,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Hopkins County Historical Society Museum and Heritage Park<br/><br/><b>Address:</b> 416 N. Jackson, Sulphur Springs<br/><br/><b>Marker Text:</b> Irish native Sarah Hamilton Crouch and her husband, James Crouch, lived in Texas before the Civil War. After their divorce in 1868 she became a prominent businesswoman in Sulphur Springs. She married Joseph Atkins in 1873 and had this house built in the late 1870s. Believed to be the first brick structure in town, it was designed in a unique four-point configuration. The house remained on its original site on Atkins Street in downtown Sulphur Springs for over 100 years. Threatened with demolition in 1986, it was dismantled and moved to Heritage Park. (1991)]]></description>
     <Point><coordinates>-95.5952356005846,33.1421912227222,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Black Oak Baptist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[FM 69 at FM 269, 17 mi. SE of Sulphur Springs<br/><br/><b>Address:</b> Sulphur Springs<br/><br/><b>Marker Text:</b> Named for the black oak trees surrounding it, the Black Oak community was settled in the 1850s by recipients of government land grants. By 1854 a post office had been established, and a log building had been constructed for use as a community church and school. In its early years, Black Oak had a gin, hardwood sawmill, and grocery store. In 1856 Elders John J. D. Davis and Daniel Ramsey helped organize a Baptist congregation. The eight charter members-- H. W. Townsend, Stephen Bullock, Canter Irby, Rebecka Jane Byrd, Amanda Ford, F. M. Ford, Penelepe Floyd, and Malindy Bullock-- elected Davis as their first pastor. Throughout its history, Black Oak Baptist Church has been a focal point of the community. Early settlers David and Rebecca Attaway donated one acre of land for use of the church in 1859. Additional land was purchased in 1885 and in 1910. The current sanctuary replaced the original log building in 1909. The Black Oak Cemetery, located adjacent to the church building, long has been associated with this congregation. The oldest marked grave, that of Ava Oliver, is dated 1857. Many descendants of the early day founders of the Black Oak community are active in the Black Oak Baptist Church congregation today.]]></description>
-    <Point><coordinates>-95.431510033821,32.9722977234881,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Early Sulphur Bluff</name>
@@ -69,12 +63,6 @@
     <Point><coordinates>-95.473261,33.30884,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>North Liberty Baptist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[on FM 1537 at CR 3511, 5 mi. north of Sulphur Springs<br/><br/><b>Address:</b> Sulphur Springs<br/><br/><b>Marker Text:</b> No records date the founding of this church, but a meeting led by Elders B. H. Elder and G. L. Smith in the nearby township of Tarrant resulted in reorganization of the fellowship in 1875. This church building was erected in the 1890s about one mile from here. Then called Liberty Baptist Church, the congregation added "North" in 1946 to avoid confusion with another church of that name in the area. The structure was moved to this site, owned by Daniel Debord, in 1952. Dalby Debord, grandson of Daniel, and his wife Pat donated the land to the church in 1966.]]></description>
-    <Point><coordinates>-95.5377115706807,33.1978068888811,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Pine Forest Church and Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[&lt;&lt;COORDINATES ARE A GUESS&gt;&gt; 12 mi. E of Sulphur Springs on IH-30; 4 mi. S on FM 269 (Weaver Rd.); E on CR 3310<br/><br/><b>Address:</b> 98 Co Rd 3372, Pickton<br/><br/><b>Marker Text:</b> Founded about 1855 in what was known as the Stout Creek neighborhood, this church was established on a half-acre of land deeded from attorney Thomas Willison to church trustees. The 1855 trustees included James S. Stout, the original owner of the Methodist church land and much of the surrounding area. He was active in establishing schools, roads and churches in the community and served in civic and military capacities. The other trustees were James Stout's brother-in-law, Andrew J. Richey, along with William Truitt, Williams S. Fults and Robert Hamilton. The earliest known grave in the cemetery adjoining the church property is that of John Minter, who arrived in the area in 1855. By early 1856, he owned an interest in 26 acres of the original townsite, then called Saratoga. Minter died in 1856. Robert Junell, local landowner, was the second person interred here when he died in 1857. School classes were held in a building on church property in the 1860s. Later, classes and worship took place in the same structure. Joseph T. and Sarah A. Minter donated another one and one-half acres to the church in 1875 for community burial purposes. Additional land was given in 1883 and again in 1893. The first recorded pastor of the Pine Forest Methodist Episcopal Church, South, was J. W. Hunter who served in 1894. The church and cemetery continued to serve throughout the 20th century. A flood in the 1940s reportedly washed away many gravestones. The cemetery contains more than 600 graves and, like the church, is still active. The Pine Forest Church and Cemetery continue in the traditions of their pioneer founders. (1999)]]></description>
@@ -85,12 +73,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[8 mi. NW of Winnsboro on FM 3019 to CR 2381, then east to church and cemetery about 1 mile<br/><br/><b>Address:</b> Winnsboro<br/><br/><b>Marker Text:</b> Organized in 1864 by J. G. L. Davis and a small group of charter members, this church has served its rural community for well over a century. This property, acquired in 1883, has been the site of several church buildings, the last constructed in 1954. The adjacent Pine Hill Cemetery, containing over 125 marked and unmarked graves, dates to at least 1873. The earliest documented burial in the graveyard is that of James Thompson (1805-1873). Still serving people in a wide rural area, the church and cemetery reflect the community's rich heritage.]]></description>
     <Point><coordinates>-95.3185798675245,33.0597312231044,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Union Community</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[&lt;&lt;COORDINATES ARE A GUESS&gt;&gt; From Sulphur Springs take SH 154 about 7 mi. south to CR &lt;&lt;COORDINATES ARE A GUESS&gt;&gt; 1444, go east about .6 mile to Union Cemetery<br/><br/><b>Address:</b> Sulphur Springs<br/><br/><b>Marker Text:</b> Rich, sandy soil attracted farmers to this area before the beginning of the Civil War. The settlement that developed here was called Union after the pioneer Union Church that served as the focal point of the rural agricultural community. Over the years, the site has boasted a school, church, post office, and store. The Union Church was founded about 1850 and was made up of members from various denominations. In 1885 the name Union Baptist Church was adopted. A circuit preacher held services once a month. The Union Church met in the school building until the early 1900s. Then a three-room, three-teacher schoolhouse was constructed. In 1946, the community school was absorbed into the Sulphur Springs School District. The general store, which also housed the post office from 1901 to 1906, was operated in its early years by Charles Hamrick and W. A. McKeever. These two men also served as the only recorded postmasters for Yesner, as the postal station officially was called. Many of the first settlers in the area are buried in the cemetery at this site. The graveyard was in use at least by 1861 when James Thrasher was buried in an unmarked grave. The earliest marked burial site is that of T. J. Gamblin, who died in 1875.]]></description>
-    <Point><coordinates>-95.597809367987,33.0305439877039,0</coordinates></Point>
   </Placemark>
 </Document>
 </kml>

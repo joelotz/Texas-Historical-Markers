@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Brazos County — Unmapped Historical Markers</name>
-  <description>THC markers in Brazos County without an HMDB id (isMissing excluded). 28 with THC coords; 0 geocoded from address; 4 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Brazos County without an HMDB id (isMissing excluded). 20 with THC coords; 0 geocoded from address; 4 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -27,18 +27,6 @@
     <Point><coordinates>-96.317107697075,30.670504567,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Allen Chapel A. M. E. Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 506 E 22nd Street, Bryan<br/><br/><b>Marker Text:</b> Methodism among African American Texans predates the Civil War with the First Church being established in 1848. The earliest known African American minister in Brazos County was reverend Emmanuel Hammitt who served under Reverend W.S. South. After emancipation African Americans were free to establish their own churches. Allen Chapel African Methodist Episcopal Church (A.M.E.) is named after Reverend Richard Allen, who founded roots of the A.M.E.. in 1787. the first meeting of the Allen chapel congregation was before 1870. Church services were held in brush arbors and reverend Hammitt became the first minister in 1866. Reverend Charles B. Foster replaced Hammitt as pastor of the Allen Chapel congregation in 1868. The congregation purchased land in July of 1870 to build the first chapel located on North Houston and East 22nd Street. Allen Chapel also served as a school for African American children in 1914 when their school was destroyed by fire. The second church was built in 1920 and the current church in 1961. The congregation has supported many organizations including the N.A.A.C.P., Bryan Charity Fund, Sickle Cell Anemia Foundation, Bethune Women’s Club and the Gideons. The church continues to fellowship with local churches with proceeds going to those in need. Allen Chapel A.M.E. church is among the oldest continuing churches in Brazos County. If the formation of a church is measured by the presence of a minister and congregation then Allen Chapel would be one of the earliest organized African Methodist Episcopal Congregations in Texas.]]></description>
-    <Point><coordinates>-96.3683685086856,30.6771181329702,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Astin-Porter Home</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 600 E. 29th St., Bryan<br/><br/><b>Marker Text:</b> Built for Onah (Ward) Astin (d. 1944), the wife of cotton planter James H. Astin (d. 1897), this house was designed by the Waco firm of Howard Messer and S. Wemyss Smith. Construction began in 1901 and was completed two years later. The exterior of the Classical Revival residence features a two-story gallery with Corinthian columns. Holland Porter, a planter, purchased the home in 1946, and additions were made to the structure during his ownership. Recorded Texas Historic Landmark - 1980]]></description>
-    <Point><coordinates>-96.3682355081278,30.6704011379449,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Bryan &amp; College Interurban Railway</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[NE corner E. 27th St. and Regent Ave. Marker reported in storage pending installation Dec. 2021.<br/><br/><b>Address:</b> 200 E. 27th St., Bryan<br/><br/><b>Marker Text:</b> Bryan mayor J.T. Maloney and the city's Retail Merchants Association incorporated the Bryan &amp; College Interurban Railway Company in 1909. The company was created to establish an interurban railway service between Bryan, a town of about 4,000 people, and the Texas Agricultural &amp; Mechanical College (Texas A&amp;M), with a student and faculty population of about 750. Daily service consisting of ten 30-minute trips began in 1910 with passenger trolleys and gasoline-powered rail cars. Along the route, landowners built residential subdivisions and small farms, and the trolley line founded an attraction called Dellwood Park. Freight service began in 1918 to help bolster an operation beset with labor problems and the loss of passengers to automobile ridership. In 1922 the Bryan &amp; College Interurban Railway went into receivership, beginning a series of financial and legal problems. The last recorded trip of the Interurban took place in 1929. During its 20 years of operation the interurban railway greatly influenced the course of urban development in both Bryan and College Station. Today the two cities merge indistinguishably at a point on the former Bryan &amp; College Interurban Railway route. Sesquicentennial of Texas Statehood 1845 - 1995]]></description>
@@ -51,40 +39,16 @@
     <Point><coordinates>-96.356455,30.637175,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Cavitt House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 713 E. 30th St., Bryan<br/><br/><b>Marker Text:</b> Attorney William R. Cavitt (1849-1924) purchased a city block here in 1875, the year he married Mary Mitchell. Cavitt became Brazos County Attorney in 1878 and about 1880 he and Mary built a brick Italianate residence here. Cavitt later served as a State Legislator and on the Board of Texas A&amp;M University. The Cavitts modified the house in the 1920s to reflect contemporary Colonial Revival influences. The house remained in the Cavitt family until 1978. Recorded Texas Historic Landmark - 1995]]></description>
-    <Point><coordinates>-96.367139074706,30.6663594131619,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Dr. William A. Hammond Sr. (undertold)</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[marker pending<br/><br/><b>Address:</b> 3499 Old Kurten Rd., Bryan<br/><br/><b>Marker Text:</b> marker pending]]></description>
     <Point><coordinates>-96.356437,30.696956,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>E. J. Jenkins House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 607 E. 27th St., Bryan<br/><br/><b>Marker Text:</b> This house was constructed in 1893 by prominent Bryan builder Charlie Jenkins for his brother Edwin James Jenkins (1867-1959). A native of England, E.J. Jenkins came to Bryan in 1878. He operated a drugstore in downtown Bryan for over 50 years and served as Mayor and a City Councilman. The classic Queen Anne style home, which features a domed tower and wraparound veranda, remained in the Jenkins family until the property was sold in 1971. Recorded Texas Historic Landmark - 1982]]></description>
-    <Point><coordinates>-96.3675134454298,30.6719900047747,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>[PENDING] Edge Community</name>
     <styleUrl>#pending</styleUrl>
     <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/><b>Address:</b> 7250 Edge Cut Off Road, Hearne]]></description>
     <Point><coordinates>-96.295817,30.890783,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Edge House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 609 S. Ennis, Bryan<br/><br/><b>Marker Text:</b> Completed in 1925 for the family of prominent Bryan merchant Eugene Edge (1879-1954) and his wife Cora Zulch (d. 1939), this two-and-one-half story brick house reflects the Georgian Revival style. Defining features include its symmetrical composition, entry portico with Doric columns, stone quoins, gabled dormers, and fanlight transom. After the deaths of Mr. and Mrs. Edge, the house remained in the Edge family until 1978. Recorded Texas Historic Landmark - 1991]]></description>
-    <Point><coordinates>-96.3659015181967,30.6649389037877,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Grandview Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[From Bryan take Texas Ave. (Bus. Hwy 6) north 1 mile to Hwy 21 east. Turn right on Hwy 21 east for a mile. Grandview Cemetery is located just south of the Circle K truck stop at the intersection of Hwy 6 and Hwy 21 east.<br/><br/><b>Address:</b> Bryan]]></description>
-    <Point><coordinates>-96.3564908258744,30.6953027406848,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>[PENDING] Immaculate Conception Catholic Church</name>
@@ -173,18 +137,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[<b>Address:</b> 615 E. 29th St., Bryan<br/><br/><b>Marker Text:</b> Designed by Houston architects Jones &amp; Tabor, this home was built for Allister (1877-1936) and Nanne Waldrop in the early 1900s. Waldrop, a prominent area retail merchant, also served as President of the Bryan School Board. The Waldrop house, built in the American Four-Square style, reflects the architectural trend of the times toward simplicity of design. Interesting features include the Palladian dormer windows and the use of wood shingles on the second story. Recorded Texas Historic Landmark - 1983]]></description>
     <Point><coordinates>-96.368116549694,30.6693015794222,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Wilkerson House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 614 E. 29th St., Bryan<br/><br/><b>Marker Text:</b> Built in 1912 by noted Bryan architect and contractor Charlie Jenkins, this home is located in a neighborhood where many of the town's business leaders lived during the 1910s and 1920s. Owned by banker A.W. Wilkerson until 1919, it then was acquired by prominent businessman John Parker. The home, a variation on the American Four-Square style, features a hipped roof, eave brackets, and a wraparound porch. Recorded Texas Historic Landmark - 1983]]></description>
-    <Point><coordinates>-96.3677706747645,30.6696544410103,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Wipprecht Home</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 500 E. 29th Street, Bryan<br/><br/><b>Marker Text:</b> WIPPRECHT HOUSE DESIGNED IN 1898 BY BRYAN ARCHITECT GEORGE WASHINGTON JENKINS, THIS HOME WAS CONSTRUCTED FOR JULIA KAPP WIPPRECHT, WHO WAS A WELL-KNOWN LOCAL PHILANTHROPIST. MRS. WIPPRECHT LIVED IN THE HOME UNTIL HER 1919 DEATH, AFTER WHICH HER SON, BUSINESSMAN WALTER WIPPRECHT, MOVED WITH HIS FAMILY INTO THE HOME. THE HOUSE REMAINED IN THE WIPPRECHT FAMILY UNTIL 1990, WHEN IT WAS SOLD BY WALTER’S GRANDDAUGHTER. THE TWO-STORY QUEEN ANNE-STYLE HOUSE FEATURES A CROSS-GABLED PLAN, PARTIAL-WIDTH FRONT PORCH, TEXTURED SHINGLES, AND DECORATIVE GABLE AND EAVE DETAILING. RECORDED TEXAS HISTORIC LANDMARK – 2010]]></description>
-    <Point><coordinates>-96.369273,30.670468,0</coordinates></Point>
   </Placemark>
 </Document>
 </kml>

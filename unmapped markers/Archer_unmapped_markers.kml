@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Archer County — Unmapped Historical Markers</name>
-  <description>THC markers in Archer County without an HMDB id (isMissing excluded). 8 with THC coords; 0 geocoded from address; 2 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Archer County without an HMDB id (isMissing excluded). 6 with THC coords; 0 geocoded from address; 1 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -33,22 +33,10 @@
     <Point><coordinates>-98.6594827722182,33.5144724162578,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Lake Creek Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[6 mi. N of Scotland on US 281, then E on Lake Creek Rd.<br/><br/><b>Address:</b> Scotland<br/><br/><b>Marker Text:</b> In the late 1800s, this part of Texas was open range. After the U.S. government removed Native American tribes to Indian Territory (Oklahoma), new settlers began arriving as early as 1874. Disputes between ranchers, who favored the open range, and homesteading farmers divided the settlers, but Archer County organized in 1880, despite opposition. Early farmers in what became the Lake Creek community included the Gant, Edgin and Presley families, as well as Edward A. and Fannie McDonald, who, c. 1900, buried a visiting relative, known today only as Grandma Crisp, on their land. Hers is the first marked grave at this location, which the McDonalds donated to the county for use as a community cemetery in 1908. A school and church later developed, and residents maintained the burial ground and held Decoration Day services. In 1981, descendants of those buried here joined others from the community to form a cemetery association. Four years later, the county conveyed the property to the group, which continues to preserve the cemetery, the final resting place of military veterans and generations of area residents. Historic Texas Cemetery - 2002]]></description>
-    <Point><coordinates>-98.473257,33.748037,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Sheriff E. Harrison Ikard</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[west side of courthouse lawn, Highway 79, Center Street, Archer City.<br/><br/><b>Address:</b> 100 South Center Street, Archer City<br/><br/><b>Marker Text:</b> This stone is erected to the memory of Sheriff E. Harrison Ikard by the Commissioner's Court, American Legion and local friends in recognition of a man who holding sacred a public trust answered duties call; fearless unto death, September 22, 1925.]]></description>
     <Point><coordinates>-98.6255360098425,33.5951274942953,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Site of Early Bowman Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[From Holliday, take FM 368 South 1 mile to FM 1954 and follow FM 1954 about 4 miles east.<br/><br/><b>Address:</b> Holliday<br/><br/><b>Marker Text:</b> Organized as "Wichita Class" in Stringtown (now Bowman) by settlers from northern U.S. For years German and English services were held in 1888. A parsonage was built beside the schoolhouse where members worshipped. In 1893 congregation was named "Bowman" in honor of Bishop Thomas Bowman. A church building was erected in 1897. In 1901 both church and parsonage were moved one mile south of town to this site. The church played host to 5 annual church conferences, 1900-1920. In 1932 it merged with First Church of Wichita Falls. (1970) Erected by Walter Ford annd Bowman Community.]]></description>
-    <Point><coordinates>-98.5766693537471,33.8125499460449,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>The D. S. Dudley Show</name>

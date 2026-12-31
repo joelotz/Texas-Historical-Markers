@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Cherokee County — Unmapped Historical Markers</name>
-  <description>THC markers in Cherokee County without an HMDB id (isMissing excluded). 58 with THC coords; 0 geocoded from address; 19 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Cherokee County without an HMDB id (isMissing excluded). 57 with THC coords; 0 geocoded from address; 19 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -283,12 +283,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[.5 mile west of Dialville on FM 1910<br/><br/><b>Address:</b> Dialville<br/><br/><b>Marker Text:</b> Organized April 8, 1848, by a group of settlers from this area, in the home of Thomas J. Lindsey, under Elder Walter Ross. The known charter members included Minerva Crenshaw, Frances Halbert, John Halbert, Sally Margaret Halbert, Stephen Halbert, John Harris (an ordained deacon), Lucy Johnston, Thomas Johnston, Bathsheba Lindsey, Elizabeth Lindsey, J. J. Lindsey, Thomas J. Lindsey, Isaac Sheppard, Seary Sheppard, and Wylie Thomason. True pioneers, these people had immigrated to the area just three years earlier, when Texas was admitted to the Union. The Rev. George Washington Slover, said to have built the Atlanta Hotel depicted in the Civil War novel "Gone with the Wind", was the first pastor. Soon after the organizational meeting, a log cabin was erected on the present site to serve as a place of worship. The bubbling springs here and at the Lindsey home probably inspired the church name. The cemetery originated in the early days of the church; the oldest legible headstone is dated 1849. The original log church building was replaced in a few years by the present structure and in 1950, Sunday School rooms were added to it.]]></description>
     <Point><coordinates>-95.2400203575477,31.8554588093334,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Rusk Penitentiary Building</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Rusk State Hospital, Ave. A, W side between Austin and Baker streets on restricted access property. Marker reported in storage Feb. 2020 pending new construction. Map dot approximate.<br/><br/><b>Address:</b> 805 N. Dickinson Dr., Rusk<br/><br/><b>Marker Text:</b> The abundance of iron ore for use in manufacturing prompted a commission appointed by Gov. Richard Coke in 1875 to select this region for a state penitentiary. In 1877 this 19,000-acre tract was purchased form T. Y. T. Jamison and his wife. Contractors Kanmacher and Denig of Columbus, Ohio, built this structure the following year. The walls are of two-and-a-half foot thick sandstone. The administrative offices, a hospital, chapel, dining area, and cells were housed here. The prisoners helped construct the Texas State Railroad from Rusk to Palestine. They built the "Old Alcalde" iron ore smelting furnace adjacent to this structure. The furnace produced iron products for construction throughout the United States and for use in the erection of many state buildings. Convict labor was used in the area at contract prices. In 1917 the Texas Legislature changed the facility to a state hospital for the mentally ill. The building was renovated and ready for occupancy by 1919 and operated under the name of Rusk State Hospital. The Department of Mental Health and Mental Retardation was designated as the governing body in 1963. This structure became the administrative center for the hospital. (1979)]]></description>
-    <Point><coordinates>-95.1568935951969,31.8083732024736,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Samuel Smith Homesite</name>

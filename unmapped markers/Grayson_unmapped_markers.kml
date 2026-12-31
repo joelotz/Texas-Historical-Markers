@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Grayson County — Unmapped Historical Markers</name>
-  <description>THC markers in Grayson County without an HMDB id (isMissing excluded). 16 with THC coords; 0 geocoded from address; 4 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Grayson County without an HMDB id (isMissing excluded). 12 with THC coords; 0 geocoded from address; 3 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -14,18 +14,6 @@
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/orange-dot.png</href></Icon>
     </IconStyle>
   </Style>
-  <Placemark>
-    <name>Aaron S. Mangum</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[West Hill Cemetery, 900 W. Lamar St.<br/><br/><b>Address:</b> Sherman<br/><br/><b>Marker Text:</b> (September 3, 1812 - August 10, 1884) South Carolinian Aaron Mangum came to Texas with a Georgia battalion in 1835 and served under Colonel James Fannin at Goliad. Mangum took ill during an expeditionary mission and fatefully avoided death at the Goliad Massacre. He married Leonora Snively in 1836 and together they lived in Mississippi and Georgia before moving here to Grayson County about 1869. After his death the town of Mangum, Oklahoma, was named in his honor.]]></description>
-    <Point><coordinates>-96.6190299887201,33.6320836884094,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Allison Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[9 mi. north of Whitesboron on US 377, then 1 mi. west on Allison Rd. to Rich Rd.<br/><br/><b>Address:</b> Whitesboro<br/><br/><b>Marker Text:</b> Believed to date from the mid-1800s, Allison Cemetery occupies three acres of land. The oldest dated marker is that of a 53-year-old man who was buried in 1865, though some headstones have been moved or were destroyed over time, and older graves may be noted only by roughly shaped rocks. Most of those interred on this site are descendants of H. Dennis, Sr., and other area families. Notable graves include a family of influenza victims believed to have been buried in 1858 and several war veterans. Managed and maintained by descendants, the cemetery is still in use. (1997)]]></description>
-    <Point><coordinates>-96.889482148449,33.7878179581605,0</coordinates></Point>
-  </Placemark>
   <Placemark>
     <name>Carr-Taliaferro House</name>
     <styleUrl>#normal</styleUrl>
@@ -63,12 +51,6 @@
     <Point><coordinates>-96.4384032705342,33.5232650880364,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Mt. Tabor Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[North of Whitesboro, Texas approximately six (6) miles, turn right off Texas Hwy 377, it is approximately one and one half (1.5) miles east of Sandusky off of Sandusky Road.<br/><br/><b>Address:</b> Sandusky Rd., Whitesboro<br/><br/><b>Marker Text:</b> Burrel Scarbrough (1817-1878) and his wife, Harriett (Melton) (1826-1890), both from Alabama, moved to Texas prior to the Civil War. In 1866, the Scarbroughs purchased land north of Whitesboro from the State of Texas for their farm, adding an adjoining 160 acres in 1878. Burrel identified a large hill on the property as a good site for a community cemetery. On March 13, 1878, Burrel formally deeded 8.5 acres of land to cemetery trustees Overton Hodges, C.C. Walker and Robert Wilson. Tradition holds that the cemetery was given the name Mt. Tabor for the site in Israel believed to be the site of the Biblical transfiguration of Jesus Christ. There are references to several early graves being marked with stones which were later removed. The cemetery's first burial with a dated gravestone is that of I.E. Lindsey in 1868. Burrel Scarbrough died eight months after deeding the property in 1878 and is buried here along with Harriet and much of their family. Other burials include veterans from WWI, WWII, the Korean War and the Vietnam War. Notable features include curbed plots, ornate fencing, and an oval-shaped rock road that surrounds the oldest portion of Mt. Tabor Cemetery. Grave markers are mostly made of granite, limestone and marble. The entrance was constructed from the nearby Munger School House after the building burned in the early 1900s. Mt. Tabor Cemetery has been enlarged through the years by donations of land and money. It has been cared for by the Sandusky community, primarily guided by the Scarbrough family, and has served its community and surrounding areas for more than 140 years.]]></description>
-    <Point><coordinates>-96.8721782788698,33.7619172579479,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Oak Ridge Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[5 miles east of Denison on Fm 120<br/><br/><b>Address:</b> Denison<br/><br/><b>Marker Text:</b> In 1853, Asa Messenger, Sr. and his nephew, William Lightfoot, traveled to Grayson County and purchased a considerable amount of land. The Lightfoot family moved to Fannin County soon after, but the messengers made their final move to Texas in 1871. Asa Messenger, Jr. (1842-1879), and his wife, Emma (1846-1936), and their daughter, Henrie Ann, were early settlers in the area that became known as Oak Ridge. In 1881, Emma Messenger donated land for a school, and in 1882 she donated land for a community cemetery after the death of her mother-in-law, Nancy Ann Lightfoot messenger (1812–1882). Additional acreage was added to the cemetery in 1939, conveyed by Ruth Henry Witten, and in 1992 by her daughter, Patricia Witten Mitchell. With more than 700 graves today, Oak Ridge Cemetery was a building block of the community and has become the final resting place for many significant families, several of whom had ancestors who fought in the revolutionary war. Monuments ranging from ornate to simple, marked and unmarked, are spread throughout the cemetery and include woodmen of the world and veterans dating from the Civil War. In 1951, a group met to discuss the maintenance of the cemetery and the Oak Ridge Cemetery association was established. In 1953, the association won first place in a cemetery improvement contest. The association and descendants continue to maintain the cemetery, a focal point and source of historic significance in the Oak Ridge community. HISTORIC TEXAS CEMETERY – 2016]]></description>
@@ -85,12 +67,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[915 S. Crockett St. at Spring St.<br/><br/><b>Address:</b> 915 S. Crockett St., Sherman<br/><br/><b>Marker Text:</b> Connecticut native Charles Nathan Roberts (1836-1920) moved to Arkansas prior to the Civil War. He served as a captain in the Confederate Army, and after the war he married Emma Royston. By 1876 they had moved to Sherman, where Roberts established a retail hardware business, purchased this property, and built a small cottage for his family. As Roberts' business prospered and expanded into the wholesale market, he became active in civic affairs, serving on the local school board and the Austin College board of trustees. Both he and Emma were active lay leaders in Sherman's first Presbyterian church. In 1896 they hired the architectural firm of Moad and Elliott to design a new home to replace their cottage on this site. Completed in 1897 for less than $9,000, the house is a fine example of a Queen Anne-Eastlake style residence. It exhibits hallmark features of the style, including asymmetrical massing, liberal use of milled wood details, shingled gable ends, roof cresting and finials, and varied colors and contrasting finishes. Following Emma Roberts' death in 1937, the house was inherited by the couple's son, Charles Stanly Roberts (1878-1972). It remained in his family until 1987. Recorded Texas Historic Landmark - 1993]]></description>
     <Point><coordinates>-96.6080188123363,33.627328165787,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Samuel E. and Mary C. Marshall House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[318 W. Walnut St.<br/><br/><b>Address:</b> 318 W. Walnut St., Whitewright<br/><br/><b>Marker Text:</b> Samuel E. and Mary C. Marshall House Civil War veteran Sam Marshall (1838-1911), his wife, Mary (1840-1924), and their family came from Kentucky to Grayson County in the late 1860s and moved to the new railroad town of Whitewright by 1880. After achieving success with their land investments and commercial businesses, the Marshalls built this Queen Anne Free Classic house in 1899-1900. The gabled roof, decorative woodwork, classical columns, porch and balcony are all notable elements of this style. After Mary Marshall's death in 1924, the house subsequently was owned and occupied by the Carter, Sanders and Stuteville families. Recorded Texas Historic Landmark - 2001]]></description>
-    <Point><coordinates>-96.3970256059822,33.5140199520864,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Tom Bean</name>

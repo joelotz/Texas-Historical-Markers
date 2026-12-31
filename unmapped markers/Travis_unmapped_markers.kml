@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Travis County — Unmapped Historical Markers</name>
-  <description>THC markers in Travis County without an HMDB id (isMissing excluded). 66 with THC coords; 0 geocoded from address; 12 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Travis County without an HMDB id (isMissing excluded). 65 with THC coords; 0 geocoded from address; 11 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -91,13 +91,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[marker pending<br/><br/><b>Address:</b> 1605 Leona St., Austin<br/><br/><b>Marker Text:</b> marker pending]]></description>
     <Point><coordinates>-97.722474,30.276558,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Dr. Sidney and Helen White House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[8601 Azalea Trail<br/><br/><b>Address:</b> 8601 Azalea Trail, Austin<br/><br/><b>Marker Text:</b> Walter Carrington, a prominent central Texas homebuilder, constructed this 1968 house for African American dentist Dr. Sidney White Jr. (1928-2002) and his wife, Helen (1932-2015). Dr. White had settled in Austin in 1958 unexpectedly, as it was his intention to establish a dentistry practice in San Antonio. A chance encounter with Hobart and Venolia Gaines convinced him to stay. In 1960, he entered general practice. Two years later, he married Helen Marie Fields. As one of the only African American dentists in Austin at the time, Dr. White co-developed the medical plaza complex at 2113 E. MLK Jr. Blvd. He was the first African American member and later president of the Austin Dental Society and later taught at Howard University College of Dentistry in Washington D.C. Helen, a graduate of Samuel Huston College, taught elementary school in the still-segregated Austin ISD, including at the prestigious Highland Park Elementary School. As a socialite, she influenced black professionals to settle in Austin. The couple was committed to racial equality and uplifting African Americans in Austin. In addition to hiring a diverse staff and serving a diverse clientele, he assisted in the establishment of St. James Episcopal Church and Phases, a popular nightclub. 
-  Their sprawling mid-century modern home served as the site of lavish parties, events, meetings and ceremonies, often benefiting charitable or civic causes with key leaders and politicians in attendance. The home features vertical wood siding and arched columns. The front and side gabled roof is a low-pitched L-shape with a weeping mortar brick chimney. The house showcases a unique, upgraded ground-level brick ledge to camouflage the underpinnings of the house. Within its historic walls, Dr. Sidney and Helen White changed the social dynamic of Austin. (Recorded Texas Historic Landmark 2022)]]></description>
-    <Point><coordinates>-97.742638,30.375207,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Driskill Hotel</name>

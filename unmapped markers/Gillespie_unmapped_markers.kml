@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Gillespie County — Unmapped Historical Markers</name>
-  <description>THC markers in Gillespie County without an HMDB id (isMissing excluded). 20 with THC coords; 0 geocoded from address; 5 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Gillespie County without an HMDB id (isMissing excluded). 18 with THC coords; 0 geocoded from address; 5 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -73,20 +73,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[IS Hwy. 280 and FM 783<br/><br/><b>Address:</b> Harper<br/><br/><b>Marker Text:</b> Organized in 1881 as the Barnett Spring Presbyterian Church, this congregation originally met in a schoolhouse. The fellowship moved to Harper in 1901 and erected this frame church on land donated by Arch Austin. Sale of property given by R. W. Crosley helped finance the construction. In 1903 a bell was purchased for the belfry. This structure housed the Harper School in 1906 and again in the 1940s. It also served as a worship site for other denominations. Recorded Texas Historic Landmark - 1976]]></description>
     <Point><coordinates>-99.2529019903985,30.3008443519025,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Julius and Sophie Splittgerber</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[302 W. Schubert St.<br/><br/><b>Address:</b> 302 W. Schubert St., Fredericksburg<br/><br/><b>Marker Text:</b> Julius Theodor Splittgerber (1819-1897) was a German immigrant and prominent member of early Fredericksburg.  He was born in Brandenburg, Germany to David (1741-1823) and Johanna Susanna Sophia Seiffert (1764-1829) von Splittgerber. Julius attended the University of Breslau to study farming. After graduation, he entered required military service and achieved the rank of second lieutenant in 1842. Splittgerber joined an endeavor led by Prince Carl von Solms Braunfels to settle German emigrants in Texas, arriving in 1845 on board the Arminius.  
-   In 1848, newly settled in the outpost town of Fredericksburg, he married Sophie Dorothee Miehe (c. 1832-1906) of Gadenstedt, Hanover. The couple had nine children: Carl (1850-1851), Theodor (1851-1927), Ida (1853-1935), Emma (1856-1943), Clara (1858-1862), Nina (1860-1928), Hulda (1863-1865), Elfriede (1866-1948) and Julius Alex (1869-1946). Julius Theodor operated a quarry and lime kiln. Around 1851, the Splittgerbers constructed a limestone house at what is now the corner of Schubert and Orange Streets. He resigned his Prussian army commission in 1853 and became an American citizen.
-  When the Gillespie County sheriff died in 1862, Julius stepped in to serve the remainder of the term. However, his determination not to fully endorse the Confederates’ cause brought increasing social pressure. Splittgerber decided to move to Menard in the 1870s, but the plan was financially disastrous. He spent the last twenty years of his life writing early historical accounts of Gillespie County and tutoring. Sophie decided to live with their children who had moved to Mason. Julius is buried in the family plot at Pioneer Rest Cemetery in Menard; Sophie is buried in the family plot at Gooch Cemetery in Mason. (2023)]]></description>
-    <Point><coordinates>-98.873866,30.279922,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Krieger-Geyer House</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/><b>Address:</b> 512 W. Creek Street, Fredericksburg]]></description>
-    <Point><coordinates>-98.881301,30.278084,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Lower South Grape Creek School</name>

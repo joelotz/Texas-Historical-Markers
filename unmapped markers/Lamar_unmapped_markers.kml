@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Lamar County — Unmapped Historical Markers</name>
-  <description>THC markers in Lamar County without an HMDB id (isMissing excluded). 21 with THC coords; 0 geocoded from address; 8 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Lamar County without an HMDB id (isMissing excluded). 19 with THC coords; 0 geocoded from address; 7 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -57,12 +57,6 @@
     <Point><coordinates>-95.5606435326938,33.6344064819283,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Lamar County Fair</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> Fairgrounds, NE 6th St., Paris<br/><br/><b>Marker Text:</b> Five Paris businessmen founded the Lamar County Fair Association in 1911: Guy S. Caldwell (1875-1937), C. J. Musselman (1884-1951), John C. Gibbons (1895-1936), Rube Wells (1859-1951), and Dr. M. L. Maxwell (1865-1939). Each of the men invested one hundred dollars to begin the venture, and Henry Clement loaned them property on which to erect fair buildings. The fair property served as an emergency relief camp and shelter following a major fire in Paris in 1916. The coliseum, designed by architect J. L. Wees, was completed in 1921 and has been the site of many activities. Texas Sesquicentennial 1836 - 1986]]></description>
-    <Point><coordinates>-95.5508593786735,33.6765172931377,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Lee Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[2.5 mi SW of Roxton on FM 38; W on CR 26320; N on CR 26310; E on CR 26300 to dead end; N to cemetery entrance<br/><br/><b>Address:</b> Roxton<br/><br/><b>Marker Text:</b> Herbert J. Lee of Virginia moved to this area by 1859. One-year-old Georgiannia W. Derrick died in 1860 and was buried on the Lee property. Herbert Lee designated the land for a cemetery in his 1865 will. At some time after May 1908, two stones were erected bearing the names of George W. and William B. Derrick, who died in 1831. Whether or not the two pioneers are interred on this site remains unknow. Most graves are dated between 1870 and 1890. Money was tight during the Reconstruction era, which may explain the lack of ornate stones. An underground vault in the center of the graveyard filled with dirt and the markers within the vault deteriorated. At least one grave on this site it that of a citizen of The Republic of Texas. Others were veterans of the Civil War. The last burial took place in 1913. (2000)]]></description>
@@ -91,14 +85,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[<b>Address:</b> 2400 Clarksville Street, Paris<br/><br/><b>Marker Text:</b> Henry P. Mayer, a member of the Paris Independent School District Board of Education, proposed the establishment of a junior college in Paris in 1992. He quickly gained the support of the community, as many leading citizens and local civic organizations, including the Chamber of Commerce, the Lions Club, and the Rotary Club, promoted the junior college movement in Paris. The PARIS MORNING NEWS published favorable ads and editorials, and citizen support was overwhelming. On June 6, 1924, the board of education passed a resolution formally establishing Paris Junior College and approved six areas of study: english, math, history, and foreign languages, education and science. Plans called for the college to be housed in the renovated post office building downtown, but because work on that structure was delayed, the new institution was housed in a wing of the high school for it's first year. Ninety-one students registered for the first session in september 1924, and the college quickly attained accreditation. Enrollment grew to 424 within a decade. By 1940 Paris Junior College occupied a new campus on the east side of the city, made possible by a bond election, federal works progress administration funds and financial gifts form local citizens. Many students left to serve in the military during World War ll, and the college instituted a number of programs for returning veterans after the war. The school continued to grow in the second half of the 20th Century. With expanded facilities in Paris and satellite campuses in several surrounding counties. Enrollment Topped the 3,000 mark in 1998. As Paris Junior College prepared to enter a new century with service to its students and community.]]></description>
     <Point><coordinates>-95.5307737930558,33.6522735308182,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Plaza Theatre</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[36 North Plaza<br/><br/><b>Address:</b> 36 North Plaza, Paris<br/><br/><b>Marker Text:</b> Built in 1916, the Parisian Theatre was remodeled and renamed the Plaza Theatre in 1926. The exterior was a modern American adaptation of the Spanish-Moorish style with rounded cream-colored brick arches, glittering mirror insets, multi-paned windows, wrought iron fixtures, a red-tiled roof and an ornate marquee complete with a huge electric sign bearing the name of the theater in scarlet chasing letters. On Dec. 13, 1928, the first “talkie” in Paris was shown. For the next fifty years, the theatre hosted many movies and performances. On Feb. 25, 1981, the Plaza Theatre became the home of the Paris Community Theatre. It continues to provide entertainment for the citizens of Paris.
-				
-RECORDED TEXAS HISTORIC LANDMARK – 2023]]></description>
-    <Point><coordinates>-95.556615,33.661528,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Pleasant Grove</name>

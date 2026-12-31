@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Wood County — Unmapped Historical Markers</name>
-  <description>THC markers in Wood County without an HMDB id (isMissing excluded). 25 with THC coords; 0 geocoded from address; 8 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Wood County without an HMDB id (isMissing excluded). 23 with THC coords; 0 geocoded from address; 7 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -61,12 +61,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[<b>Address:</b> Private Road 7641, Hwy. 80 E, Hawkins]]></description>
     <Point><coordinates>-95.1796782991455,32.5870489748976,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Hopewell Church and Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[5.4 mi. W of Winnsboro on CR 4870<br/><br/><b>Address:</b> 5.4 mi. W on CR 4870, Winnsboro<br/><br/><b>Marker Text:</b> The Hopewell Primitive Baptist Church was established in 1855 and met in a brush arbor and log house. As membership increased, a larger church building was erected. In 1876 John R. Moore donated three acres of land for church and cemetery purposes. The first recorded burial was that of Henry Nixon in 1879. State Representative George Turner Hinson is also buried here, as are veterans of several wars. A new church was erected in 1947 and a fellowship hall was added in 1977. The church and cemetery continue to serve the community as they have more more than a century. (1997)]]></description>
-    <Point><coordinates>-95.3733329785435,32.9205918183584,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Indian Cemetery and Villages</name>
@@ -139,12 +133,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[<b>Address:</b> 703 FM 1799, Golden<br/><br/><b>Marker Text:</b> In 1913, Golden School trustees conveyed this property to Ella T. (Greer) Reneau. E. L. Foster contracted to build a home for Golden Masonic Lodge #1093, A.F. &amp; A.M., who met here until merging with the Mineola Lodge in 1938. Ella’s husband, I. N. Reneau, opened a general merchandise store on the first floor in 1916. He was also the Golden postmaster, and the post office was housed here from about 1925 until his death in 1941. Ella died two months later. This two-story brick building with arched windows, expansive storefront glass and a cantilevered canopy entry is important in the commercial and social history of Golden.]]></description>
     <Point><coordinates>-95.56196,32.729097,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Rock Hill Baptist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[10 miles north of Quitman<br/><br/><b>Address:</b> 10 mi. N, Quitman<br/><br/><b>Marker Text:</b> Organized in 1870 in school on Coke Road. First church was built in 1892. Charter members: Joe Bird, John Corley, W. W. Grice, and R. H. Galloway. First pastor: the Rev. Jeff Warlick. L. F. Banks, earliest ordained minister (in 1888). Since turn of century average membership has been 170. (1970)]]></description>
-    <Point><coordinates>-95.4681895481025,32.9000160572939,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Shady Grove Cemetery</name>

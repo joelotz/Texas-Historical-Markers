@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Grimes County — Unmapped Historical Markers</name>
-  <description>THC markers in Grimes County without an HMDB id (isMissing excluded). 31 with THC coords; 0 geocoded from address; 10 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Grimes County without an HMDB id (isMissing excluded). 25 with THC coords; 0 geocoded from address; 10 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -51,22 +51,10 @@
     <Point><coordinates>-95.861700305074,30.333848278501,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Evans House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 412 Manley St., Navasota<br/><br/><b>Marker Text:</b> Newlyweds John Thomas and Maude Martin Evans built this house in 1894 on land given to them by his mother. A ticket agent for the International and Great Northern Railway Company, Evans also served the city of Navasota as alderman and city treasurer. The typical 19th-century vernacular house features a gable roof, and a three-bay porch with elaborate balustrade, turned wood posts, spindlework frieze, and jig-sawn brackets. Recorded Texas Historic Landmark - 1991]]></description>
-    <Point><coordinates>-96.0838000092463,30.3850650176373,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>First National Bank of Anderson</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[marker pending<br/><br/><b>Address:</b> 101 S. Main St., Anderson<br/><br/><b>Marker Text:</b> marker pending]]></description>
     <Point><coordinates>-95.986189,30.487488,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Freedman Town</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>Corner of Davis and LaSalle Street, southwest corner of that intersection.<br/><br/><b>Address:</b> Spur 515, Navasota]]></description>
-    <Point><coordinates>-96.083521539525,30.3800602281759,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Grimes County Bethel Cemetery</name>
@@ -105,22 +93,10 @@
     <Point><coordinates>-95.8271144768813,30.5588466483328,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>James H. Washington</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Navasota Adult Learning Center [Former George Washington Carver High School], 1602 S Lasalle St, Navasota, TX 77868<br/><br/><b>Address:</b> 1602 S Lasalle St, Navasota<br/><br/><b>Marker Text:</b> [Part of the special series of 23 markers produced to fulfill SB667 The Texas Black Reconstruction Legislators Recognition Act]]]></description>
-    <Point><coordinates>-96.081796,30.375767,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Jesse Youens Home</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[708 Holland Street, Navasota<br/><br/><b>Address:</b> 708 Holland Street, Navasota<br/><br/><b>Marker Text:</b> Jesse Youens home built 1871 in style of Youens' home, "Tower Cottage", Dartford, Kent, England, occupied by his family continuously. Recorded Texas Historic Landmark, 1967]]></description>
     <Point><coordinates>-96.0830295617521,30.3888875892721,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>John and Julia Hill House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[marker pending<br/><br/><b>Address:</b> 216 McNair Street, Navasota<br/><br/><b>Marker Text:</b> marker pending]]></description>
-    <Point><coordinates>-96.081523,30.39373,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Lake Grove Community</name>
@@ -153,12 +129,6 @@
     <Point><coordinates>-95.984247924474,30.4845909318148,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Norwood House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[207 Ketchum, Navasota.<br/><br/><b>Address:</b> 207 Ketchum, Navasota<br/><br/><b>Marker Text:</b> Built to serve as the first residence of Ewing and Mattie (Brosig) Norwood, this house was completed in 1898, while Ewing Norwood was president of the First National Bank of Navasota. Designed and built by local architect Ernest Lord, the home exhibits Queen Anne influences in the entry and porch detailing and features a depressed arch and a balustrade over the entryway. The house remained in the Norwood family for more than sixty years. Recorded Texas Historic Landmark - 1984]]></description>
-    <Point><coordinates>-96.0807108035547,30.3906752364034,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Orphans Friend Lodge No. 17 Ancient Free &amp; Accepted Masons</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[151 Main; Anderson.<br/><br/><b>Address:</b> 151 Main, Anderson<br/><br/><b>Marker Text:</b> Organized April 8, chartered June 30, 1842. Pioneered in education. Operated Masonic Collegiate Institute, 1846-1851. Reserving lodge room, gave school to St. Paul's Episcopal College, which was in operation until 1856. Later plant was used by various schools. In 1905 it was sold, and lodge relocated here.]]></description>
@@ -181,12 +151,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Old Bethel Cemetery. From Bedias take SH 90 N approximately 6.5 miles to CR 408; take CR 408 W NW approximately 2.3 miles to CR 1372; take CR 1372 SW approximately 2.9 miles to CR 410; take CR 410 S approximately .4 miles to gravel road; then E on gravel road approximately .4 miles to T in the road; then right at T approximately 2 miles to Old Bethel Cemetery.<br/><br/><b>Address:</b> Bedias<br/><br/><b>Marker Text:</b> (January 8, 1812-October 9, 1848) Kentucky native Sarah Bradley came to Texas with Stephen F. Austin's Old 300 Colony in 1823. She married Archelaus B. Dodson in 1835, and made a blue, white, and red flag with a single white star for her husband's army company during the Texas Revolution. Her flag is believed to be one of two which flew as the Texas Declaration of Independence was signed and is considered Texas' first tri-color Lone Star flag. The Dodsons donated land for this cemetery.]]></description>
     <Point><coordinates>-95.99928,30.842674,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Steele House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[at the NE corner of Holland St. and Brewer St.<br/><br/><b>Address:</b> Navasota<br/><br/><b>Marker Text:</b> In the late 1800s, two brothers named Steele had large cotton operations near Navasota, at Allen Farm, and residences diagonally across this corner from each other. A. G. Steele (1853-1900) and wife Etta had this late Victorian home built in 1896 by contractor J. E. Watkins. Eastlake architectural features embellish the porches and entrances. Descendants lived here until 1970. the house now (1974) is owned and preserved by Syd and Margaret Van Wagner. Recorded Texas Historic Landmark - 1974]]></description>
-    <Point><coordinates>-96.0843237728554,30.3888009450051,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Templeman House</name>

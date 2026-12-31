@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Houston County — Unmapped Historical Markers</name>
-  <description>THC markers in Houston County without an HMDB id (isMissing excluded). 91 with THC coords; 0 geocoded from address; 24 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Houston County without an HMDB id (isMissing excluded). 82 with THC coords; 0 geocoded from address; 24 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -25,12 +25,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[7.2 miles southeast of Kennard in Old Ivie Cemetery<br/><br/><b>Marker Text:</b> (1814 -- December 6, 1888) Born in Kentucky, lived in Tennessee and Louisiana before entering Texas in 1835; shortly thereafter joined Texian Army, enlisting in Capt. George English's Company at the same time as did Sam Houston. The company saw action in the Battle of Bexar. Married Miss Louisa English, cousin of George English, 1848, in Panola County; Moved to Trinity County about 1851. The couple had 10 children.]]></description>
     <Point><coordinates>-95.128004,31.285976,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Alfred M. Hallmark</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Shady Grove Cemetery, 10 miles southeast of Crockett on US Hwy 287<br/><br/><b>Marker Text:</b> (June 19, 1817 -- April 16, 1880) A veteran of the Texas War for Independence, Alfred M. Hallmark was a native of Madison County, Alabama. He came to Texas in 1834 with his parents and settled in present Houston County. He enlisted in the Texas Army on March 6, 1836, and fought in the Battle of San Jacinto, April 21, 1836. A pioneer farmer, he helped operate the post office in the Mustang Prairie Community. In 1842 he married his cousin Sarah Hallmark (b. 1826). They had twelve children. (1978)]]></description>
-    <Point><coordinates>-95.32592,31.236427,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>All Saints Episcopal Church</name>
@@ -129,12 +123,6 @@
     <Point><coordinates>-95.4602713563599,31.3211847111064,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Community of Fodice</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[from Crockett southeast on U.S. Hwy 287 15 miles to Fodice Cemetery Road; then west on cemetery road 4.6 miles to intersection of CR 4200 and CR 4255<br/><br/><b>Marker Text:</b> --]]></description>
-    <Point><coordinates>-95.302627,31.172339,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Community of Tadmor</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[FM 227 from Ratcliff 3.5 miles to CR, then west on CR .5 mile<br/><br/><b>Marker Text:</b> Permanent settlement in this area began in the 1830s on land that was part of the Joseph Vehlein Colony. Located in a dense East Texas pine forest, the name of the community comes from a biblical reference to "Tadmor in the Wilderness." A post office was established in 1885 and continued until 1914. A school was founded near this site in 1889. Most of the early settlers were farmers, although the timber industry had become a major employer by the end ot the 19th century. Members of the Tadmor Baptist Church have worshipped at this site since 1900.]]></description>
@@ -219,28 +207,10 @@
     <Point><coordinates>-95.45045,31.319357,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Fodice Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 7446 County Rd. 4200, Lovelady]]></description>
-    <Point><coordinates>-95.2895047009234,31.1832271174547,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Fodice Community School</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[from Pennington (Trinity County) west on Fodice Road .2 miles to Fodice Cemetery Road on U.S. Hwy 287; west on cemetery road 4.4 miles<br/><br/><b>Address:</b> Crockett<br/><br/><b>Marker Text:</b> The Fodice Community School began in the 1880s and was housed in the local Methodist church until about 1900 when a schoolhouse was built west of the church. Enrollment increased through the years, and in 1938-40 improvements were made to the one-story building through the Works Progress Administration. In 1945 Fodice school was consolidated with the Pennington School District. The population of the town dwindled and in 1960 students from Fodice were transferred to other area schools. The building continues to serve Fodice as a community center. (1997) Incise on base: In Memory of Sabra D. Berry]]></description>
-    <Point><coordinates>-95.300794,31.174185,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Frank Mulder Gossett</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Glenwood Cemetery<br/><br/><b>Address:</b> East Pease Street, Crockett<br/><br/><b>Marker Text:</b> (Aug. 25, 1892 -- Sept. 22, 1974) Houston County native Frank M. Gossett was the grandson of Andrew E. Gossett, Sr., donor of the Crockett townsite. A prominent local historian, Frank Gossett was a founder in 1922 of the Sons of the Republic of Texas, a group that later honored him as a Knight of San Jacinto. He was also a founder and and officer of the San Jacinto Memorial Association, which raised funds for the monument and museum at the San Jacinto battlefield. Recorded - 1984]]></description>
     <Point><coordinates>-95.4605413594787,31.3221377854589,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Franklin Columbus (Peter) Fleeks</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Jasper Cemetery, 4.3 miles southeast of Crockett on US Hwy 287]]></description>
-    <Point><coordinates>-95.401816,31.283428,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Georgia Camp Baptist Church</name>
@@ -265,12 +235,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[from Crockett SH 21 10.5 miles to CR 1545, then north .8 mile to CR 1655, then .2 mile northeast to cemetery<br/><br/><b>Marker Text:</b> George (1803-1860) and Catherine (Rice) Grounds (1810-1880) settled in this area about 1829. Their arrival coincided with that of Catherine's brother, Joseph R. Rice, Sr., who settled his family about 5 miles southwest of this site in 1828. This cemetery was established in 1860 with the burial of George Grounds. By 1883 the graveyard had been legally set aside. It contains mostly Grounds family members and is representative of historic family cemeteries in East Texas. George Grounds' original red sandstone grave marker was replaced with a granite headstone in 1993.]]></description>
     <Point><coordinates>-95.348994,31.430156,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Guiceland Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[5.2 miles north of Grapeland on US 287, then .8 mile east on county road<br/><br/><b>Marker Text:</b> This cemetery was established about 1871, when William Guice, infant son of Benjamin and Caston Dania Guice, was buried on family land. The oldest tombstone is that of George W. Brightman (1830-1877). Hundreds of members of the Guiceland Community are buried here, including veterans of the Texas Revolution, the Civil War, World Wars I and II, Korea and Vietnam. A one-room building at the site served as a school and location for funeral services until 1908. A tabernacle built in 1936 was replaced by a new building in 1959.]]></description>
-    <Point><coordinates>-95.479968,31.56652,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Hall's Bluff</name>
@@ -313,12 +277,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Livelyville Cemetery; 1.3 miles north of Grapeland on FM 228, then 2.5 miles north on CR 1880<br/><br/><b>Marker Text:</b> (July 25, 1822 -- October 10, 1922) A native of Alabama, Jane Dotson Lively came to Houston County in 1850 with her husband Thomas Lively, for whom the surrounding community was named. An active leader of the settlement, she assisted in setting up a church and school on the family land. She was also known for her courage as a pioneer settler, her religious dedication and her influence in the development of Livelyville. Twice married, she was the mother of thirteen children.]]></description>
     <Point><coordinates>-95.436977,31.541274,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Joseph T. Bowman</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Guiceland Cemetery; 5 miles north of Grapeland on US Hwy 287, then east on Anderson CR 174 .7 mile<br/><br/><b>Marker Text:</b> A native of Illinois, Joseph T. Bowman was the son of Jesse B. Bowman, who died at the Alamo. Arriving in Texas in 1835, Joseph T. Bowman enlisted in a company known as U.S. Provisionals in Nacogdoches. In December 1835 he signed the Goliad Declaration of Independence, which resolved that Texas should become an independent Mexican state. Following the Texas Revolution, he served in the Republic of Texas Army. He and his family settled in this area about 1845. Married to the former Naphania Hardin, Joseph Bowman was the father of ten children.]]></description>
-    <Point><coordinates>-95.480013,31.566654,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>[PENDING] Lawrence House</name>
@@ -367,12 +325,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[4 miles east of Weches on SH 21<br/><br/><b>Address:</b> Weches<br/><br/><b>Marker Text:</b> Was founded in this vicinity summer 1690 "on the banks of the Arcangel San Miguel" (Neches) River. Erected A.D. 1934 by De Zavala Chapter, Texas Historical and Landmarks Association. Located by: Dr. Albert Woldert, Tyler, Texas; Miss Adina De Zavala, San Antonio, Texas. Assisted by Mr. J.M. Lovell, Augusta, Texas.]]></description>
     <Point><coordinates>-95.1684424416302,31.5761716694622,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Mount Pleasant C.M.E. Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[15 miles southeast of Crockett on US Hwy 287, then west on Fodice Cemetery Road 3.5 miles to CR 4260 intersection<br/><br/><b>Address:</b> Crockett<br/><br/><b>Marker Text:</b> Though Methodist worship had long been organized among area African Americans, the Colored Methodist Episcopal Church of America was founded locally as Mount Pleasant C. M. E. Church in 1885. T. H. Nelms deeded two acres of his former plantation land to church trustees S. Quantrell, J. Oneil, Sr., and A. Berry. The Rev. Peter Steward was first pastor. The Fodice school met in the church building until about 1900. A second building, erected in 1901, served until it was destroyed by a spring tornado in 1941. The Mount Pleasant congregation continues a proud heritage of worship. (1998) Incise on base: In Memory: Louise Jefferson Davis Davis (1927-1995)]]></description>
-    <Point><coordinates>-95.293172,31.181347,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Newton-Norris House</name>
@@ -445,12 +397,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[7 miles west of Grapeland on FM 227, then 3.4 miles south at intersection with FM 2544<br/><br/><b>Marker Text:</b> Pioneer settlers began arriving in this area in the late 1830s. By the late 1850s a rural community known as Trinity Chapel had built up. Thomas Jefferson Fox and his family established a farm here in the late 1880s. When a post office was opened in 1901 the community was named Reynard (French for fox). At its peak Reynard boasted two general stores, a church, school, cotton gin, sawmill, and numerous scattered farms. Although the community declined by the 1940s, descendants of pioneer Reynard families still live in Houston County.]]></description>
     <Point><coordinates>-95.633289,31.420261,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Richard (Dick) King and Rachel Ellis King</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Jasper Cemetery, 4.3 miles southeast of Crockett on US Hwy 287<br/><br/><b>Marker Text:</b> Richard (Dick) King (July 4, 1849 -- September 28, 1948) and Rachel Ellis (March 20, 1849 -- February 1, 1930), both born into slavery in Alabama, were brought to this area prior to the Civil War. Married in 1869, they were the parents of 10 children, 9 of whom lived to adulthood. Respected members of the Hopewell Community, the Kings operated a grist mill, a syrup mill, and a commissary. Am early pastor of Hopewell Missionary Baptist Church, Mr. King also served on the school board.]]></description>
-    <Point><coordinates>-95.401816,31.283428,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Robert S. Patton Family Cemetery</name>
