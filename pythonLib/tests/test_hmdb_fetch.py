@@ -99,3 +99,38 @@ def test_add_auth_flags_defaults():
     ns = ap.parse_args([])
     assert (ns.refresh_auth, ns.no_auto_refresh, ns.check_auth) == (False, False, False)
     assert ap.parse_args(["--check-auth", "--no-auto-refresh"]).check_auth is True
+
+
+class _Resp:
+    def __init__(self, url, status, text=""):
+        self.url, self.status_code, self.text = url, status, text
+
+    def raise_for_status(self):
+        if self.status_code >= 400:
+            import requests
+            raise requests.HTTPError(f"{self.status_code} for {self.url}")
+
+
+class _Sess:
+    def __init__(self, resp):
+        self.resp = resp
+
+    def get(self, *a, **k):
+        return self.resp
+
+
+def test_signin_redirect_403_is_auth_expired():
+    # Expired cookie -> redirect to signin.asp -> Cloudflare 403 (2026-10-10).
+    resp = _Resp("https://www.hmdb.org/signin.asp?ReturnURL=%2Fmymarkers.asp", 403)
+    with pytest.raises(hf.AuthExpired):
+        hf.verify_session(_Sess(resp))
+
+
+def test_valid_mymarkers_page_verifies():
+    hf.verify_session(_Sess(_Resp("https://www.hmdb.org/MyMarkers.asp", 200, "My Markers")))
+
+
+def test_other_http_errors_still_raise():
+    import requests
+    with pytest.raises(requests.HTTPError):
+        hf.verify_session(_Sess(_Resp("https://www.hmdb.org/mymarkers.asp", 500)))

@@ -98,6 +98,13 @@ def make_session(
 def verify_session(session: requests.Session) -> None:
     """Confirm the cookie still authenticates; raise AuthExpired otherwise."""
     r = session.get(f"{BASE}/mymarkers.asp", timeout=30, allow_redirects=True)
+    # An expired cookie redirects to signin.asp, which Cloudflare may answer
+    # with a 403 for a non-browser client -- still an expired session, not a
+    # hard failure, so the caller can re-login.
+    if "signin.asp" in r.url.lower():
+        raise AuthExpired(
+            "HMDB session cookie is no longer valid (redirected to sign-in)."
+        )
     r.raise_for_status()
     # When logged out, mymarkers.asp returns the autoclick redirector to
     # signin.asp; when logged in, the actual My Markers page renders.
