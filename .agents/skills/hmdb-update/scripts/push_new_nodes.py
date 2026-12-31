@@ -56,7 +56,7 @@ ENDPOINTS = ("https://overpass-api.de/api/interpreter", "https://lz4.overpass-ap
 TX_BBOX = "25.8,-106.7,36.6,-93.4"
 ADDR_COLS = ("addr:full", "addr:city", "addr:county")
 LINK_COLS = ("wikimedia_commons", "subject:wikimedia_commons", "subject:wikipedia", "subject:wikidata")
-UA = "thc-toolkit/0.1 (joelotz@gmail.com)"
+UA = "thc-toolkit/0.1"
 
 
 def is_true(v: str) -> bool:
@@ -338,7 +338,7 @@ def main() -> None:
             for tag in ("ref:US-TX:thc", "ref:hmdb"):
                 if n["tags"].get(tag) not in (None, r[tag].strip()):
                     raise SystemExit(f"n{nid} already carries {tag}={n['tags'][tag]!r}; not an adoption")
-            dist = haversine_m(float(r["verified:Latitude"]), float(r["verified:Longitude"]), n["lat"], n["lon"])
+            dist = haversine_m(float(r["verified:Latitude"]), float(r["verified:Longitude"]), float(n["lat"]), float(n["lon"]))
             new_tags = adoption_tags(n["tags"], r)
             print(f"\n[ADOPT] n{nid} v{n['version']} {n['tags'].get('name')!r} ({dist:.0f} m from the hmdb coordinate):")
             for k in new_tags:

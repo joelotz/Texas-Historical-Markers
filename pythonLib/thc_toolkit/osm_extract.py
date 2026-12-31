@@ -30,7 +30,7 @@ import requests
 
 DEFAULT_ENDPOINT = "https://overpass-api.de/api/interpreter"
 DEFAULT_USER_AGENT = (
-    "thc-toolkit/0.1 (joelotz@gmail.com) TX historical marker reconciliation")
+    "thc-toolkit/0.1 TX historical marker reconciliation")
 
 # Texas plus a margin wide enough to keep markers sitting on the state line.
 TX_BBOX = (25.5, -107.0, 36.8, -93.3)   # south, west, north, east

@@ -24,7 +24,7 @@ from .osm_refix import load_state, save_state
 
 DEFAULT_API_ENDPOINT = "https://api.openstreetmap.org/api/0.6"
 DEFAULT_JOSM_PREFS = "~/.config/JOSM/preferences.xml"
-DEFAULT_USER_AGENT = "thc-toolkit/0.1 (joelotz@gmail.com)"
+DEFAULT_USER_AGENT = "thc-toolkit/0.1"
 JOSM_OAUTH_KEY = "oauth.access-token.object.OAuth20.api.openstreetmap.org"
 
 CHANGESET_TAGS = {

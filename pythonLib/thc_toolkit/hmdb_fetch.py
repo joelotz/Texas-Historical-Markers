@@ -37,7 +37,7 @@ import requests
 BASE = "https://www.hmdb.org"
 DEFAULT_USER_AGENT = (
     "Mozilla/5.0 (X11; Linux x86_64; rv:120.0) Gecko/20100101 Firefox/120.0 "
-    "(thc-toolkit/0.1; joelotz@gmail.com)"
+    "(thc-toolkit/0.1)"
 )
 DEFAULT_COOKIE_PATH = "~/.config/thc-toolkit/hmdb.session"
 

@@ -85,4 +85,4 @@ def test_fetch_posts_the_query_and_returns_json():
     out = osm_extract.fetch(session=FakeSession())
     assert out == {"elements": []}
     assert 'way["memorial"="plaque"]' in captured["query"]
-    assert "joelotz" in captured["ua"]
+    assert "thc-toolkit" in captured["ua"]
