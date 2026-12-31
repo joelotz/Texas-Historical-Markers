@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Travis County — Unmapped Historical Markers</name>
-  <description>THC markers in Travis County without an HMDB id (isMissing excluded). 67 with THC coords; 0 geocoded from address; 12 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Travis County without an HMDB id (isMissing excluded). 66 with THC coords; 0 geocoded from address; 12 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -218,12 +218,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Longview Neighborhood Park. Map dot approximate.<br/><br/><b>Address:</b> 7609 Longview Rd, Austin<br/><br/><b>Marker Text:</b> -- (HTC medallion)]]></description>
     <Point><coordinates>-97.826435,30.204465,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Luther Hall</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Texas Historical Commission offices, W. 16th Street, S side between Colorado and Congress streets<br/><br/><b>Address:</b> 105 W. 16th St., Austin<br/><br/><b>Marker Text:</b> In 1934, Gethsemane Lutheran Church pastor J.E. Chester called for a new Sunday School and Luther League facility. Dedicated on July 28, 1940, the design of contractor and church member Anton Edburg has a stepped parapet and rooflines, polychromatic brick, polished Cordova limestone and a cast stone Luther Rose. The second floor held classrooms while a large open area on the first floor hosted WWII servicemen gatherings, rehearsals, concerts, dinners and other events. When the congregation moved in 1961, the State of Texas acquired the church and hall for state agency offices.     Recorded Texas Historic Landmark - 2023]]></description>
-    <Point><coordinates>-97.739302,30.277845,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>[PENDING] Lydia Street Fire Station</name>

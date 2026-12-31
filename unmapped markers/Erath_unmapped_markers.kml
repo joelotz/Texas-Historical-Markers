@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Erath County — Unmapped Historical Markers</name>
-  <description>THC markers in Erath County without an HMDB id (isMissing excluded). 37 with THC coords; 0 geocoded from address; 3 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Erath County without an HMDB id (isMissing excluded). 23 with THC coords; 0 geocoded from address; 3 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -15,22 +15,10 @@
     </IconStyle>
   </Style>
   <Placemark>
-    <name>Audie Murphy Arena</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Southwest corner of Dale and Fry<br/><br/><b>Address:</b> Stephenville<br/><br/><b>Marker Text:</b> Located in an area of Texas known for rodeos, the Audie Murphy Arena originated in Euless, Texas, on the property of car dealer Ray Woods. Woods met Audie Murphy on a defense bonds drive and instantly connected over their love of horses. The arena on Woods’ property and his association with Murphy attracted many cowboys to rodeos with Murphy as a featured guest. In 1952, Woods purchased a ranch in Erath County and the arena was moved to Stephenville where it hosted local rodeos and saw the origination of the Erath County Trail Blazers as well as participation in the Professional Rodeo Association. Murphy continued to appear at rodeos and events until the ranch was sold in the mid-1960s and arena was relocated.]]></description>
-    <Point><coordinates>-98.2324155884816,32.2139814086269,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Bluff Dale Tabernacle</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Corner of Glenn and Dennis streets<br/><br/><b>Address:</b> Bluff Dale<br/><br/><b>Marker Text:</b> This tabernacle was built about 1906 on land given by Andrew Jackson Glenn, donor of the Bluff Dale townsite. The scene of many community events, including plays, singings, funerals and a high school graduation, the structure was primarily used for early camp meetings. Conducted for all area denominations and lasting for days, the revivals served as a source of community identity. The tabernacle is now used for an annual homecoming celebration. Recorded Texas Historic Landmark - 1982]]></description>
     <Point><coordinates>-98.0210630867772,32.3483110020379,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Bluff Dale United Methodist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 877 Church St, Bluff Dale<br/><br/><b>Marker Text:</b> Bluff Dale Methodist Church dates to the mid-1880s, when area Methodists began to meet regularly, following an 1881 camp meeting along the Paluxy River. In 1894, members began to meet at a church building they constructed. As the community grew, so did the congregation, which became known as Bluff Dale Methodist Church in 1939. By 1956, membership moved into a newly completed church facility. In 1968, after the Methodist and Evangelical United Brethren denominations merged, the congregation became known as the Bluff Dale United Methodist Church. Today, the church continues to be a beacon of light, serving as a spiritual leader in a revitalized Bluff Dale community.(2008)]]></description>
-    <Point><coordinates>-98.022144963611,32.349974792044,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Bowman Ridge Cemetery</name>
@@ -75,18 +63,6 @@
     <Point><coordinates>-98.291175477624,32.0902422236758,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Cow Creek Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[CR 528<br/><br/><b>Address:</b> Dublin<br/><br/><b>Marker Text:</b> In 1871, Jesse Van donated land for a community cemetery for Cow Creek residents. The community included a school and the Cow Creek Methodist and Live Oak Baptist Churches. The first recorded burial was on March 15, 1874 for the infant daughter of J. P. and Indiane Martin. Earlier burials are possible, especially among 65 unidentified graves. The most historically significant burial was in 1895 for William Carroll Crawford, last surviving signer of the Texas Declaration of Independence. In 1936, the state of Texas reinterred his remains in the Texas State Cemetery in Austin. The cow creek cemetery association formed in 1971 to preserve this reminder of a rural settlement and its stories of the past.]]></description>
-    <Point><coordinates>-98.3973687536808,32.1177610108196,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>D. L. Harris House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 718 N. Patrick, Dublin<br/><br/><b>Marker Text:</b> This residence was constructed in 1901 by D. L. Harris, a partner in a Dublin mercantile store, and his wife Claire (Jackson) Harris. The home's design reflects a mixture of architectural styles that were popular at the turn of the century. Notable detailing includes the distinctive gabled roof with ornamental trim, wide veranda and fishscale shingling. Stone for the house's foundation was quarried locally and shaped at this site. Recorded Texas Historic Landmark - 1982]]></description>
-    <Point><coordinates>-98.3393769625377,32.0954806578667,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Doublin Inn</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[SW end of Cottonwood St., old part (dirt road), facing railroad tracks, Dublin; MARKER IS NOT AT STRUCTURE 5/2011<br/><br/><b>Address:</b> Dublin<br/><br/><b>Marker Text:</b> Site of pioneer outcry: "Indians a-coming! Double in!" Built by Alex Dobkins when his family and kin settled here on fertile land bought (1846) by J. R. Holland, his father-in-law. House was a stand on Fort Worth-to-Yuma stage line; also a fort until Indian raids ceased, about 1870. Recorded Texas Historic Landmark - 1971]]></description>
@@ -97,12 +73,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[9 miles south of Dublin on FM 1702<br/><br/><b>Address:</b> Dublin vicinity<br/><br/><b>Marker Text:</b> Abundant grassland, timber, and water induced pioneers to settle in this area of Texas's western Cross Timbers region in the 1850s. Ranching and cotton production dominated early land use. Barbee Cemetery was established nearby about 1863. A community developed near a school built here in 1904 on land donated by Brack Salyer. The school and community were named for Salyer's granddaughter Edna Wilson. The 1930s depression continued a decline of Edna Hill which began in the 1920s. By the early 1990s all that remained was Baptist church, community center, and a few homes. (1994)]]></description>
     <Point><coordinates>-98.327493147911,31.954662955024,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>First Christian Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[450 W. Tarleton Street (corner of Race and Tarleton Streets in Stephenville, Texas)<br/><br/><b>Address:</b> 450 W. Tarleton Street, Stephenville]]></description>
-    <Point><coordinates>-98.2056165767174,32.2206516834729,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Gentry and Shelton Building</name>
@@ -123,12 +93,6 @@
     <Point><coordinates>-98.1324169990775,32.4239073635452,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Holt House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[459 Church St.<br/><br/><b>Address:</b> 459 Church St., Bluff Dale<br/><br/><b>Marker Text:</b> This house was built around 1895 by Dr. Hardy L. Holt and his wife, Isabella "Belle" Victoria Gordon. Dr. H.L. Holt (1844-1914) was a First Lieutenant in the Confederate Army during the Civil War. Later, he studied medicine and became a pioneer physician in Bluff Dale. He opened the town's first drugstore, which also contained an ice cream parlor. This two-story, side-gabled house with Folk Victorian and Queen Anne elements replaced the Holt's first home after it burned. Notable features include the wrap-around porch and balcony, turned wood columns, a projecting portico and lapped wood siding. A wrought-iron fence borders the front of house, which remains a significant part of Bluff Dale's history.]]></description>
-    <Point><coordinates>-98.0256152745121,32.3507079692686,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Houston Ranch</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[3 miles north of Bluff Dale on CR 148<br/><br/><b>Address:</b> 12444 CR 148, Bluff Dale<br/><br/><b>Marker Text:</b> Frank R. Putnam was born on November 15, 1848 in Massachusetts. In 1879, Frank and his brother, Addison, purchased 25,000 acres on Upper Berry Creek. In 1883, the Putnams built a three-story frame building and a commissary where travelers could purchase supplies.The Putnam (or "Put") Ranch included Wolf Creek, Berry Creek and Roberson Creek, and was the first in the area to have dipping vats for cattle. The Putnams sold their shares to the Erath Cattle Company in 1883 which was then sold to the Jarvis family in 1898. The I.T. Houston family purchased around 12,000 acres out of the center of the ranch in 1942, and four generations of Houstons have since operated this historic ranch. (2012)]]></description>
@@ -139,12 +103,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[One mile west of highway 281 on CR 504<br/><br/><b>Address:</b> Selden<br/><br/><b>Marker Text:</b> This burial ground, which served residents of Selden and others who lived in the area, started on property deeded by husband and wife R. B. an R. L. Venable for cemetery, church and school use. Later, additional acreage was deeded by W. L. Moody and by J. H. Hyman. The oldest dated interment here is from 1871, though there may be earlier burials. The cemetery features interior fencing, curbing, vertical stones, fraternal markers and statuary. Burials include veterans of military conflicts dating to the Civil War. The Indian Creek Cemetery Corporation, which formed in 1959, continues to care for the burial ground, which remains as a testament to the early pioneers who settled along Indian Creek. Historic Texas Cemetery - 2009]]></description>
     <Point><coordinates>-98.148356,32.134448,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>J. F. Warnock Hardware</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[North Greenwood Street, Bluff Dale<br/><br/><b>Address:</b> 147 N. Greenwood, Bluff Dale<br/><br/><b>Marker Text:</b> Jeptha Franklin Warnock came to Erath County in 1898 and later settled near Bluff Dale. In 1908 he opened a hardware store and in 1915 built this structure to house his business. Here Warnock provided supplies and implements to the surrounding agricultural area. A community landmark, the Warnock Store features a brick parapet, wooden storefront, and transom windows typical of early commercial buildings once common in Texas. Recorded Texas Historic Landmark - 1984]]></description>
-    <Point><coordinates>-98.0210999444653,32.3511786334782,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Liberty Cemetery</name>
@@ -159,22 +117,10 @@
     <Point><coordinates>-98.0332981024053,32.0429298324197,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Old Public Water Well</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Greenwood Street, Bluff Dale<br/><br/><b>Address:</b> Bluff Dale<br/><br/><b>Marker Text:</b> An early day oasis for travelers and cattle herds. Dug about 1887 by crew building Fort Worth and Rio Grande Railroad. At first artesian, lost power when well was dug nearby to supply locomotives. Local residents, who now have private wells, still use this well in emergencies. (1971) Incising on base of marker: Restored 1965 by Bluff Dale Study and Garden Club]]></description>
-    <Point><coordinates>-98.0207156109751,32.3518551437673,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Oxford House</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[<b>Address:</b> 563 N. Graham, Stephenville<br/><br/><b>Marker Text:</b> Erath County native, attorney, judge, and civic leader W. J. Oxford (1861-1943) bought this property in 1879. In 1898-99 he had this house built with a $3,000 legal fee he earned in a major lawsuit. The Oxford House is an outstanding dramatic example of the late Queen Anne style and represents the only structure of its kind in Stephenville. It features a cypress wraparound porch, second level balcony, ornately detailed woodwork, character-defining cupola, and a copper eagle weather vane. After the 1920s the house was used as a boardinghouse, a bank, and as a private residence. Recorded Texas Historic Landmark - 1994]]></description>
     <Point><coordinates>-98.203952,32.223461,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>President's House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Tarleton State University campus, Trogdon House. Marker is SW of Military Dr. circle (SW of N. McIlhaney and W. Tarleton streets), house is 100 feet SW of the marker.<br/><br/><b>Address:</b> Military Dr., Stephenville<br/><br/><b>Marker Text:</b> This home was built on the Tarleton State University campus in 1923 to serve as the residence of the college's chief executive officer. Originally called the Dean's Home, it was first occupied by the family of J. Thomas Davis, who is credited with designing the house. Exhibiting Mediterranean style influences, the home was built of native stone by local and student workers at a cost of $8,000. Recorded Texas Historic Landmark - 1988]]></description>
-    <Point><coordinates>-98.2159724324528,32.2162171002756,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Purves Live Oak Cemetery</name>
@@ -183,28 +129,10 @@
     <Point><coordinates>-98.2934653471063,32.0124771130328,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Ramsey Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[from Stephenville, take FM 8 northwest about 3.5 miles<br/><br/><b>Address:</b> Stephenville vicinity<br/><br/><b>Marker Text:</b> The nearby burial ground is named for William Ramsey, who in 1886 formally deeded the land around several early graves as a cemetery. The oldest legible tombstone, dated 1862, bears the name of Rebecca Henning. Many burial sites are marked only with native stones. Some of Erath County's first pioneers and several war veterans are buried in Ramsey Cemetery. Some of the pioneers and their descendants who are interred there are members of the Patton, Robertson, Lancaster, Tudor, Hampton, Carr, Mitchell, and Wideman families. Texas Sesquicentennial 1836-1986.]]></description>
-    <Point><coordinates>-98.289800073782,32.2315280539017,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Round Grove Baptist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[from Dublin take FM 2156 about 5 miles NW, then CR 508 SW to CR 352, then S on CR 354<br/><br/><b>Address:</b> County Road 354, Dublin vicinity<br/><br/><b>Marker Text:</b> First church in western Erath County. Organized by the Rev. R. D. Ross in 1871 with 16 charter members. Had first Sunday School reported in county, 1872. Original church of logs and rough native lumber was built on site given by Ross family; rebuilt 1938. (1972)]]></description>
-    <Point><coordinates>-98.4604708304329,32.1420009009889,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Selden</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[from Stephenville take SH 281 south about 6 miles, then follow FM 913 east about 2 miles<br/><br/><b>Address:</b> Stephenville vicinity<br/><br/><b>Marker Text:</b> This community was originally named Garrett Springs for early settler J. B. Garrett who owned land along Sims Creek. It became known as Selden after the mid 1850s, when John Selden moved to the area. The settlement developed as an important early commercial center for nearby farms. It was the site of a grist mill and cotton gin, as well as a school, post office, lodge hall, and stores. The history of Selden is a reminder of the important role farming communities played in the agricultural development of Erath County. (1988)]]></description>
     <Point><coordinates>-98.1067685923968,32.1443150737247,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Shapard Street</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 198 N. Shapard Ave., Stephenville]]></description>
-    <Point><coordinates>-98.1985034990152,32.2234956849024,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>The Community of Huckabay</name>
@@ -213,22 +141,10 @@
     <Point><coordinates>-98.296547,32.337632,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>The Gallagher House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 261 N. Grafton, Dublin<br/><br/><b>Marker Text:</b> This Victorian residence was built in 1895 for W. T. Leggett, manager of the Dublin Music Company. The two-story Classical Revival porch was added to the east side of the house in 1907 during the ownership of J. H. Wilder. In 1914 the property was purchased by Michael D. Gallagher (1854-1921), a native of Ireland who owned a local mercantile store. Members of the Gallagher family lived in the house for 35 years. Recorded Texas Historic Landmark - 1980]]></description>
-    <Point><coordinates>-98.3401030787274,32.0872586916642,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Turnbow Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[from Dublin, take FM 219 south about 11 miles, then take county road east about .5 miles<br/><br/><b>Address:</b> Dublin<br/><br/><b>Marker Text:</b> Kentucky native Chesley Turnbow wed Sabra Rose of Tennessee in 1827. They lived in Tennessee and later in Arkansas before moving to Texas in the 1850s. By the 1870s they had settled on land at this site. The cemetery began as a family burial ground in 1879 with the interment of their grandchild, Henry Lee Rose, the infant son of Granville and Mary (Turnbow) Rose. In April of the following year Dovie Powell, the daughter of Louis Blake and Louisa (Chaddock) Powell, was buried in a nearby grave. That same month Chesley Turnbow, patriarch of the Turnbow family in Erath County, died and was buried near his grandson. Seven of his ten children are also among those buried here. Although the cemetery was established by the 1880s, it was not formally set aside until 1940. The donors were the heirs of William and Lettie Fox, Tennessee natives who moved to Erath County about 1870 and later purchased the Turnbow property. Individuals buried at this site include members of the Turnbow family, other pioneer settlers and their descendants, longtime residents of the surrounding rural community, and veterans of military conflicts, beginning with the Civil War. (1988)]]></description>
     <Point><coordinates>-98.2055324048353,31.9783540864808,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>William H. Pate</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[From De Leon, go north on SH 16 about 6 miles, then 1 mile northeast on county road; at fork, go north about 2 miles to Victor Cemetery.<br/><br/><b>Address:</b> De Leon vicinity<br/><br/><b>Marker Text:</b> A San Jacinto veteran; Born in Georgia; Died August 29, 1879; His wife Jane Pate; Born March 10, 1827; Died March 18, 1906]]></description>
-    <Point><coordinates>-98.497711,32.203599,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Wyatt-Boyd Ranch Complex</name>

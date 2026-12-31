@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Delta County — Unmapped Historical Markers</name>
-  <description>THC markers in Delta County without an HMDB id (isMissing excluded). 14 with THC coords; 0 geocoded from address; 4 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Delta County without an HMDB id (isMissing excluded). 13 with THC coords; 0 geocoded from address; 4 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -31,12 +31,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[SW corner Lexie St. (FM 198) and Green St. (DCR 4225)<br/><br/><b>Address:</b> 1000 Lexie St., Enloe<br/><br/><b>Marker Text:</b> According to Methodist association records, this congregation, led by the Rev. W. P. Reed, first assembled as a full station in the early 1870s in the community that became Unitia. The new church changed locations several times in its early years, moving to a site known as Thomas Chapel in 1873 and then to the nearby community of Liberty in 1881. The congregation returned to Unitia in 1884 but later relocated to the fledgling town of Enloe in 1896. The Texas Midland Railroad arrived in town the following year. Enloe's population grew from 100 to 273 in 1904 and was 400 by 1914. The town boasted two banks, a telegraph office, a restaurant, two general stores, a pharmacy, a seed store, two cotton gins and a bakery. The Clem Lumber Company was headquartered here and cotton shipping was the major industry. The house of worship erected by the Methodists burned on Easter Sunday 1919 and a new structure was erected later that year. The congregation was a vital part of the community. By the 1930s the membership was about 150 people with six Sunday School classes. A parsonage was erected in 1954 and an educational building was added in 1955. The Enloe United Methodist Church continued to meet in the 1919 structure at the close of the 20th century. The church and congregation remain in service with a variety of programs including the Lord's Acre Festival, originated in the 1950s, and other worship and community service activities. (1999)]]></description>
     <Point><coordinates>-95.659409,33.433384,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Giles Academy</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[FM 128, about 3 mi. SW of Ben Franklin<br/><br/><b>Address:</b> Ben Franklin<br/><br/><b>Marker Text:</b> Early settlers, who came to this area from Giles County, Tenn., founded an academy at this site in 1859. Hired fellow-Tennessean Thomas Hart Benton Hockaday (1835 - 1918) as the first teacher, and named the new school in memory of their southern Tennessee homeland. Hockaday taught at Giles until his enlistment in the Confederate Army in 1862, and after the Civil War for several years before moving to Fannin County in 1870s. He presented a curriculum emphasizing arithmetic, reading the classics, and uses of the English language. (His daughter, Ela Hockaday, 1876 - 1956) founded the well-known Hockaday School for Girls in Dallas in 1913.) School expenses, including teachers' salaries, were paid by parents of the students. A small community center, with a blacksmith shop, general merchandise store, and church, grew up around the large log schoolhouse. After the organization of common school districts in Texas in 1883, the Academy became Giles School, District No. 4. The old log house was replaced with a frame structure in 1886. A more modern building, erected on this site in 1924, was badly damaged by a tornado in 1936. The Giles School never reopened, and its students were distributed between the Ben Franklin and Pecan Gap schools. (1973)]]></description>
-    <Point><coordinates>-95.793189,33.455753,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Giles Cemetery</name>

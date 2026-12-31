@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Tarrant County — Unmapped Historical Markers</name>
-  <description>THC markers in Tarrant County without an HMDB id (isMissing excluded). 21 with THC coords; 0 geocoded from address; 4 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Tarrant County without an HMDB id (isMissing excluded). 20 with THC coords; 0 geocoded from address; 4 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -19,12 +19,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Texas Wesleyan University,Ann Waggoner Fine Arts Building, northeast corner Wesleyan and E. Rosedale streets. https://txwes.edu/news-and-events/all-news/texas-sized-reputation/ann-waggoner-fine-arts-started-as-church-building/<br/><br/><b>Address:</b> 1309 Wesleyan Dr., Fort Worth]]></description>
     <Point><coordinates>-97.2808565942679,32.7310501978597,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Bethlehem Baptist Church</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>marker pending<br/><br/><b>Address:</b> 1188 W. Broad Street, Mansfield<br/><br/><b>Marker Text:</b> marker pending]]></description>
-    <Point><coordinates>-97.162197730204,32.556361710068,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Bryce Building</name>

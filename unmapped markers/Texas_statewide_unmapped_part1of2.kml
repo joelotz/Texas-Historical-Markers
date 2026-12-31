@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Texas — Unmapped Historical Markers 1/2</name>
-  <description>Part 1 of 2, cut west to east with counties kept whole. Every THC marker in Texas without an HMDB id, excluding isMissing, isPrivate and isActive=False rows. 1644 placemarks across 149 counties (645 on field-verified coords, the rest on THC estimated coords); statewide, 830 further markers are omitted for having no coordinate at all. Orange pins (90) are isPending=True — the marker may not be installed yet. Split into 1 folders because Google My Maps caps a layer at 2,000 features.</description>
+  <description>Part 1 of 2, cut west to east with counties kept whole. Every THC marker in Texas without an HMDB id, excluding isMissing, isPrivate and isActive=False rows. 1577 placemarks across 148 counties (627 on field-verified coords, the rest on THC estimated coords); statewide, 825 further markers are omitted for having no coordinate at all. Orange pins (74) are isPending=True — the marker may not be installed yet. Split into 1 folders because Google My Maps caps a layer at 2,000 features.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -15,8 +15,8 @@
     </IconStyle>
   </Style>
   <Folder>
-    <name>Archer–Zavala (1644 markers)</name>
-    <description>149 counties: Archer, Armstrong, Atascosa, Bandera, Bastrop, Baylor, Bee, Bell, Bexar, Blanco, Bosque, Brewster, Brown, Burnet, Caldwell, Callahan, Cameron, Carson, Childress, Clay, Cochran, Coleman, Comal, Comanche, Concho, Cooke, Coryell, Cottle, Crane, Crockett, Crosby, Culberson, Dallas, DeWitt, Deaf Smith, Denton, Dickens, Dimmit, Duval, Eastland, Ector, Edwards, El Paso, Ellis, Erath, Falls, Fayette, Fisher, Frio, Gaines, Garza, Gillespie, Goliad, Gonzales, Gray, Guadalupe, Hale, Hall, Hamilton, Hardeman, Haskell, Hays, Hidalgo, Hill, Hood, Howard, Hudspeth, Irion, Jack, Jeff Davis, Jim Hogg, Jim Wells, Johnson, Jones, Kendall, Kerr, Kimble, King, Kinney, Kleberg, La Salle, Lamb, Lampasas, Lavaca, Lee, Lipscomb, Live Oak, Llano, Lubbock, Mason, Maverick, McCulloch, McLennan, McMullen, Medina, Menard, Midland, Milam, Mills, Mitchell, Montague, Nolan, Nueces, Ochiltree, Oldham, Palo Pinto, Parker, Pecos, Potter, Presidio, Randall, Reagan, Real, Reeves, Refugio, Runnels, San Patricio, San Saba, Schleicher, Scurry, Shackelford, Somervell, Starr, Stephens, Sterling, Stonewall, Sutton, Swisher, Tarrant, Taylor, Throckmorton, Tom Green, Travis, Upton, Uvalde, Val Verde, Victoria, Ward, Webb, Wheeler, Wichita, Wilbarger, Willacy, Williamson, Wilson, Wise, Young, Zapata, Zavala</description>
+    <name>Archer–Zavala (1577 markers)</name>
+    <description>148 counties: Archer, Armstrong, Atascosa, Bandera, Bastrop, Baylor, Bee, Bell, Bexar, Blanco, Bosque, Brewster, Brown, Burnet, Caldwell, Callahan, Cameron, Carson, Childress, Clay, Cochran, Coleman, Comal, Comanche, Concho, Cooke, Coryell, Cottle, Crane, Crockett, Crosby, Culberson, DeWitt, Deaf Smith, Denton, Dickens, Dimmit, Duval, Eastland, Ector, Edwards, El Paso, Ellis, Erath, Falls, Fayette, Fisher, Frio, Gaines, Garza, Gillespie, Goliad, Gonzales, Gray, Guadalupe, Hale, Hall, Hamilton, Hardeman, Haskell, Hays, Hidalgo, Hill, Hood, Howard, Hudspeth, Irion, Jack, Jeff Davis, Jim Hogg, Jim Wells, Johnson, Jones, Kendall, Kerr, Kimble, King, Kinney, Kleberg, La Salle, Lamb, Lampasas, Lavaca, Lee, Lipscomb, Live Oak, Llano, Lubbock, Mason, Maverick, McCulloch, McLennan, McMullen, Medina, Menard, Midland, Milam, Mills, Mitchell, Montague, Nolan, Nueces, Ochiltree, Oldham, Palo Pinto, Parker, Pecos, Potter, Presidio, Randall, Reagan, Real, Reeves, Refugio, Runnels, San Patricio, San Saba, Schleicher, Scurry, Shackelford, Somervell, Starr, Stephens, Sterling, Stonewall, Sutton, Swisher, Tarrant, Taylor, Throckmorton, Tom Green, Travis, Upton, Uvalde, Val Verde, Victoria, Ward, Webb, Wheeler, Wichita, Wilbarger, Willacy, Williamson, Wilson, Wise, Young, Zapata, Zavala</description>
   <Placemark>
     <name>Alex Albright</name>
     <styleUrl>#normal</styleUrl>
@@ -280,12 +280,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[1005 Hill, Bastrop<br/><br/><b>Address:</b> 1005 Hill St., Bastrop<br/><br/><b>County:</b> Bastrop<br/><br/><b>Marker Text:</b> On land granted 1835 to Greenlief Fisk, first district clerk of Bastrop County. Built 1836-37. Later home of two veterans of the Battle of San Jacinto-- Jesse Holderman, Campbell Taylor. [Recorded Texas Historic Landmark] (1964)]]></description>
     <Point><coordinates>-97.315,30.1113,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Mt. Olive Baptist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 250 Mount Olive Road, Bastrop<br/><br/><b>County:</b> Bastrop<br/><br/><b>Marker Text:</b> African American citizens of Bastrop established Mt. Olive Baptist Church in 1874, first meeting in a brush arbor. After a short time, Mary Francis Handly donated land and a small sanctuary was built, with a split cedar log pew for the congregation. This house of worship served the community until 1895, when a small frame sanctuary was built. Elm Grove School was established in 1897, with Ben Clayton, F.W.R. Thorne and Abe Yancey as trustees. The rural school enumerated 89 pupils and shared the same frame building as Mt. Olive. Soon the frame sanctuary also proved too small for the growing church. Under the leadership of Reverend H. W. Luckett (1874-1924), Mt. Olive purchased three acres at this site from Jim Franklin in 1909 for a new church property. Trustees George Brooks, Samuel Franklin Thorne and Henry Barnett bought the acreage for thirty dollars. Mount Olive Evergreen Cemetery was also established on the land, just northeast of the church building. In 1912, trustees Abe Yancey, Tom Anderson and F.W.R. Thorne bought an additional acre from Samuel Franklin Thorne and built an addition perpendicular to the sanctuary as a dedicated classroom. Classes continued at Elm Grove until 1957, when the school consolidated with Bastrop. The 1909 sanctuary is a front gabled rectangular plan building with an offset entrance and spire, shiplap siding and peaked windows. The 1912 addition, built perpendicular to the chancel, is side gabled with banks of double-hung windows and board and batten siding. The church has continued to serve the community as a cornerstone of worship and social activities. Recorded Texas Historic Landmark – 2008]]></description>
-    <Point><coordinates>-97.427760,30.105630,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Murray Burleson Home</name>
@@ -1643,18 +1637,6 @@ RECORDED TEXAS HISTORIC LANDMARK – 2022]]></description>
     <Point><coordinates>-97.576750,29.826830,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Cross Plains Review</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 116 SE 1st Street, Cross Plains<br/><br/><b>County:</b> Callahan<br/><br/><b>Marker Text:</b> Belmont L. Shields founded the Cross Plains Review in April 1909, when the town was sited on Turkey Creek. He wanted the newspaper established before the railroad came to town, which occurred when the Texas central arrived in 1912 and most businesses and homes moved one mile to the new townsite. After publishing for five years, shields sold the paper to L. P. Henslee, who in 1921 sold the business to three local merchants. The Review has been an important resource for citizens and a unique chronicle, recording community development and such events as the death of writer Robert E. Howard, the 2005 wildfires, and the town’s 100th anniversary. As the oldest business in cross plains, the Review is intertwined with the history of the community.]]></description>
-    <Point><coordinates>-99.16477614439,32.1251871054421,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Higginbotham Brothers and Company</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 100 N Main St, Cross Plains<br/><br/><b>County:</b> Callahan<br/><br/><b>Marker Text:</b> HIGGINBOTHAM BROTHERS AND COMPANY This location of the Higginbotham brothers and Co. was opened on Nov. 20, 1914 by brothers Rufus Wilson, Joseph Martin, and Bolivar Taylor, Jr. Original glass counters, cabinets, mirrors, stairways, floors and tin ceiling are still in use today. The first in the chain of general stores was opened in 1881 in de Leon by Joseph, Bolivar and brother-in-law Jeff Bartlett. Soon, combinations of brothers, relatives and friends opened other locations serving all aspects of customer needs, including undertaking. The funeral parlor was located on the north side of the cross plains store before being relocated. Today there are 34 Texas store locations which have served for 130 years. (2014)]]></description>
-    <Point><coordinates>-99.1653128332496,32.1254965840987,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Hittson Ranch Headquarters on Battle Creek</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[from Putnam, take FM 2945 east about 4 miles (on right-of-way)<br/><br/><b>Address:</b> Putnam vicinity<br/><br/><b>County:</b> Callahan<br/><br/><b>Marker Text:</b> Nearby Battle Creek was given its name in 1840 by a small band of men who had traveled to this area in search of hostile Indians. A fight took place near the creek when a raiding party attacked the group. Approximately, twenty years later, cattleman John Hittson (1831-1880) established his ranch headquarters at the site of the battleground. The headquarters, used only when cattle were rounded up from surrounding lands, consisted of corrals, branding pens, and a small shelter. It is believed to be the first ranching headquarters established in Callahan County. (1984)]]></description>
@@ -2210,12 +2192,6 @@ RECORDED TEXAS HISTORIC LANDMARK – 2022]]></description>
     <Point><coordinates>-98.5226371539826,31.7429123507236,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Cyrus Campbell</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[De Leon City Cemetery, Weatherford and Reynosa Streets, De Leon.<br/><br/><b>Address:</b> DeLeon<br/><br/><b>County:</b> Comanche<br/><br/><b>Marker Text:</b> (October 11, 1810 - September 12, 1883) A blacksmith by trade, Cyrus Campbell migrated to Texas in 1828. He performed a number of jobs for the Republic of Texas, including the making of leg irons for Mexican General Antonio Lopez de Santa Anna after his capture at San Jacinto in 1836. Married twice, Campbell moved to De Leon in 1883 and was active in the Methodist Church. According to tradition, he chose the site for the De Leon Cemetery. His was the first grave here. Recorded - 1981]]></description>
-    <Point><coordinates>-98.544395,32.110142,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>First Comanche County Courthouse</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Comanche County Courthouse grounds, southwest corner facing W. Central Ave. (US 377). Moved here c. 1983. Medallion is on exterior wall and inscription plate is on interior.<br/><br/><b>Address:</b> 101 W. Central Ave., Comanche<br/><br/><b>County:</b> Comanche<br/><br/><b>Marker Text:</b> A dwelling before county organization, 1856. Served as courthouse in town of Cora until 1859, when Comanche became the county seat; then reverted to use as a residence. Moved here and restored by Mr. and Mrs. A. P. Burks.]]></description>
@@ -2250,30 +2226,6 @@ RECORDED TEXAS HISTORIC LANDMARK – 2022]]></description>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[From Comanche, take FM 2247 north about 2.5 miles to church (east side of road).<br/><br/><b>Address:</b> Comanche vicinity<br/><br/><b>County:</b> Comanche<br/><br/><b>Marker Text:</b> Organized under a brush arbor, with 21 charter members, Oct. 16, 1892. First pastor, F. M. Herring, and E. M. Moore, Jesse Cunningham and C. C. McCurdy composed the presbytery. Will Dewitt gave land, Nov. 26, 1892, on which the first building was dedicated, May 1893. Tabernacle was built in 1906 and present church, 1913. The charter members were The Revs. and Mmes. Frank Herring and Jim Fagan; Messrs. and Mmes. Will Dewitt, Jake Hodges, John Cameron, Dave Coker, Alfred Loftis and J. A. Payne; also Mrs. E. B. Farmer, Beckie Leech, Green West, Cordelia McNutt, Z. K. Smith. (1969)]]></description>
     <Point><coordinates>-98.611565,31.936363,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Nineveh Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[From Sipe Springs, 5 mi. E to NE corner of FM 587 and CR 170.<br/><br/><b>Address:</b> FM 587, Sipe Springs<br/><br/><b>County:</b> Comanche<br/><br/><b>Marker Text:</b> Settlement in the community that became known as Nineveh began as some southerners moved west after the close of the Civil War. In 1886, Hezekiah Bellamy gave two acres for a school and cemetery around this site. A young schoolmaster who was a graduate of Harvard University in Massachusetts named the school and cemetery for Nineveh in ancient Assyria. The first person to be interred here was Elizabeth McNeely (1804-1890). Her granddaughter, Minnie McNeely Dukes (1885-1972), was a teacher and community leader at Ninevah, and the Dukes family has maintained the historic graveyard. The area around the cemetery gradually became known as Old Nineveh. There are about 24 graves in the cemetery, including those of members of several pioneer Comanche County families. (2000)]]></description>
-    <Point><coordinates>-98.710800,32.106400,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Oakland Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[From Sipe Springs, 5 mi. E on FM 587 then 2 mi. N on CR 170, at NW corner of CR 170 and CR 195<br/><br/><b>Address:</b> CR 170, Sipe Springs<br/><br/><b>County:</b> Comanche<br/><br/><b>Marker Text:</b> Settlement of Oakland community, which was named for the abundant live oak trees in the area, began in the early 1860s. H. S. Anglin and Sarah Frances Weaver were married in 1872, and they moved to Oakland in 1875. Brother Anglin, as H. S. was known, was a circuit riding Methodist minister who built the church in Oakland while also serving nine churches in nearby communitites. The first burial on this site took place in May 1891 upon the death of Willey N. Burleson. Three months later H. S. and Sarah Anglin deeded the two acres on which the church and burial gound were located to church trustees to serve Oakland and the surrounding communities of Sipe Springs, Duster, Beattie and Gorman. In 1907 the Anglins conveyed two more acres of land to cemetery trustees D. N. Burleson, L. C. Echols and T. J. Munn and their successors. Sarah Weaver Anglin died in 1928 and H. S. Anglin died in 1931; both are interred in the Oakland Cemetery. Others buried here incude members of the Anglin, Brooks, Couch, Dennis, Dukes, Echols, Foote, Hadaway, Hamlin, Hasley, Little, Munn, Poyner, Sexton, Sutton and Underwood families. The Oakland Cemetery Association was organized in 1976. By 1998 the burial ground occupied five acres. The graves include those of more than 40 veterans of World War I and World War II. The cemetery continues to serve Oakland and the surrounding communities and remains a record of the pioneers of Comanche County. (1999)]]></description>
-    <Point><coordinates>-98.711884,32.142443,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Old De Leon Cemetery</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>Marker pending, in production as of Sep. 2021.<br/><br/><b>Address:</b> 100 S. Festival Lane, DeLeon<br/><br/><b>County:</b> Comanche]]></description>
-    <Point><coordinates>-98.526342,32.112601,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Sipe Springs Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[1 mile west of Sipe Springs off FM 587<br/><br/><b>Address:</b> Sipe Springs vicinity<br/><br/><b>County:</b> Comanche<br/><br/><b>Marker Text:</b> Pioneers settled this area about 1870, after finding water seeping from a spring. There was controversy from the beginning over the correct spelling of the name, which is pronounced "seep." The town soon grew into a milling and ginning center for this region. Upon the death of Pratt Scarlett in 1873, John C. Smith (1828-1907) gave five acres for a cemetery, but the title was not clear. A large stone carved with Scarlett's death date was buried at the foot of his grave. Several burial sites in the old part of the cemetery have plain sandstone markers. In 1890 the area residents built a tabernacle at the burial ground. Enlarged in 1951, it is still used for gatherings such as the annual homecoming in July. An oil boom came to Sipe Springs in the winter of 1918 and the village grew to almost 10,000. The town boasted an opera house and a professional baseball team. About that time Nels and Sarah Crain acquired a clear title to the cemetery tract. Their heirs gave it to the Sipe Springs Cemetery Association. The graveyard is still in use today with about 1150 grave sites including veterans from the Civil War and Spanish-American War; World War I, World War II; and the Korean and Vietnam conflicts. (1978)]]></description>
-    <Point><coordinates>-98.793600,32.107800,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Site of Indian Creek Community</name>
@@ -2582,245 +2534,6 @@ RECORDED TEXAS HISTORIC LANDMARK – 2022]]></description>
     <Point><coordinates>-104.825529,31.046524,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>[PENDING] Atty. J.L. Turner Sr.</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>611 Main Street located on Founders Square<br/><br/><b>Address:</b> 611 Main St., Dallas<br/><br/><b>County:</b> Dallas]]></description>
-    <Point><coordinates>-96.806814,32.779125,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Baptist Standard</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[2343 Lone Star Drive<br/><br/><b>Address:</b> 2343 Lone Star Drive, Dallas<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> The history of this denominational publication dates to 1888, when Lewis Holland and John H. Boyet founded "The Baptist News" in Fannin County. It moved to Dallas in 1889, and its name cnaged to "The Baptist Standard" in 1892 under the guidance of J.B. Cranfill. The paper moved to Waco that year but returned to Dallas in 1898. It came under the ownership of the Baptist General Convention of Texas in 1914. Under the leadership of such editors as J.B. Gambrell, the publication has grown into the largest state paper in the Southern Baptist Convention.]]></description>
-    <Point><coordinates>-96.860519,32.769434,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Big Tex</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>marker pending<br/><br/><b>Address:</b> 3801 Grand Ave., Dallas<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> marker pending]]></description>
-    <Point><coordinates>-96.76194,32.77966,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Bromberg House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[3201 Wendover Rd<br/><br/><b>Address:</b> 3201 Wendover Rd, Dallas<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> Famed Texas architect O’Neil Ford (1905-1982) and his partner, Arch Swank, designed this home in 1939 for Alfred Lionel (1889-1975) and Juanita Hazel (1902-1999) Bromberg. Alfred was born to Isaac and Belle (Mayer) Bromberg, a prominent Jewish family who belonged to Dallas’ Temple Emanu-El. Juanita, the daughter of Irvin and Mae Kramer, made her social debut in 1923 at the Columbian Club, and married Alfred there in 1924. They had one son, Alan (1928-2014). The Brombergs are best remembered for their promotion of Dallas’ art scene. Juanita was a founding member of the Dallas Print and Drawing Society and held leadership roles in Dallas’ Little Theater. The couple donated over 200 prints to the Dallas Museum of Fine Art, resulting in successful exhibitions. 
-  For their home, the Brombergs chose a rural setting on ten acres, which paired well with Ford’s still-burgeoning rustic Texas regionalism. Ford and Swank utilized indigenous materials throughout, including native stone and brick, as well as exposed wood beams. The house was oriented to take advantage of prevailing breezes. The home embodies modernist ideals, such as a focus on horizontal design, and encompasses two main parts in the main home and the garage. Its brick rectilinear form when built was one room deep with large windows and placed an emphasis on outdoor living spaces. The common red brick was originally whitewashed. The main house features a low-pitched gabled roof with chimneys at each end. The house is an enduring jewel of the signature Texas regionalist style pioneered by O’Neil Ford.
-
-RECORDED TEXAS HISTORIC LANDMARK – 2023]]></description>
-    <Point><coordinates>-96.74301,32.8248,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Central National Road</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 1800 N. Market St., Dallas<br/><br/><b>County:</b> Dallas]]></description>
-    <Point><coordinates>-96.807100,32.782900,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Christ Church Episcopal</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Corner of Tenth and Llewellyn<br/><br/><b>Address:</b> 534 W. 10th, Dallas<br/><br/><b>County:</b> Dallas]]></description>
-    <Point><coordinates>-96.830918,32.744992,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Crawford's Tornado Graveyard</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 700 N. Cedar Hill Road, Cedar Hill<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> Established 1856 Historic Texas Cemetery – 2006]]></description>
-    <Point><coordinates>-96.946916604381,32.602390784065,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Dallas City Hall</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Main &amp; Harwood<br/><br/><b>Address:</b> Dallas<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> Dallas City Hall, 1914 - 1978 In May 1910 Dallas officials determined that the City Hall, then situated on the northwest corner of Commerce and Akard Streets, had become too small to serve adequately the city's population of over 90,000. They sold the property to Adolphus Busch, who built the Adolphus Hotel at that site. A number of locations were considered for the new municipal facility before C. C. Slaughter suggested this site, which the city purchased in the fall of 1911. Voters approved a bond issue in an April 1912 election, and construction began in May 1913. The completed building opened on Oct. 17, 1914, to coincide with the start of the State Fair. C. D. Hill and Co. of Dallas designed the five-story Beaux-arts City Hall, constructed of Texas gray granite. Ornate Corinthian columns line the Classical facade. The interior of the structure, originally finished with marble floors and mahogany woodwork, has been remodeled periodically to provide additional office space. In 1956 the adjacent municipal building was erected to serve the growing city. In the basement of this structure on Nov. 24, 1963, Jack Ruby fatally shot Lee Harvey Oswald, alleged assassin of President John F. Kennedy. RTHL 1978]]></description>
-    <Point><coordinates>-96.796242,32.779694,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>East Dallas Christian Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 629 N. Peak St., Dallas<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> Members of Central Christian Church organized this fellowship in 1903. The earliest services were held in a wooden chapel at the northeast corner of Peak and Victor Streets. The Rev. John Stevens served as the first pastor. In 1907 the tabernacle was moved to this site, donated by J. J. Hart. A new brick building replaced the structure in 1912. A leader in the growth of East Dallas, the church has actively supported neighborhood programs, missions, and the Juliette Fowler Home, started by member Sara Harwood. Many prominent Dallas leaders have been members here.]]></description>
-    <Point><coordinates>-96.774151,32.79368,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>El Camposanto de Cemento Grande de la Compania Trinity Portland</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 3333 Fort Worth Avenue, Dallas<br/><br/><b>County:</b> Dallas]]></description>
-    <Point><coordinates>-96.874687,32.753212,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>F.A. Brown Farm Home</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 4611 Kelton, Dallas<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> F. A. Brown Farm Home Situated on the Peters Colony headright granted to Calvin G. Cole in 1854, this frame Victorian farmhouse was built before 1885, when Francis Asbury Brown (1836 - 1922) purchased it along with 200 acres of farmland. His son Ernest (1868 - 1943) later occupied the residence and operated a dairy farm. Preserved by Ernest Brown's daughter and son-in-law, Anna and William T. Baker, this structure survived the urban growth that absorbed many rural homes around Dallas. RTHL 1976]]></description>
-    <Point><coordinates>-96.8310721367492,32.8503718724018,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Fields Cemetery</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>marker pending<br/><br/><b>Address:</b> 7455 Skillman St., Dallas<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> marker pending]]></description>
-    <Point><coordinates>-96.7344,32.88339,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Five Mile Community</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>marker pending<br/><br/><b>Address:</b> 5818 Barree Drive, Dallas<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> marker pending]]></description>
-    <Point><coordinates>-96.77379,32.67496,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Fuget Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Jefferson Blvd., on Dallas Naval Air Station<br/><br/><b>Address:</b> 7300 Jefferson Blvd., Grand Prairie<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> This property was part of a 640-acre tract of land patented to Peters colonists Rowland and Anna Huitt (also Hewitt) in 1843. The Huits immigrated to this area from Arkansas, and in 1847 Rowland became the second sheriff of Dallas County by filling the unexpired term of his brother John, who died that year. The oldest marked grave, that of J. H. Snow, dates to 1864, though unmarked graves may date earlier. Members of pioneer Grand Prairie families, infants, and veterans of the Spanish-American War and World War I are among those interred here. The last burial took place in 1951. According to oral tradition, this graveyard is named after the Fuget (also spelled Fugat, Fugitt) family, who lived in this area during the 1800s. Their historic association with the property has not been determined, and no tombstones here bear the surname. In 1928, 300 acres of farmland surrounding the cemetery were leased by the City of Dallas to the U.S. Army for development as Hensley Field. In 1941 the property became a U. S. Naval Air Station and since 1949, Navy personnel have maintained the graveyard. It is a reminder of the area's early pioneer heritage.]]></description>
-    <Point><coordinates>-96.9750454941833,32.7351427626615,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Full Gospel Holy Temple Churches, Inc.</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>marker pending<br/><br/><b>Address:</b> 39727 Lyndon B. Johnson Fwy., Dallas<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> marker pending]]></description>
-    <Point><coordinates>-96.8671,32.65152,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Galloways' Old Home Place</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[just north of US 80; moved with THC's permission ca. 1984<br/><br/><b>Address:</b> 629 Pecan Creek Drive, Sunnyvale<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> Farmhouse of Confederate veteran Benjamin Franklin Galloway (1833 - 1912) and wife Eliza (Fletcher), who came from Tennessee. They built first three rooms, 1875-76; Galloway enlarged house, 1888. Fourth generation of the family now preserves home. RTHL - 1973]]></description>
-    <Point><coordinates>-96.533623,32.786720,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Giving Community Thanks</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[on Pacific St. side of Palace Theatre wall facing Thanksgiving Square<br/><br/><b>Address:</b> 1625.0 Elm, Dallas<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> Thanksgiving is man's response to his Creator. In an unusual early expression of interfaith good will, a rabbi, a priest, and Protestant ministers started in 1907 at Bush Temple in Dallas a community worship service of thanksgiving which continued until 1918. The 100th anniversary of Dallas in 1941 was a service of thanksgiving and dedication in the Hall of State at Fair Park. In the war year of 1942, a Thanksgiving Day service was held at the Palace Theatre; this was repeated annually for 16 years. To celebrate thanksgiving at all times--not just annually--a foundation purchased land in 1968 for Thanks-Giving Square, here in downtown Dallas. People on this continent have given God thanks in their own way, beginning with the Indians centuries ago. The Spanish in 1541 recorded a Thanksgiving by Fray Juan Padilla of Coronado's Expedition in Palo Duro Canyon near present Amarillo. In 1842, President Sam Houston asked the Republic of Texas to give thanks for its place among the independent nations of the earth. After statehood, governors started in 1849 to issue annual proclamations fulfilling this universal tradition so long honored in Texas.]]></description>
-    <Point><coordinates>-96.7984144585733,32.7826364080188,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Good Samaritan Hospital (Leland Avenue)</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 4526 Leland Avenue, Dallas<br/><br/><b>County:</b> Dallas]]></description>
-    <Point><coordinates>-96.75907,32.75255,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Greater El Bethel Missionary Baptist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Greater El Bethel Missionary Baptist Church, SW corner E. 9th and Cliff streets<br/><br/><b>Address:</b> 1130 E 9th St, Dallas<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> Following Emancipation, formerly enslaved people often formed their own communities, schools and churches. Within these communities, churches acted as vital spiritual, cultural, economic and social resources for African Americans. In Oak Cliff's Tenth Street Historic District, Greater El Bethel Missionary Baptist Church traces its origins to the mid-1800s. The congregation included many prominent families who helped build the Tenth Street community. These local leaders, educators, merchants and developers pooled together funds to build churches, establish aid societies and provide services for Freedmen, women and children. In 1909, after moving several times, the congregation of Greater El Bethel Missionary Baptist Church began work on a new church building, digging out the basement with teams of mules and by hand. The congregation volunteered their time and worshiped in the basement until the sanctuary was completed in 1926, designed by noted African American architect William Sidney Pittman. Rev. William L. Dickson (c. 1865-1933) began as pastor at Greater El Bethel Missionary Baptist Church in 1926. He and his wife, Inez, set up a day nursery for African American working women and Rev. Dickson went on to act as a mediator for the Dallas community during an intense time of racism and injustice. Meetings were held at the church to counsel friendly relations with the Anglo community. In the first half of the 20th century, Tenth Street had one of the largest concentrations of churches per miles in the world. Now, only Greater El Bethel Missionary Baptist Church remains, marking more than one hundred years of lifting up the community through faith and service.   (2019)]]></description>
-    <Point><coordinates>-96.807094,32.749484,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Greenland Hills</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>marker pending<br/><br/><b>Address:</b> 5111 Vanderbilt Ave., Dallas<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> marker pending [Formerly known as "The M Streets"]]]></description>
-    <Point><coordinates>-96.78395,32.82455,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Gulf Oil Distribution Facility</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>marker pending<br/><br/><b>Address:</b> 501 S.2nd Ave, Dallas<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> marker pending]]></description>
-    <Point><coordinates>-96.77258,32.78204,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Henry Keller</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>Supposed to stand next to the White Rock Chapel marker (5555 Celestial Rd); visited twice (as of 2026-09) and no Henry Keller marker is present -- marker is dated 2022 and has likely not been mounted yet.<br/><br/><b>Address:</b> 5700 Celestial Rd, Dallas<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> Born into slavery in Greenville, Tennessee, Henry Keller became a prosperous Dallas-area landowner and civic leader in the years following the Civil War. After emancipation, Keller married Mary Jane “Jennie” Reed (1845-1898), who had been raised on the same plantation. The couple had ten children: Alice, Minnie, Florence, Laura, John, Henry Jr., Thomas, George and Charles. The Keller family moved to Collin County around 1878 to engage in sharecropping. Despite difficulties African Americans faced with purchasing land of their own during this time, the Kellers saved money for several years and purchased a farm with a natural spring in the new community of Addison, now known as Far North Dallas. The spring provided the family with clean water, which they generously shared with their neighbors at no cost. Later, the road bordering their farm was named Keller Springs Road.
-  Keller purchased additional land in the Upper White Rock area, eventually totaling more than 650 acres, making him one of the largest African American landowners and farmers in Dallas County at the time. He used his resources to uplift the Upper White Rock community. In 1886, Keller helped found Christian Chapel CME Church, which was located on Celestial Road until 1954, when it relocated to Montfort Drive. Three years later, Keller, Giles Armstrong and George Coit purchased land later designated as a cemetery for their community.
-  That cemetery, now known as White Rock Cemetery Garden of Memories, is the final resting place of his wife after her passing in 1898, Keller himself, who died in 1911 at the age of 94, and several of their children. Henry Keller’s legacy of hard work, determination and generosity continues to inspire the community. (2022)]]></description>
-    <Point><coordinates>-96.8108578686971,32.9468157636361,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Hilliard Memorial Golf Course</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>marker pending<br/><br/><b>Address:</b> 6743 Mable St., Dallas<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> marker pending]]></description>
-    <Point><coordinates>-96.834336,32.840156,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Horton Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[off Loop 12 Blvd. (Ledbetter Dr.)<br/><br/><b>Address:</b> 1500 S. Walton Walker Blvd., Dallas<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> Enoch and Martha Horton left Virginia with their ten children and settled here as members of the Peters Colony in 1844. Family history recounts that their son, James Horton, set aside this site as a family cemetery in 1848. Enoch (d. 1851) and Martha (d. 1850) are believed to be buried here in unmarked graves. James and his sister, Sarah Horton Cockrell, operated one of the first grist mills in this area, and James donated land for a school and railroad right-of-way. Many Horton family members and other early settlers are buried here. The last interment was in 1951. Incise on reverse: Gift of Screna Horton Campbell, Barney C. Jones]]></description>
-    <Point><coordinates>-96.918459,32.729758,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Junction of the Texas &amp; Pacific and Houston &amp; Texas Central Railroads</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Pacific Ave, south side between Cesar Chavez and U.S. 75<br/><br/><b>Address:</b> Pacific Avenue, Dallas<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> The city of Dallas secured its role as the economic, communication and transportation center of North Texas with the completion of the junction of the Texas &amp; Pacific and Houston &amp; Texas Central Railroads in 1873. In 1871, as railroads began to approach Dallas, county and city leaders paid the Houston &amp; Texas Central $5,000 to shift the proposed route seven miles to the west, so that it north-south tracks would run approximately one mile from the court house. One year later, when leaders could not convince the Texas &amp; Pacific to shift their proposed route by payment, they devised a way to force the shift. State Representative John V. Lane secured a rider amendment stating that the proposed east to west railroad extension cross the Houston and Texas Central line within one half mile of Browder’s Springs, which was the town’s public water supply. The legislators did not know that the springs were also located one mile from the Dallas County Courthouse. Angered by the amendment’s passage, the Texas &amp; Pacific Railroad still planned to build the tracks one mile south of Browder’s Springs. However, the gift of right-of-way for the line along Burleson Avenue (which was changed to “Pacific Avenue” in honor of the rail company), $100,000 in bonds, and additional right-of-way at the intersection with the Houston &amp; Central rail line for a depot finally convinced the Texas and Pacific to move the tracks to follow Pacific Avenue, downtown. The resulting intersection became one of the first rail crossroads in Texas.(2008)]]></description>
-    <Point><coordinates>-96.79112,32.784023,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Kennedy Memorial Area</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Dealey Plaza, on S. Houston between Main and Elm<br/><br/><b>Address:</b> Dallas<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> John Fitzgerald Kennedy 35th President of the United States was mortally wounded on November 22, 1963, __ feet to the right of this marker as the Presidential car was headed toward the underpass to the west on Dallas' Elm Street. Firing from the window on the extreme right of the sixth floor of the building immediately northeast of this spot, the assassin also wounded critically, but not fatally, Governor John Connally of Texas, riding with the President. From this spot, the President was rushed to Parkland Hospital where he died. This marker commemorates the tragic loss of a great American, mourned by the Nation he served. (Erected by the Dallas Committee of the Texas Historical Survey Committee)]]></description>
-    <Point><coordinates>-96.807938,32.778969,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Kiest Memorial Garden</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/><b>Address:</b> 3080 S. Hampton Rd., Dallas<br/><br/><b>County:</b> Dallas]]></description>
-    <Point><coordinates>-96.856919,32.71036,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>La Reunion</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Stevens Park Golf Course, Tee #6; on Hampton Road at intersection w/Old Orchard<br/><br/><b>Address:</b> 2100 W Colorado Boulevard, Dallas<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> Site of the French Colony La Reunion, settled 1854. Placed by Jane Douglas Chapter, Daughters of the American Revolution. April 10, 1924]]></description>
-    <Point><coordinates>-96.8576162761394,32.7596493124623,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Lou Huff Park</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>marker pending<br/><br/><b>Address:</b> 525 E Ave B, Garland<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> marker pending]]></description>
-    <Point><coordinates>-96.624710623391,32.909601981306,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Marcus House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 10 Nonesuch Rd., Dallas<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> After dismissing Frank Lloyd Wright for his failure to produce a suitable design, Stanley Marcus commissioned Dallas architect Roscoe Dewitt to design this International style residence. Recognized worldwide for his innovations in fashion retailing and a significant patron of modern architecture, Marcus hosted hundreds of dignitaries here, including President Lyndon B. Johnson, Princess Grace of Monaco and global leaders in politics, fashion and the arts. Completed in 1938 and home to the Marcus family until 1994, the house is a notable example of its style in Texas. Recorded Texas Historic Landmark - 2001]]></description>
-    <Point><coordinates>-96.745753,32.823855,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Martin and Charlotte Weiss</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[marker pending<br/><br/><b>Address:</b> 1241 N. Bishop Ave., Dallas<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> marker pending]]></description>
-    <Point><coordinates>-96.82649,32.75858,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Mountain Creek Interurban Bridge</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 4585 W. Jefferson, Dallas<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> In the spring of 1930, an eight-mile spur for the Gulf, Colorado &amp; Santa Fe Railroad was needed to provide rail access to the West Dallas Industrial District to transport materials to the main line near Westmoreland Rd. and Illinois Ave. Engineers were faced with the great physical difficulty in bringing the line down from the high prairie, across Old Chalk Hill and into the Trinity Valley while also crossing several rail lines and highways. Where the track crossed Jefferson Blvd. and the existing Dallas/Ft.Worth Interurban Electric Railway, a three-level crossing was created. The Interurban ran parallel to Jefferson and the new Trestle, also known as the Mountain Creek Bridge, would carry it above the new railroad, all within a few feet of each other. According to the Dallas Morning News in 1930, the bridge was one of the few, if not the only, three-level crossings in the state at the time and was an expensive construction project considering the work took place in the middle of the Great Depression. Dallas county paid half the cost of sinking Jefferson Blvd., while the railroad paid the rest as well as constructing the Mountain Creek Interurban Bridge. Made of reinforced concrete, the trestle measured 12 feet wide at the top, 45 feet tall and about 400 feet long. The bridge construction engineer was W.F. Merritt of Galveston, son of Frank Merritt, chief engineer of the Gulf, Colorado &amp; Santa Fe Railroad. Plans to demolish the bridge in 1951 proved difficult as the bridge was overly sturdy and strong. Representing only one of two remaining interurban trestles left in Dallas, the railway and Mountain Creek Interurban Bridge played a major but short-lived role in the development of passenger transport in the Dallas/Ft. Worth area. Recorded Texas Historic Landmark – 2016]]></description>
-    <Point><coordinates>-96.893832,32.736974,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Munger Place</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>marker pending<br/><br/><b>Address:</b> 5112 Victor St, Dallas<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> marker pending]]></description>
-    <Point><coordinates>-96.76281,32.7993,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Near Homesite of Belle Boyd</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[History Center, in City Park at S. Ervay and Pocahontas, dallas<br/><br/><b>Address:</b> Dallas<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> (1844 - 1900) Famous as a Confederate spy during the Civil War, Marie Isabella Boyd resided at a stately colonial mansion near this site in the 1880s. One of the most effective of spies, the slender, blonde girl was only 17 when the Civil War began in 1861. Her passionate devotion to the South and to chivalry indirectly started her career when, in a fit of rage, she shot and killed a Union soldier who threatened her mother. While briefly confined at her Georgia estate, Belle was kept under watch by Federal officers, but so charming and friendly was she that they unwittingly divulged many secrets-- which soon found their way into Confederate hands. Her activities led to several prison sentences and finally exile from the United States. In England Belle married S. W. Hardinge, a Union naval officer of southern sympathies. They had one daughter. After Hardinge's untimely death, she returned to this country to become famous again, as a lecturer and a dramatic reader. In New Orleans in 1869, she married noted businessman J. S. Hammond. With their three children they later moved to Dallas, where they lived for some time. In 1884 they were divorced and in 1887, Belle sold this house. She died in 1900.]]></description>
-    <Point><coordinates>-96.788556222593,32.7734244336003,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>New Hope Baptist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 5002 S. Central Expy, Dallas<br/><br/><b>County:</b> Dallas]]></description>
-    <Point><coordinates>-96.7592467077291,32.7475926286072,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Oak Cliff Masonic Lodge</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[115 S. Beckley Avenue<br/><br/><b>Address:</b> 115 S. Beckley Avenue, Dallas<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> This building was designed in 1919 by prominent Dallas architect Herbert Miller Greene. In 1923 it housed the largest Masonic Temple in Texas with 1,900 members. The exterior of the building has not been changed since the 1940s when the front entry was remodeled. The 10,000-square-foot building has a basement and two large lodge rooms on the second floor, including one with 20-foot ceilings. The original Masons group sold the building in 2004 and moved to a smaller building. Today, several other Masonic groups still meet in the upstairs meeting halls. This building was designed in 1919 by prominent Dallas architect Herbert Miller Greene. In 1923 it housed the largest Masonic Temple in Texas with 1,900 members. The exterior of the building has not been changed since the 1940s when the front entry was remodeled. The 10,000-square-foot building has a basement and two large lodge rooms on the second floor, including one with 20-foot ceilings. The original Masons group sold the building in 2004 and moved to a smaller building. Today, several other Masonic groups still meet in the upstairs meeting halls. Recorded Texas Historic Landmark – 2014]]></description>
-    <Point><coordinates>-96.823127,32.744306,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Robinson Family Cemetery</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/><b>Address:</b> 1019 Mobile St., Dallas<br/><br/><b>County:</b> Dallas]]></description>
-    <Point><coordinates>-96.838807,32.769919,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Sachse Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[3033 Sixth Street<br/><br/><b>Address:</b> 3033 Sixth St, Sachse<br/><br/><b>County:</b> Dallas<br/><br/><b>Marker Text:</b> Sachse Cemetery Established 1899 Historic Texas Cemetery - 2003]]></description>
-    <Point><coordinates>-96.591988,32.973949,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] St. John Missionary Baptist Church</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>Northwest corner of Elmore Street and Maryland Street<br/><br/><b>Address:</b> 2526 Maryland Ave., Dallas<br/><br/><b>County:</b> Dallas]]></description>
-    <Point><coordinates>-96.813214,32.717519,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Allen Caruthers</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[from Cuero, take US 183 southwest about 3 miles, take FM 2718 southwest about 6.5 miles go west 3/10 mile<br/><br/><b>Address:</b> Cuero<br/><br/><b>County:</b> DeWitt<br/><br/><b>Marker Text:</b> A veteran of San Jacinto; born in Kentucky May 31, 1804; died May 29, 1863. His wife Martha B. Caruthers born in North Carolina April 24, 1816; died July 8, 1858.]]></description>
@@ -3038,12 +2751,6 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <Point><coordinates>-98.646111,32.332188,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Burkett House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 1301 S. Mulberry St., Eastland<br/><br/><b>County:</b> Eastland<br/><br/><b>Marker Text:</b> Joe Burkett, who with his brother and father discovered and cultivated the original Burkett pecan tree in 1900, was a school teacher, county official, and state legislator. He and his wife Fannye Pullig Burkett built this home in 1919 and 1920. It originally included a large farm lot with outbuildings. The Foursquare house was modified by new owners in the 1930s to reflect the Romantic period revival styles popular in that era. The stucco finish, low hipped tile roof with overhanging eaves, front porch, and porte cochere contribute to the home's Spanish Colonial Revival appearance. Recorded Texas Historic Landmark - 1998]]></description>
-    <Point><coordinates>-98.820033,32.388917,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Christ Lutheran Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[from Cisco, travel south on US Highway 183 for four miles. At County Road 181, turn west, travel 1.1 miles, then turn south, or left, onto County Road 169 and proceed for 0.6 miles. The cemetery is located on the east, or left, side of the road.<br/><br/><b>Address:</b> CR 169, Cisco<br/><br/><b>County:</b> Eastland<br/><br/><b>Marker Text:</b> CHRIST LUTHERAN CEMETERY ESTABLISHED 1904 HISTORIC TEXAS CEMETERY – 2012]]></description>
@@ -3096,12 +2803,6 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[From Carbon take FM 2526 west about 6.3 miles to church.<br/><br/><b>Address:</b> Carbon vicinity<br/><br/><b>County:</b> Eastland<br/><br/><b>Marker Text:</b> Eight charter members met in the Old Pleasant Hill Schoolhouse in 1892 and organized the Pleasant Hill Baptist Church. The congregation joined the regional Cisco Baptist Association in 1893 and organized a Sunday school the following year. Although the first church structure, built in 1905, was destroyed by fire later that year, another was erected in 1906. A new structure was built in 1945. Several pastors of this church have also held eminent positions at institutions of higher learning in the area. This congregation has remained active in community and missionary programs. (1992)]]></description>
     <Point><coordinates>-98.932030,32.277336,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Prairie Oil and Gas Company Housing</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 1201 S. Seaman, Eastland<br/><br/><b>County:</b> Eastland<br/><br/><b>Marker Text:</b> The Eastland County oil boom, 1917-1922, prompted construction of many of Eastland's substantial public and residential structures. Prairie Oil and Gas Company began oil exploration in the county, and in 1919 erected housing in this area for their company officials. W.I. Clark, the Eastland Superintendent, occupied this two-story structure, which was typical of 2 other company houses located directly north of this residence, one of which still stands. Sinclair Oil Co. purchased the operation in 1932 and in 1935 sold these houses to individuals. (1983)]]></description>
-    <Point><coordinates>-98.819336,32.388889,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Ranger National Guard Armory and the Barrow Gang</name>
@@ -3614,12 +3315,6 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <Point><coordinates>-96.5925557235803,32.3915487834208,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Rockett Christian Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Intersection of FM 183 and Loma Linda Rd., Rockett<br/><br/><b>Address:</b> Rockett<br/><br/><b>County:</b> Ellis<br/><br/><b>Marker Text:</b> The Rockett Christian Church grew out of early worship services that began in the area about 1853. Formally organized in 1894, the congregation constructed this sanctuary in 1900-01. The Carpenter Gothic building features lancet windows, and octagonal front porch, interior beaded board wainscoting, and the original wooden pews. Despite a period of inactivity in the 1960s, the sanctuary was later reopened for regular services.]]></description>
-    <Point><coordinates>-96.763168,32.469524,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Sardis School</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Business 287 (Sardis Rd.), in Sardis Community, 6 mi. NW of Waxahachie<br/><br/><b>Address:</b> Sardis<br/><br/><b>County:</b> Ellis<br/><br/><b>Marker Text:</b> Children of the Sardis Community attended school in the Methodist church building from the early 1870s until a small two-room schoolhouse was constructed near this site in 1897. By 1915 the school population had grown such that a larger facility was needed. Over the years, the Sardis School system served as a source of leadership for the community. As the population dwindled and school bus service became available, consolidation with the Waxahachie school district began in 1937 and was completed in 1952. The c. 1915 schoolhouse remains in use as a community center.]]></description>
@@ -3650,22 +3345,10 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <Point><coordinates>-96.862213,32.398426,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Audie Murphy Arena</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Southwest corner of Dale and Fry<br/><br/><b>Address:</b> Stephenville<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> Located in an area of Texas known for rodeos, the Audie Murphy Arena originated in Euless, Texas, on the property of car dealer Ray Woods. Woods met Audie Murphy on a defense bonds drive and instantly connected over their love of horses. The arena on Woods’ property and his association with Murphy attracted many cowboys to rodeos with Murphy as a featured guest. In 1952, Woods purchased a ranch in Erath County and the arena was moved to Stephenville where it hosted local rodeos and saw the origination of the Erath County Trail Blazers as well as participation in the Professional Rodeo Association. Murphy continued to appear at rodeos and events until the ranch was sold in the mid-1960s and arena was relocated.]]></description>
-    <Point><coordinates>-98.2324155884816,32.2139814086269,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Bluff Dale Tabernacle</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Corner of Glenn and Dennis streets<br/><br/><b>Address:</b> Bluff Dale<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> This tabernacle was built about 1906 on land given by Andrew Jackson Glenn, donor of the Bluff Dale townsite. The scene of many community events, including plays, singings, funerals and a high school graduation, the structure was primarily used for early camp meetings. Conducted for all area denominations and lasting for days, the revivals served as a source of community identity. The tabernacle is now used for an annual homecoming celebration. Recorded Texas Historic Landmark - 1982]]></description>
     <Point><coordinates>-98.021011,32.347828,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Bluff Dale United Methodist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 877 Church St, Bluff Dale<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> Bluff Dale Methodist Church dates to the mid-1880s, when area Methodists began to meet regularly, following an 1881 camp meeting along the Paluxy River. In 1894, members began to meet at a church building they constructed. As the community grew, so did the congregation, which became known as Bluff Dale Methodist Church in 1939. By 1956, membership moved into a newly completed church facility. In 1968, after the Methodist and Evangelical United Brethren denominations merged, the congregation became known as the Bluff Dale United Methodist Church. Today, the church continues to be a beacon of light, serving as a spiritual leader in a revitalized Bluff Dale community.(2008)]]></description>
-    <Point><coordinates>-98.022467,32.350117,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Bowman Ridge Cemetery</name>
@@ -3710,18 +3393,6 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <Point><coordinates>-98.291175477624,32.0902422236758,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Cow Creek Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[CR 528<br/><br/><b>Address:</b> Dublin<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> In 1871, Jesse Van donated land for a community cemetery for Cow Creek residents. The community included a school and the Cow Creek Methodist and Live Oak Baptist Churches. The first recorded burial was on March 15, 1874 for the infant daughter of J. P. and Indiane Martin. Earlier burials are possible, especially among 65 unidentified graves. The most historically significant burial was in 1895 for William Carroll Crawford, last surviving signer of the Texas Declaration of Independence. In 1936, the state of Texas reinterred his remains in the Texas State Cemetery in Austin. The cow creek cemetery association formed in 1971 to preserve this reminder of a rural settlement and its stories of the past.]]></description>
-    <Point><coordinates>-98.3973687536808,32.1177610108196,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>D. L. Harris House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 718 N. Patrick, Dublin<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> This residence was constructed in 1901 by D. L. Harris, a partner in a Dublin mercantile store, and his wife Claire (Jackson) Harris. The home's design reflects a mixture of architectural styles that were popular at the turn of the century. Notable detailing includes the distinctive gabled roof with ornamental trim, wide veranda and fishscale shingling. Stone for the house's foundation was quarried locally and shaped at this site. Recorded Texas Historic Landmark - 1982]]></description>
-    <Point><coordinates>-98.3392,32.0955,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Doublin Inn</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[SW end of Cottonwood St., old part (dirt road), facing railroad tracks, Dublin; MARKER IS NOT AT STRUCTURE 5/2011<br/><br/><b>Address:</b> Dublin<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> Site of pioneer outcry: "Indians a-coming! Double in!" Built by Alex Dobkins when his family and kin settled here on fertile land bought (1846) by J. R. Holland, his father-in-law. House was a stand on Fort Worth-to-Yuma stage line; also a fort until Indian raids ceased, about 1870. Recorded Texas Historic Landmark - 1971]]></description>
@@ -3732,12 +3403,6 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[9 miles south of Dublin on FM 1702<br/><br/><b>Address:</b> Dublin vicinity<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> Abundant grassland, timber, and water induced pioneers to settle in this area of Texas's western Cross Timbers region in the 1850s. Ranching and cotton production dominated early land use. Barbee Cemetery was established nearby about 1863. A community developed near a school built here in 1904 on land donated by Brack Salyer. The school and community were named for Salyer's granddaughter Edna Wilson. The 1930s depression continued a decline of Edna Hill which began in the 1920s. By the early 1990s all that remained was Baptist church, community center, and a few homes. (1994)]]></description>
     <Point><coordinates>-98.327980,31.954676,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>First Christian Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[450 W. Tarleton Street (corner of Race and Tarleton Streets in Stephenville, Texas)<br/><br/><b>Address:</b> 450 W. Tarleton Street, Stephenville<br/><br/><b>County:</b> Erath]]></description>
-    <Point><coordinates>-98.2056165767174,32.2206516834729,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Gentry and Shelton Building</name>
@@ -3758,12 +3423,6 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <Point><coordinates>-98.132729,32.424213,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Holt House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[459 Church St.<br/><br/><b>Address:</b> 459 Church St., Bluff Dale<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> This house was built around 1895 by Dr. Hardy L. Holt and his wife, Isabella "Belle" Victoria Gordon. Dr. H.L. Holt (1844-1914) was a First Lieutenant in the Confederate Army during the Civil War. Later, he studied medicine and became a pioneer physician in Bluff Dale. He opened the town's first drugstore, which also contained an ice cream parlor. This two-story, side-gabled house with Folk Victorian and Queen Anne elements replaced the Holt's first home after it burned. Notable features include the wrap-around porch and balcony, turned wood columns, a projecting portico and lapped wood siding. A wrought-iron fence borders the front of house, which remains a significant part of Bluff Dale's history.]]></description>
-    <Point><coordinates>-98.0256152745121,32.3507079692686,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Houston Ranch</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[3 miles north of Bluff Dale on CR 148<br/><br/><b>Address:</b> 12444 CR 148, Bluff Dale<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> Frank R. Putnam was born on November 15, 1848 in Massachusetts. In 1879, Frank and his brother, Addison, purchased 25,000 acres on Upper Berry Creek. In 1883, the Putnams built a three-story frame building and a commissary where travelers could purchase supplies.The Putnam (or "Put") Ranch included Wolf Creek, Berry Creek and Roberson Creek, and was the first in the area to have dipping vats for cattle. The Putnams sold their shares to the Erath Cattle Company in 1883 which was then sold to the Jarvis family in 1898. The I.T. Houston family purchased around 12,000 acres out of the center of the ranch in 1942, and four generations of Houstons have since operated this historic ranch. (2012)]]></description>
@@ -3774,12 +3433,6 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[One mile west of highway 281 on CR 504<br/><br/><b>Address:</b> Selden<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> This burial ground, which served residents of Selden and others who lived in the area, started on property deeded by husband and wife R. B. an R. L. Venable for cemetery, church and school use. Later, additional acreage was deeded by W. L. Moody and by J. H. Hyman. The oldest dated interment here is from 1871, though there may be earlier burials. The cemetery features interior fencing, curbing, vertical stones, fraternal markers and statuary. Burials include veterans of military conflicts dating to the Civil War. The Indian Creek Cemetery Corporation, which formed in 1959, continues to care for the burial ground, which remains as a testament to the early pioneers who settled along Indian Creek. Historic Texas Cemetery - 2009]]></description>
     <Point><coordinates>-98.148356,32.134448,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>J. F. Warnock Hardware</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[North Greenwood Street, Bluff Dale<br/><br/><b>Address:</b> 147 N. Greenwood, Bluff Dale<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> Jeptha Franklin Warnock came to Erath County in 1898 and later settled near Bluff Dale. In 1908 he opened a hardware store and in 1915 built this structure to house his business. Here Warnock provided supplies and implements to the surrounding agricultural area. A community landmark, the Warnock Store features a brick parapet, wooden storefront, and transom windows typical of early commercial buildings once common in Texas. Recorded Texas Historic Landmark - 1984]]></description>
-    <Point><coordinates>-98.020683,32.348763,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Liberty Cemetery</name>
@@ -3794,22 +3447,10 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <Point><coordinates>-98.031731,32.043171,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Old Public Water Well</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Greenwood Street, Bluff Dale<br/><br/><b>Address:</b> Bluff Dale<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> An early day oasis for travelers and cattle herds. Dug about 1887 by crew building Fort Worth and Rio Grande Railroad. At first artesian, lost power when well was dug nearby to supply locomotives. Local residents, who now have private wells, still use this well in emergencies. (1971) Incising on base of marker: Restored 1965 by Bluff Dale Study and Garden Club]]></description>
-    <Point><coordinates>-98.020653,32.351467,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Oxford House</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[<b>Address:</b> 563 N. Graham, Stephenville<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> Erath County native, attorney, judge, and civic leader W. J. Oxford (1861-1943) bought this property in 1879. In 1898-99 he had this house built with a $3,000 legal fee he earned in a major lawsuit. The Oxford House is an outstanding dramatic example of the late Queen Anne style and represents the only structure of its kind in Stephenville. It features a cypress wraparound porch, second level balcony, ornately detailed woodwork, character-defining cupola, and a copper eagle weather vane. After the 1920s the house was used as a boardinghouse, a bank, and as a private residence. Recorded Texas Historic Landmark - 1994]]></description>
     <Point><coordinates>-98.198783,32.22305,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>President's House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Tarleton State University campus, Trogdon House. Marker is SW of Military Dr. circle (SW of N. McIlhaney and W. Tarleton streets), house is 100 feet SW of the marker.<br/><br/><b>Address:</b> Military Dr., Stephenville<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> This home was built on the Tarleton State University campus in 1923 to serve as the residence of the college's chief executive officer. Originally called the Dean's Home, it was first occupied by the family of J. Thomas Davis, who is credited with designing the house. Exhibiting Mediterranean style influences, the home was built of native stone by local and student workers at a cost of $8,000. Recorded Texas Historic Landmark - 1988]]></description>
-    <Point><coordinates>-98.215950,32.216183,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Purves Live Oak Cemetery</name>
@@ -3818,28 +3459,10 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <Point><coordinates>-98.293450,32.012690,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Ramsey Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[from Stephenville, take FM 8 northwest about 3.5 miles<br/><br/><b>Address:</b> Stephenville vicinity<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> The nearby burial ground is named for William Ramsey, who in 1886 formally deeded the land around several early graves as a cemetery. The oldest legible tombstone, dated 1862, bears the name of Rebecca Henning. Many burial sites are marked only with native stones. Some of Erath County's first pioneers and several war veterans are buried in Ramsey Cemetery. Some of the pioneers and their descendants who are interred there are members of the Patton, Robertson, Lancaster, Tudor, Hampton, Carr, Mitchell, and Wideman families. Texas Sesquicentennial 1836-1986.]]></description>
-    <Point><coordinates>-98.288600,32.232800,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Round Grove Baptist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[from Dublin take FM 2156 about 5 miles NW, then CR 508 SW to CR 352, then S on CR 354<br/><br/><b>Address:</b> County Road 354, Dublin vicinity<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> First church in western Erath County. Organized by the Rev. R. D. Ross in 1871 with 16 charter members. Had first Sunday School reported in county, 1872. Original church of logs and rough native lumber was built on site given by Ross family; rebuilt 1938. (1972)]]></description>
-    <Point><coordinates>-98.4604708304329,32.1420009009889,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Selden</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[from Stephenville take SH 281 south about 6 miles, then follow FM 913 east about 2 miles<br/><br/><b>Address:</b> Stephenville vicinity<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> This community was originally named Garrett Springs for early settler J. B. Garrett who owned land along Sims Creek. It became known as Selden after the mid 1850s, when John Selden moved to the area. The settlement developed as an important early commercial center for nearby farms. It was the site of a grist mill and cotton gin, as well as a school, post office, lodge hall, and stores. The history of Selden is a reminder of the important role farming communities played in the agricultural development of Erath County. (1988)]]></description>
     <Point><coordinates>-98.107040,32.144203,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Shapard Street</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 198 N. Shapard Ave., Stephenville<br/><br/><b>County:</b> Erath]]></description>
-    <Point><coordinates>-98.1985034990152,32.2234956849024,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>The Community of Huckabay</name>
@@ -3848,22 +3471,10 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <Point><coordinates>-98.296547,32.337632,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>The Gallagher House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 261 N. Grafton, Dublin<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> This Victorian residence was built in 1895 for W. T. Leggett, manager of the Dublin Music Company. The two-story Classical Revival porch was added to the east side of the house in 1907 during the ownership of J. H. Wilder. In 1914 the property was purchased by Michael D. Gallagher (1854-1921), a native of Ireland who owned a local mercantile store. Members of the Gallagher family lived in the house for 35 years. Recorded Texas Historic Landmark - 1980]]></description>
-    <Point><coordinates>-98.3401030787274,32.0872586916642,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Turnbow Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[from Dublin, take FM 219 south about 11 miles, then take county road east about .5 miles<br/><br/><b>Address:</b> Dublin<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> Kentucky native Chesley Turnbow wed Sabra Rose of Tennessee in 1827. They lived in Tennessee and later in Arkansas before moving to Texas in the 1850s. By the 1870s they had settled on land at this site. The cemetery began as a family burial ground in 1879 with the interment of their grandchild, Henry Lee Rose, the infant son of Granville and Mary (Turnbow) Rose. In April of the following year Dovie Powell, the daughter of Louis Blake and Louisa (Chaddock) Powell, was buried in a nearby grave. That same month Chesley Turnbow, patriarch of the Turnbow family in Erath County, died and was buried near his grandson. Seven of his ten children are also among those buried here. Although the cemetery was established by the 1880s, it was not formally set aside until 1940. The donors were the heirs of William and Lettie Fox, Tennessee natives who moved to Erath County about 1870 and later purchased the Turnbow property. Individuals buried at this site include members of the Turnbow family, other pioneer settlers and their descendants, longtime residents of the surrounding rural community, and veterans of military conflicts, beginning with the Civil War. (1988)]]></description>
     <Point><coordinates>-98.205902,31.975550,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>William H. Pate</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[From De Leon, go north on SH 16 about 6 miles, then 1 mile northeast on county road; at fork, go north about 2 miles to Victor Cemetery.<br/><br/><b>Address:</b> De Leon vicinity<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> A San Jacinto veteran; Born in Georgia; Died August 29, 1879; His wife Jane Pate; Born March 10, 1827; Died March 18, 1906]]></description>
-    <Point><coordinates>-98.497711,32.203598,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Wyatt-Boyd Ranch Complex</name>
@@ -4691,12 +4302,6 @@ Established 1863]]></description>
   In April 1919, at the annual meeting of the Bankhead National Highway Association in Mineral Wells (Palo Pinto Co.), delegates debated two possible routes for the Bankhead through Texas. At the meeting, Samuel Porter Lacy of Turkey was a strong advocate for the highway to cross the Texas panhandle. The final decision resulted in two paths. The main road, the "All Texas Route," included Texarkana, Dallas, Fort Worth and El Paso. A northern alternative, designated the "Scenic Route," branched off in Hot Springs and crossed Oklahoma, the Texas plains and New Mexico before joining the main route in El Paso. E.H. Perry of Plainview stated "this route will prove to be of more benefit than three new railroads would, and thousands of tourists will pass over it and through here each year." Cities and towns on the highway reaped significant economic benefits.
   The Scenic Route, later renamed the Four States Division, included Childress, Estelline, Turkey, Quitaque, Silverton, Plainview, Olton, Muleshoe and Farwell. Main Street in Turkey served as the Bankhead route through town and had enough tourism and commerce in the 1920s to support twelve filling stations, two groceries, a bank, three automobile dealerships, and several other stores. The alignment through this area later became State Highway 86. The Four States Division of the Bankhead Highway made a lasting contribution to the social and economic growth of Turkey.   (2023)]]></description>
     <Point><coordinates>-100.895272,34.392885,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Lacy Dry Goods Building</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[marker pending<br/><br/><b>Address:</b> 215 Main Street, Turkey<br/><br/><b>County:</b> Hall<br/><br/><b>Marker Text:</b> marker pending]]></description>
-    <Point><coordinates>-100.898606,34.392858,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Brummett Cemetery</name>
@@ -8398,12 +8003,6 @@ RECORDED TEXAS HISTORIC LANDMARK – 2023]]></description>
     <Point><coordinates>-97.2808565942679,32.7310501978597,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>[PENDING] Bethlehem Baptist Church</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>marker pending<br/><br/><b>Address:</b> 1188 W. Broad Street, Mansfield<br/><br/><b>County:</b> Tarrant<br/><br/><b>Marker Text:</b> marker pending]]></description>
-    <Point><coordinates>-97.162197730204,32.556361710068,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Bryce Building</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[909 Throckmorton, Fort Worth<br/><br/><b>Address:</b> 909 Throckmorton, Fort Worth<br/><br/><b>County:</b> Tarrant<br/><br/><b>Marker Text:</b> Leading Fort Worth businessman and civic leader William J. Bryce (1861-1944) built this structure in 1910 to house the offices of his construction company. Bryce erected many of the city's commercial structures and served as Mayor of Fort Worth from 1927 to 1933. The Bryce Building, with its irregulare five-sided plan, is a fine example of the adaption of the Classical Revival style to a commercial structure. Recorded Texas Historic Landmark- 1983.]]></description>
@@ -8857,12 +8456,6 @@ RECORDED TEXAS HISTORIC LANDMARK – 2023]]></description>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Longview Neighborhood Park. Map dot approximate.<br/><br/><b>Address:</b> 7609 Longview Rd, Austin<br/><br/><b>County:</b> Travis<br/><br/><b>Marker Text:</b> -- (HTC medallion)]]></description>
     <Point><coordinates>-97.826435,30.204465,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Luther Hall</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Texas Historical Commission offices, W. 16th Street, S side between Colorado and Congress streets<br/><br/><b>Address:</b> 105 W. 16th St., Austin<br/><br/><b>County:</b> Travis<br/><br/><b>Marker Text:</b> In 1934, Gethsemane Lutheran Church pastor J.E. Chester called for a new Sunday School and Luther League facility. Dedicated on July 28, 1940, the design of contractor and church member Anton Edburg has a stepped parapet and rooflines, polychromatic brick, polished Cordova limestone and a cast stone Luther Rose. The second floor held classrooms while a large open area on the first floor hosted WWII servicemen gatherings, rehearsals, concerts, dinners and other events. When the congregation moved in 1961, the State of Texas acquired the church and hall for state agency offices.     Recorded Texas Historic Landmark - 2023]]></description>
-    <Point><coordinates>-97.739302,30.277845,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>[PENDING] Lydia Street Fire Station</name>

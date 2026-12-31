@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Ellis County — Unmapped Historical Markers</name>
-  <description>THC markers in Ellis County without an HMDB id (isMissing excluded). 17 with THC coords; 0 geocoded from address; 2 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Ellis County without an HMDB id (isMissing excluded). 16 with THC coords; 0 geocoded from address; 2 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -79,12 +79,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Crisp Cemetery, W side Shankle Rd., 0.2 mi. NW of FM 660. Map dot approximate.<br/><br/><b>Address:</b> 137 Shankle Rd., Ennis<br/><br/><b>Marker Text:</b> Born September 18, 1813 in North Carolina. Soldier in the Texas War of Independence. Member Madisonville Cavalry, Texas Volunteers. Died in Ellis County December 2, 1891. Erected by the State of Texas 1962]]></description>
     <Point><coordinates>-96.5925557235803,32.3915487834208,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Rockett Christian Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Intersection of FM 183 and Loma Linda Rd., Rockett<br/><br/><b>Address:</b> Rockett<br/><br/><b>Marker Text:</b> The Rockett Christian Church grew out of early worship services that began in the area about 1853. Formally organized in 1894, the congregation constructed this sanctuary in 1900-01. The Carpenter Gothic building features lancet windows, and octagonal front porch, interior beaded board wainscoting, and the original wooden pews. Despite a period of inactivity in the 1960s, the sanctuary was later reopened for regular services.]]></description>
-    <Point><coordinates>-96.763165,32.469547,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Sardis School</name>

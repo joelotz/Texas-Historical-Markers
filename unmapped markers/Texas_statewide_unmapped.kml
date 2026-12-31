@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Texas — Unmapped Historical Markers (statewide)</name>
-  <description>Every THC marker in Texas without an HMDB id, excluding isMissing, isPrivate and isActive=False rows. 3227 placemarks across 218 counties (1080 on field-verified coords, the rest on THC estimated coords); statewide, 830 further markers are omitted for having no coordinate at all. Orange pins (131) are isPending=True — the marker may not be installed yet. Split into 2 folders because Google My Maps caps a layer at 2,000 features.</description>
+  <description>Every THC marker in Texas without an HMDB id, excluding isMissing, isPrivate and isActive=False rows. 3153 placemarks across 218 counties (1048 on field-verified coords, the rest on THC estimated coords); statewide, 825 further markers are omitted for having no coordinate at all. Orange pins (129) are isPending=True — the marker may not be installed yet. Split into 2 folders because Google My Maps caps a layer at 2,000 features.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -15,8 +15,8 @@
     </IconStyle>
   </Style>
   <Folder>
-    <name>Anderson–Live Oak (1999 markers)</name>
-    <description>125 counties: Anderson, Angelina, Archer, Armstrong, Atascosa, Austin, Bandera, Bastrop, Baylor, Bee, Bell, Bexar, Blanco, Bosque, Bowie, Brazoria, Brazos, Brewster, Brown, Burleson, Burnet, Caldwell, Calhoun, Callahan, Cameron, Camp, Carson, Cass, Chambers, Cherokee, Childress, Clay, Cochran, Coleman, Collin, Colorado, Comal, Comanche, Concho, Cooke, Coryell, Cottle, Crane, Crockett, Crosby, Culberson, Dallas, DeWitt, Deaf Smith, Delta, Denton, Dickens, Dimmit, Duval, Eastland, Ector, Edwards, El Paso, Ellis, Erath, Falls, Fannin, Fayette, Fisher, Fort Bend, Franklin, Freestone, Frio, Gaines, Galveston, Garza, Gillespie, Goliad, Gonzales, Gray, Grayson, Gregg, Grimes, Guadalupe, Hale, Hall, Hamilton, Hardeman, Hardin, Harris, Harrison, Haskell, Hays, Henderson, Hidalgo, Hill, Hood, Hopkins, Houston, Howard, Hudspeth, Hunt, Irion, Jack, Jackson, Jasper, Jeff Davis, Jefferson, Jim Hogg, Jim Wells, Johnson, Jones, Kaufman, Kendall, Kerr, Kimble, King, Kinney, Kleberg, La Salle, Lamar, Lamb, Lampasas, Lavaca, Lee, Leon, Liberty, Limestone, Lipscomb, Live Oak</description>
+    <name>Anderson–Madison (1970 markers)</name>
+    <description>128 counties: Anderson, Angelina, Archer, Armstrong, Atascosa, Austin, Bandera, Bastrop, Baylor, Bee, Bell, Bexar, Blanco, Bosque, Bowie, Brazoria, Brazos, Brewster, Brown, Burleson, Burnet, Caldwell, Calhoun, Callahan, Cameron, Camp, Carson, Cass, Chambers, Cherokee, Childress, Clay, Cochran, Coleman, Collin, Colorado, Comal, Comanche, Concho, Cooke, Coryell, Cottle, Crane, Crockett, Crosby, Culberson, Dallas, DeWitt, Deaf Smith, Delta, Denton, Dickens, Dimmit, Duval, Eastland, Ector, Edwards, El Paso, Ellis, Erath, Falls, Fannin, Fayette, Fisher, Fort Bend, Franklin, Freestone, Frio, Gaines, Galveston, Garza, Gillespie, Goliad, Gonzales, Gray, Grayson, Gregg, Grimes, Guadalupe, Hale, Hall, Hamilton, Hardeman, Hardin, Harris, Harrison, Haskell, Hays, Henderson, Hidalgo, Hill, Hood, Hopkins, Houston, Howard, Hudspeth, Hunt, Irion, Jack, Jackson, Jasper, Jeff Davis, Jefferson, Jim Hogg, Jim Wells, Johnson, Jones, Kaufman, Kendall, Kerr, Kimble, King, Kinney, Kleberg, La Salle, Lamar, Lamb, Lampasas, Lavaca, Lee, Leon, Liberty, Limestone, Lipscomb, Live Oak, Llano, Lubbock, Madison</description>
   <Placemark>
     <name>Anderson Campground</name>
     <styleUrl>#normal</styleUrl>
@@ -934,12 +934,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[1005 Hill, Bastrop<br/><br/><b>Address:</b> 1005 Hill St., Bastrop<br/><br/><b>County:</b> Bastrop<br/><br/><b>Marker Text:</b> On land granted 1835 to Greenlief Fisk, first district clerk of Bastrop County. Built 1836-37. Later home of two veterans of the Battle of San Jacinto-- Jesse Holderman, Campbell Taylor. [Recorded Texas Historic Landmark] (1964)]]></description>
     <Point><coordinates>-97.315,30.1113,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Mt. Olive Baptist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 250 Mount Olive Road, Bastrop<br/><br/><b>County:</b> Bastrop<br/><br/><b>Marker Text:</b> African American citizens of Bastrop established Mt. Olive Baptist Church in 1874, first meeting in a brush arbor. After a short time, Mary Francis Handly donated land and a small sanctuary was built, with a split cedar log pew for the congregation. This house of worship served the community until 1895, when a small frame sanctuary was built. Elm Grove School was established in 1897, with Ben Clayton, F.W.R. Thorne and Abe Yancey as trustees. The rural school enumerated 89 pupils and shared the same frame building as Mt. Olive. Soon the frame sanctuary also proved too small for the growing church. Under the leadership of Reverend H. W. Luckett (1874-1924), Mt. Olive purchased three acres at this site from Jim Franklin in 1909 for a new church property. Trustees George Brooks, Samuel Franklin Thorne and Henry Barnett bought the acreage for thirty dollars. Mount Olive Evergreen Cemetery was also established on the land, just northeast of the church building. In 1912, trustees Abe Yancey, Tom Anderson and F.W.R. Thorne bought an additional acre from Samuel Franklin Thorne and built an addition perpendicular to the sanctuary as a dedicated classroom. Classes continued at Elm Grove until 1957, when the school consolidated with Bastrop. The 1909 sanctuary is a front gabled rectangular plan building with an offset entrance and spire, shiplap siding and peaked windows. The 1912 addition, built perpendicular to the chancel, is side gabled with banks of double-hung windows and board and batten siding. The church has continued to serve the community as a cornerstone of worship and social activities. Recorded Texas Historic Landmark – 2008]]></description>
-    <Point><coordinates>-97.427760,30.105630,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Murray Burleson Home</name>
@@ -2878,18 +2872,6 @@ RECORDED TEXAS HISTORIC LANDMARK – 2022]]></description>
     <Point><coordinates>-96.5441339210088,28.5434454677692,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Cross Plains Review</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 116 SE 1st Street, Cross Plains<br/><br/><b>County:</b> Callahan<br/><br/><b>Marker Text:</b> Belmont L. Shields founded the Cross Plains Review in April 1909, when the town was sited on Turkey Creek. He wanted the newspaper established before the railroad came to town, which occurred when the Texas central arrived in 1912 and most businesses and homes moved one mile to the new townsite. After publishing for five years, shields sold the paper to L. P. Henslee, who in 1921 sold the business to three local merchants. The Review has been an important resource for citizens and a unique chronicle, recording community development and such events as the death of writer Robert E. Howard, the 2005 wildfires, and the town’s 100th anniversary. As the oldest business in cross plains, the Review is intertwined with the history of the community.]]></description>
-    <Point><coordinates>-99.16477614439,32.1251871054421,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Higginbotham Brothers and Company</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 100 N Main St, Cross Plains<br/><br/><b>County:</b> Callahan<br/><br/><b>Marker Text:</b> HIGGINBOTHAM BROTHERS AND COMPANY This location of the Higginbotham brothers and Co. was opened on Nov. 20, 1914 by brothers Rufus Wilson, Joseph Martin, and Bolivar Taylor, Jr. Original glass counters, cabinets, mirrors, stairways, floors and tin ceiling are still in use today. The first in the chain of general stores was opened in 1881 in de Leon by Joseph, Bolivar and brother-in-law Jeff Bartlett. Soon, combinations of brothers, relatives and friends opened other locations serving all aspects of customer needs, including undertaking. The funeral parlor was located on the north side of the cross plains store before being relocated. Today there are 34 Texas store locations which have served for 130 years. (2014)]]></description>
-    <Point><coordinates>-99.1653128332496,32.1254965840987,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Hittson Ranch Headquarters on Battle Creek</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[from Putnam, take FM 2945 east about 4 miles (on right-of-way)<br/><br/><b>Address:</b> Putnam vicinity<br/><br/><b>County:</b> Callahan<br/><br/><b>Marker Text:</b> Nearby Battle Creek was given its name in 1840 by a small band of men who had traveled to this area in search of hostile Indians. A fight took place near the creek when a raiding party attacked the group. Approximately, twenty years later, cattleman John Hittson (1831-1880) established his ranch headquarters at the site of the battleground. The headquarters, used only when cattle were rounded up from surrounding lands, consisted of corrals, branding pens, and a small shelter. It is believed to be the first ranching headquarters established in Callahan County. (1984)]]></description>
@@ -4253,12 +4235,6 @@ of CR 2754.<br/><br/><b>Address:</b> Forest<br/><br/><b>County:</b> Cherokee<br/
     <Point><coordinates>-98.5226371539826,31.7429123507236,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Cyrus Campbell</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[De Leon City Cemetery, Weatherford and Reynosa Streets, De Leon.<br/><br/><b>Address:</b> DeLeon<br/><br/><b>County:</b> Comanche<br/><br/><b>Marker Text:</b> (October 11, 1810 - September 12, 1883) A blacksmith by trade, Cyrus Campbell migrated to Texas in 1828. He performed a number of jobs for the Republic of Texas, including the making of leg irons for Mexican General Antonio Lopez de Santa Anna after his capture at San Jacinto in 1836. Married twice, Campbell moved to De Leon in 1883 and was active in the Methodist Church. According to tradition, he chose the site for the De Leon Cemetery. His was the first grave here. Recorded - 1981]]></description>
-    <Point><coordinates>-98.544395,32.110142,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>First Comanche County Courthouse</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Comanche County Courthouse grounds, southwest corner facing W. Central Ave. (US 377). Moved here c. 1983. Medallion is on exterior wall and inscription plate is on interior.<br/><br/><b>Address:</b> 101 W. Central Ave., Comanche<br/><br/><b>County:</b> Comanche<br/><br/><b>Marker Text:</b> A dwelling before county organization, 1856. Served as courthouse in town of Cora until 1859, when Comanche became the county seat; then reverted to use as a residence. Moved here and restored by Mr. and Mrs. A. P. Burks.]]></description>
@@ -4293,30 +4269,6 @@ of CR 2754.<br/><br/><b>Address:</b> Forest<br/><br/><b>County:</b> Cherokee<br/
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[From Comanche, take FM 2247 north about 2.5 miles to church (east side of road).<br/><br/><b>Address:</b> Comanche vicinity<br/><br/><b>County:</b> Comanche<br/><br/><b>Marker Text:</b> Organized under a brush arbor, with 21 charter members, Oct. 16, 1892. First pastor, F. M. Herring, and E. M. Moore, Jesse Cunningham and C. C. McCurdy composed the presbytery. Will Dewitt gave land, Nov. 26, 1892, on which the first building was dedicated, May 1893. Tabernacle was built in 1906 and present church, 1913. The charter members were The Revs. and Mmes. Frank Herring and Jim Fagan; Messrs. and Mmes. Will Dewitt, Jake Hodges, John Cameron, Dave Coker, Alfred Loftis and J. A. Payne; also Mrs. E. B. Farmer, Beckie Leech, Green West, Cordelia McNutt, Z. K. Smith. (1969)]]></description>
     <Point><coordinates>-98.611565,31.936363,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Nineveh Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[From Sipe Springs, 5 mi. E to NE corner of FM 587 and CR 170.<br/><br/><b>Address:</b> FM 587, Sipe Springs<br/><br/><b>County:</b> Comanche<br/><br/><b>Marker Text:</b> Settlement in the community that became known as Nineveh began as some southerners moved west after the close of the Civil War. In 1886, Hezekiah Bellamy gave two acres for a school and cemetery around this site. A young schoolmaster who was a graduate of Harvard University in Massachusetts named the school and cemetery for Nineveh in ancient Assyria. The first person to be interred here was Elizabeth McNeely (1804-1890). Her granddaughter, Minnie McNeely Dukes (1885-1972), was a teacher and community leader at Ninevah, and the Dukes family has maintained the historic graveyard. The area around the cemetery gradually became known as Old Nineveh. There are about 24 graves in the cemetery, including those of members of several pioneer Comanche County families. (2000)]]></description>
-    <Point><coordinates>-98.710800,32.106400,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Oakland Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[From Sipe Springs, 5 mi. E on FM 587 then 2 mi. N on CR 170, at NW corner of CR 170 and CR 195<br/><br/><b>Address:</b> CR 170, Sipe Springs<br/><br/><b>County:</b> Comanche<br/><br/><b>Marker Text:</b> Settlement of Oakland community, which was named for the abundant live oak trees in the area, began in the early 1860s. H. S. Anglin and Sarah Frances Weaver were married in 1872, and they moved to Oakland in 1875. Brother Anglin, as H. S. was known, was a circuit riding Methodist minister who built the church in Oakland while also serving nine churches in nearby communitites. The first burial on this site took place in May 1891 upon the death of Willey N. Burleson. Three months later H. S. and Sarah Anglin deeded the two acres on which the church and burial gound were located to church trustees to serve Oakland and the surrounding communities of Sipe Springs, Duster, Beattie and Gorman. In 1907 the Anglins conveyed two more acres of land to cemetery trustees D. N. Burleson, L. C. Echols and T. J. Munn and their successors. Sarah Weaver Anglin died in 1928 and H. S. Anglin died in 1931; both are interred in the Oakland Cemetery. Others buried here incude members of the Anglin, Brooks, Couch, Dennis, Dukes, Echols, Foote, Hadaway, Hamlin, Hasley, Little, Munn, Poyner, Sexton, Sutton and Underwood families. The Oakland Cemetery Association was organized in 1976. By 1998 the burial ground occupied five acres. The graves include those of more than 40 veterans of World War I and World War II. The cemetery continues to serve Oakland and the surrounding communities and remains a record of the pioneers of Comanche County. (1999)]]></description>
-    <Point><coordinates>-98.711884,32.142443,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Old De Leon Cemetery</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>Marker pending, in production as of Sep. 2021.<br/><br/><b>Address:</b> 100 S. Festival Lane, DeLeon<br/><br/><b>County:</b> Comanche]]></description>
-    <Point><coordinates>-98.526342,32.112601,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Sipe Springs Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[1 mile west of Sipe Springs off FM 587<br/><br/><b>Address:</b> Sipe Springs vicinity<br/><br/><b>County:</b> Comanche<br/><br/><b>Marker Text:</b> Pioneers settled this area about 1870, after finding water seeping from a spring. There was controversy from the beginning over the correct spelling of the name, which is pronounced "seep." The town soon grew into a milling and ginning center for this region. Upon the death of Pratt Scarlett in 1873, John C. Smith (1828-1907) gave five acres for a cemetery, but the title was not clear. A large stone carved with Scarlett's death date was buried at the foot of his grave. Several burial sites in the old part of the cemetery have plain sandstone markers. In 1890 the area residents built a tabernacle at the burial ground. Enlarged in 1951, it is still used for gatherings such as the annual homecoming in July. An oil boom came to Sipe Springs in the winter of 1918 and the village grew to almost 10,000. The town boasted an opera house and a professional baseball team. About that time Nels and Sarah Crain acquired a clear title to the cemetery tract. Their heirs gave it to the Sipe Springs Cemetery Association. The graveyard is still in use today with about 1150 grave sites including veterans from the Civil War and Spanish-American War; World War I, World War II; and the Korean and Vietnam conflicts. (1978)]]></description>
-    <Point><coordinates>-98.793600,32.107800,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Site of Indian Creek Community</name>
@@ -5015,12 +4967,6 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <Point><coordinates>-95.659409,33.433384,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Giles Academy</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[FM 128, about 3 mi. SW of Ben Franklin<br/><br/><b>Address:</b> Ben Franklin<br/><br/><b>County:</b> Delta<br/><br/><b>Marker Text:</b> Early settlers, who came to this area from Giles County, Tenn., founded an academy at this site in 1859. Hired fellow-Tennessean Thomas Hart Benton Hockaday (1835 - 1918) as the first teacher, and named the new school in memory of their southern Tennessee homeland. Hockaday taught at Giles until his enlistment in the Confederate Army in 1862, and after the Civil War for several years before moving to Fannin County in 1870s. He presented a curriculum emphasizing arithmetic, reading the classics, and uses of the English language. (His daughter, Ela Hockaday, 1876 - 1956) founded the well-known Hockaday School for Girls in Dallas in 1913.) School expenses, including teachers' salaries, were paid by parents of the students. A small community center, with a blacksmith shop, general merchandise store, and church, grew up around the large log schoolhouse. After the organization of common school districts in Texas in 1883, the Academy became Giles School, District No. 4. The old log house was replaced with a frame structure in 1886. A more modern building, erected on this site in 1924, was badly damaged by a tornado in 1936. The Giles School never reopened, and its students were distributed between the Ben Franklin and Pecan Gap schools. (1973)]]></description>
-    <Point><coordinates>-95.793189,33.455753,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Giles Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[On FM 128, 5 miles East of Pecan Gap<br/><br/><b>Address:</b> FM 128, Pecan Gap<br/><br/><b>County:</b> Delta<br/><br/><b>Marker Text:</b> Established 1877 Historic Texas Cemetery – 2016]]></description>
@@ -5165,12 +5111,6 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <Point><coordinates>-98.646111,32.332188,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Burkett House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 1301 S. Mulberry St., Eastland<br/><br/><b>County:</b> Eastland<br/><br/><b>Marker Text:</b> Joe Burkett, who with his brother and father discovered and cultivated the original Burkett pecan tree in 1900, was a school teacher, county official, and state legislator. He and his wife Fannye Pullig Burkett built this home in 1919 and 1920. It originally included a large farm lot with outbuildings. The Foursquare house was modified by new owners in the 1930s to reflect the Romantic period revival styles popular in that era. The stucco finish, low hipped tile roof with overhanging eaves, front porch, and porte cochere contribute to the home's Spanish Colonial Revival appearance. Recorded Texas Historic Landmark - 1998]]></description>
-    <Point><coordinates>-98.820033,32.388917,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Christ Lutheran Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[from Cisco, travel south on US Highway 183 for four miles. At County Road 181, turn west, travel 1.1 miles, then turn south, or left, onto County Road 169 and proceed for 0.6 miles. The cemetery is located on the east, or left, side of the road.<br/><br/><b>Address:</b> CR 169, Cisco<br/><br/><b>County:</b> Eastland<br/><br/><b>Marker Text:</b> CHRIST LUTHERAN CEMETERY ESTABLISHED 1904 HISTORIC TEXAS CEMETERY – 2012]]></description>
@@ -5223,12 +5163,6 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[From Carbon take FM 2526 west about 6.3 miles to church.<br/><br/><b>Address:</b> Carbon vicinity<br/><br/><b>County:</b> Eastland<br/><br/><b>Marker Text:</b> Eight charter members met in the Old Pleasant Hill Schoolhouse in 1892 and organized the Pleasant Hill Baptist Church. The congregation joined the regional Cisco Baptist Association in 1893 and organized a Sunday school the following year. Although the first church structure, built in 1905, was destroyed by fire later that year, another was erected in 1906. A new structure was built in 1945. Several pastors of this church have also held eminent positions at institutions of higher learning in the area. This congregation has remained active in community and missionary programs. (1992)]]></description>
     <Point><coordinates>-98.932030,32.277336,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Prairie Oil and Gas Company Housing</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 1201 S. Seaman, Eastland<br/><br/><b>County:</b> Eastland<br/><br/><b>Marker Text:</b> The Eastland County oil boom, 1917-1922, prompted construction of many of Eastland's substantial public and residential structures. Prairie Oil and Gas Company began oil exploration in the county, and in 1919 erected housing in this area for their company officials. W.I. Clark, the Eastland Superintendent, occupied this two-story structure, which was typical of 2 other company houses located directly north of this residence, one of which still stands. Sinclair Oil Co. purchased the operation in 1932 and in 1935 sold these houses to individuals. (1983)]]></description>
-    <Point><coordinates>-98.819336,32.388889,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Ranger National Guard Armory and the Barrow Gang</name>
@@ -5741,12 +5675,6 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <Point><coordinates>-96.5925557235803,32.3915487834208,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Rockett Christian Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Intersection of FM 183 and Loma Linda Rd., Rockett<br/><br/><b>Address:</b> Rockett<br/><br/><b>County:</b> Ellis<br/><br/><b>Marker Text:</b> The Rockett Christian Church grew out of early worship services that began in the area about 1853. Formally organized in 1894, the congregation constructed this sanctuary in 1900-01. The Carpenter Gothic building features lancet windows, and octagonal front porch, interior beaded board wainscoting, and the original wooden pews. Despite a period of inactivity in the 1960s, the sanctuary was later reopened for regular services.]]></description>
-    <Point><coordinates>-96.763168,32.469524,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Sardis School</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Business 287 (Sardis Rd.), in Sardis Community, 6 mi. NW of Waxahachie<br/><br/><b>Address:</b> Sardis<br/><br/><b>County:</b> Ellis<br/><br/><b>Marker Text:</b> Children of the Sardis Community attended school in the Methodist church building from the early 1870s until a small two-room schoolhouse was constructed near this site in 1897. By 1915 the school population had grown such that a larger facility was needed. Over the years, the Sardis School system served as a source of leadership for the community. As the population dwindled and school bus service became available, consolidation with the Waxahachie school district began in 1937 and was completed in 1952. The c. 1915 schoolhouse remains in use as a community center.]]></description>
@@ -5777,22 +5705,10 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <Point><coordinates>-96.862213,32.398426,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Audie Murphy Arena</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Southwest corner of Dale and Fry<br/><br/><b>Address:</b> Stephenville<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> Located in an area of Texas known for rodeos, the Audie Murphy Arena originated in Euless, Texas, on the property of car dealer Ray Woods. Woods met Audie Murphy on a defense bonds drive and instantly connected over their love of horses. The arena on Woods’ property and his association with Murphy attracted many cowboys to rodeos with Murphy as a featured guest. In 1952, Woods purchased a ranch in Erath County and the arena was moved to Stephenville where it hosted local rodeos and saw the origination of the Erath County Trail Blazers as well as participation in the Professional Rodeo Association. Murphy continued to appear at rodeos and events until the ranch was sold in the mid-1960s and arena was relocated.]]></description>
-    <Point><coordinates>-98.2324155884816,32.2139814086269,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Bluff Dale Tabernacle</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Corner of Glenn and Dennis streets<br/><br/><b>Address:</b> Bluff Dale<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> This tabernacle was built about 1906 on land given by Andrew Jackson Glenn, donor of the Bluff Dale townsite. The scene of many community events, including plays, singings, funerals and a high school graduation, the structure was primarily used for early camp meetings. Conducted for all area denominations and lasting for days, the revivals served as a source of community identity. The tabernacle is now used for an annual homecoming celebration. Recorded Texas Historic Landmark - 1982]]></description>
     <Point><coordinates>-98.021011,32.347828,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Bluff Dale United Methodist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 877 Church St, Bluff Dale<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> Bluff Dale Methodist Church dates to the mid-1880s, when area Methodists began to meet regularly, following an 1881 camp meeting along the Paluxy River. In 1894, members began to meet at a church building they constructed. As the community grew, so did the congregation, which became known as Bluff Dale Methodist Church in 1939. By 1956, membership moved into a newly completed church facility. In 1968, after the Methodist and Evangelical United Brethren denominations merged, the congregation became known as the Bluff Dale United Methodist Church. Today, the church continues to be a beacon of light, serving as a spiritual leader in a revitalized Bluff Dale community.(2008)]]></description>
-    <Point><coordinates>-98.022467,32.350117,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Bowman Ridge Cemetery</name>
@@ -5837,18 +5753,6 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <Point><coordinates>-98.291175477624,32.0902422236758,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Cow Creek Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[CR 528<br/><br/><b>Address:</b> Dublin<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> In 1871, Jesse Van donated land for a community cemetery for Cow Creek residents. The community included a school and the Cow Creek Methodist and Live Oak Baptist Churches. The first recorded burial was on March 15, 1874 for the infant daughter of J. P. and Indiane Martin. Earlier burials are possible, especially among 65 unidentified graves. The most historically significant burial was in 1895 for William Carroll Crawford, last surviving signer of the Texas Declaration of Independence. In 1936, the state of Texas reinterred his remains in the Texas State Cemetery in Austin. The cow creek cemetery association formed in 1971 to preserve this reminder of a rural settlement and its stories of the past.]]></description>
-    <Point><coordinates>-98.3973687536808,32.1177610108196,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>D. L. Harris House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 718 N. Patrick, Dublin<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> This residence was constructed in 1901 by D. L. Harris, a partner in a Dublin mercantile store, and his wife Claire (Jackson) Harris. The home's design reflects a mixture of architectural styles that were popular at the turn of the century. Notable detailing includes the distinctive gabled roof with ornamental trim, wide veranda and fishscale shingling. Stone for the house's foundation was quarried locally and shaped at this site. Recorded Texas Historic Landmark - 1982]]></description>
-    <Point><coordinates>-98.3392,32.0955,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Doublin Inn</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[SW end of Cottonwood St., old part (dirt road), facing railroad tracks, Dublin; MARKER IS NOT AT STRUCTURE 5/2011<br/><br/><b>Address:</b> Dublin<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> Site of pioneer outcry: "Indians a-coming! Double in!" Built by Alex Dobkins when his family and kin settled here on fertile land bought (1846) by J. R. Holland, his father-in-law. House was a stand on Fort Worth-to-Yuma stage line; also a fort until Indian raids ceased, about 1870. Recorded Texas Historic Landmark - 1971]]></description>
@@ -5859,12 +5763,6 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[9 miles south of Dublin on FM 1702<br/><br/><b>Address:</b> Dublin vicinity<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> Abundant grassland, timber, and water induced pioneers to settle in this area of Texas's western Cross Timbers region in the 1850s. Ranching and cotton production dominated early land use. Barbee Cemetery was established nearby about 1863. A community developed near a school built here in 1904 on land donated by Brack Salyer. The school and community were named for Salyer's granddaughter Edna Wilson. The 1930s depression continued a decline of Edna Hill which began in the 1920s. By the early 1990s all that remained was Baptist church, community center, and a few homes. (1994)]]></description>
     <Point><coordinates>-98.327980,31.954676,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>First Christian Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[450 W. Tarleton Street (corner of Race and Tarleton Streets in Stephenville, Texas)<br/><br/><b>Address:</b> 450 W. Tarleton Street, Stephenville<br/><br/><b>County:</b> Erath]]></description>
-    <Point><coordinates>-98.2056165767174,32.2206516834729,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Gentry and Shelton Building</name>
@@ -5885,12 +5783,6 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <Point><coordinates>-98.132729,32.424213,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Holt House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[459 Church St.<br/><br/><b>Address:</b> 459 Church St., Bluff Dale<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> This house was built around 1895 by Dr. Hardy L. Holt and his wife, Isabella "Belle" Victoria Gordon. Dr. H.L. Holt (1844-1914) was a First Lieutenant in the Confederate Army during the Civil War. Later, he studied medicine and became a pioneer physician in Bluff Dale. He opened the town's first drugstore, which also contained an ice cream parlor. This two-story, side-gabled house with Folk Victorian and Queen Anne elements replaced the Holt's first home after it burned. Notable features include the wrap-around porch and balcony, turned wood columns, a projecting portico and lapped wood siding. A wrought-iron fence borders the front of house, which remains a significant part of Bluff Dale's history.]]></description>
-    <Point><coordinates>-98.0256152745121,32.3507079692686,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Houston Ranch</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[3 miles north of Bluff Dale on CR 148<br/><br/><b>Address:</b> 12444 CR 148, Bluff Dale<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> Frank R. Putnam was born on November 15, 1848 in Massachusetts. In 1879, Frank and his brother, Addison, purchased 25,000 acres on Upper Berry Creek. In 1883, the Putnams built a three-story frame building and a commissary where travelers could purchase supplies.The Putnam (or "Put") Ranch included Wolf Creek, Berry Creek and Roberson Creek, and was the first in the area to have dipping vats for cattle. The Putnams sold their shares to the Erath Cattle Company in 1883 which was then sold to the Jarvis family in 1898. The I.T. Houston family purchased around 12,000 acres out of the center of the ranch in 1942, and four generations of Houstons have since operated this historic ranch. (2012)]]></description>
@@ -5901,12 +5793,6 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[One mile west of highway 281 on CR 504<br/><br/><b>Address:</b> Selden<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> This burial ground, which served residents of Selden and others who lived in the area, started on property deeded by husband and wife R. B. an R. L. Venable for cemetery, church and school use. Later, additional acreage was deeded by W. L. Moody and by J. H. Hyman. The oldest dated interment here is from 1871, though there may be earlier burials. The cemetery features interior fencing, curbing, vertical stones, fraternal markers and statuary. Burials include veterans of military conflicts dating to the Civil War. The Indian Creek Cemetery Corporation, which formed in 1959, continues to care for the burial ground, which remains as a testament to the early pioneers who settled along Indian Creek. Historic Texas Cemetery - 2009]]></description>
     <Point><coordinates>-98.148356,32.134448,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>J. F. Warnock Hardware</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[North Greenwood Street, Bluff Dale<br/><br/><b>Address:</b> 147 N. Greenwood, Bluff Dale<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> Jeptha Franklin Warnock came to Erath County in 1898 and later settled near Bluff Dale. In 1908 he opened a hardware store and in 1915 built this structure to house his business. Here Warnock provided supplies and implements to the surrounding agricultural area. A community landmark, the Warnock Store features a brick parapet, wooden storefront, and transom windows typical of early commercial buildings once common in Texas. Recorded Texas Historic Landmark - 1984]]></description>
-    <Point><coordinates>-98.020683,32.348763,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Liberty Cemetery</name>
@@ -5921,22 +5807,10 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <Point><coordinates>-98.031731,32.043171,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Old Public Water Well</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Greenwood Street, Bluff Dale<br/><br/><b>Address:</b> Bluff Dale<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> An early day oasis for travelers and cattle herds. Dug about 1887 by crew building Fort Worth and Rio Grande Railroad. At first artesian, lost power when well was dug nearby to supply locomotives. Local residents, who now have private wells, still use this well in emergencies. (1971) Incising on base of marker: Restored 1965 by Bluff Dale Study and Garden Club]]></description>
-    <Point><coordinates>-98.020653,32.351467,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Oxford House</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[<b>Address:</b> 563 N. Graham, Stephenville<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> Erath County native, attorney, judge, and civic leader W. J. Oxford (1861-1943) bought this property in 1879. In 1898-99 he had this house built with a $3,000 legal fee he earned in a major lawsuit. The Oxford House is an outstanding dramatic example of the late Queen Anne style and represents the only structure of its kind in Stephenville. It features a cypress wraparound porch, second level balcony, ornately detailed woodwork, character-defining cupola, and a copper eagle weather vane. After the 1920s the house was used as a boardinghouse, a bank, and as a private residence. Recorded Texas Historic Landmark - 1994]]></description>
     <Point><coordinates>-98.198783,32.22305,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>President's House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Tarleton State University campus, Trogdon House. Marker is SW of Military Dr. circle (SW of N. McIlhaney and W. Tarleton streets), house is 100 feet SW of the marker.<br/><br/><b>Address:</b> Military Dr., Stephenville<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> This home was built on the Tarleton State University campus in 1923 to serve as the residence of the college's chief executive officer. Originally called the Dean's Home, it was first occupied by the family of J. Thomas Davis, who is credited with designing the house. Exhibiting Mediterranean style influences, the home was built of native stone by local and student workers at a cost of $8,000. Recorded Texas Historic Landmark - 1988]]></description>
-    <Point><coordinates>-98.215950,32.216183,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Purves Live Oak Cemetery</name>
@@ -5945,28 +5819,10 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <Point><coordinates>-98.293450,32.012690,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Ramsey Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[from Stephenville, take FM 8 northwest about 3.5 miles<br/><br/><b>Address:</b> Stephenville vicinity<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> The nearby burial ground is named for William Ramsey, who in 1886 formally deeded the land around several early graves as a cemetery. The oldest legible tombstone, dated 1862, bears the name of Rebecca Henning. Many burial sites are marked only with native stones. Some of Erath County's first pioneers and several war veterans are buried in Ramsey Cemetery. Some of the pioneers and their descendants who are interred there are members of the Patton, Robertson, Lancaster, Tudor, Hampton, Carr, Mitchell, and Wideman families. Texas Sesquicentennial 1836-1986.]]></description>
-    <Point><coordinates>-98.288600,32.232800,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Round Grove Baptist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[from Dublin take FM 2156 about 5 miles NW, then CR 508 SW to CR 352, then S on CR 354<br/><br/><b>Address:</b> County Road 354, Dublin vicinity<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> First church in western Erath County. Organized by the Rev. R. D. Ross in 1871 with 16 charter members. Had first Sunday School reported in county, 1872. Original church of logs and rough native lumber was built on site given by Ross family; rebuilt 1938. (1972)]]></description>
-    <Point><coordinates>-98.4604708304329,32.1420009009889,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Selden</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[from Stephenville take SH 281 south about 6 miles, then follow FM 913 east about 2 miles<br/><br/><b>Address:</b> Stephenville vicinity<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> This community was originally named Garrett Springs for early settler J. B. Garrett who owned land along Sims Creek. It became known as Selden after the mid 1850s, when John Selden moved to the area. The settlement developed as an important early commercial center for nearby farms. It was the site of a grist mill and cotton gin, as well as a school, post office, lodge hall, and stores. The history of Selden is a reminder of the important role farming communities played in the agricultural development of Erath County. (1988)]]></description>
     <Point><coordinates>-98.107040,32.144203,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Shapard Street</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 198 N. Shapard Ave., Stephenville<br/><br/><b>County:</b> Erath]]></description>
-    <Point><coordinates>-98.1985034990152,32.2234956849024,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>The Community of Huckabay</name>
@@ -5975,22 +5831,10 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <Point><coordinates>-98.296547,32.337632,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>The Gallagher House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 261 N. Grafton, Dublin<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> This Victorian residence was built in 1895 for W. T. Leggett, manager of the Dublin Music Company. The two-story Classical Revival porch was added to the east side of the house in 1907 during the ownership of J. H. Wilder. In 1914 the property was purchased by Michael D. Gallagher (1854-1921), a native of Ireland who owned a local mercantile store. Members of the Gallagher family lived in the house for 35 years. Recorded Texas Historic Landmark - 1980]]></description>
-    <Point><coordinates>-98.3401030787274,32.0872586916642,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Turnbow Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[from Dublin, take FM 219 south about 11 miles, then take county road east about .5 miles<br/><br/><b>Address:</b> Dublin<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> Kentucky native Chesley Turnbow wed Sabra Rose of Tennessee in 1827. They lived in Tennessee and later in Arkansas before moving to Texas in the 1850s. By the 1870s they had settled on land at this site. The cemetery began as a family burial ground in 1879 with the interment of their grandchild, Henry Lee Rose, the infant son of Granville and Mary (Turnbow) Rose. In April of the following year Dovie Powell, the daughter of Louis Blake and Louisa (Chaddock) Powell, was buried in a nearby grave. That same month Chesley Turnbow, patriarch of the Turnbow family in Erath County, died and was buried near his grandson. Seven of his ten children are also among those buried here. Although the cemetery was established by the 1880s, it was not formally set aside until 1940. The donors were the heirs of William and Lettie Fox, Tennessee natives who moved to Erath County about 1870 and later purchased the Turnbow property. Individuals buried at this site include members of the Turnbow family, other pioneer settlers and their descendants, longtime residents of the surrounding rural community, and veterans of military conflicts, beginning with the Civil War. (1988)]]></description>
     <Point><coordinates>-98.205902,31.975550,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>William H. Pate</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[From De Leon, go north on SH 16 about 6 miles, then 1 mile northeast on county road; at fork, go north about 2 miles to Victor Cemetery.<br/><br/><b>Address:</b> De Leon vicinity<br/><br/><b>County:</b> Erath<br/><br/><b>Marker Text:</b> A San Jacinto veteran; Born in Georgia; Died August 29, 1879; His wife Jane Pate; Born March 10, 1827; Died March 18, 1906]]></description>
-    <Point><coordinates>-98.497711,32.203598,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Wyatt-Boyd Ranch Complex</name>
@@ -6107,12 +5951,6 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <Point><coordinates>-96.293532154678,33.3971540995198,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Dial United Presbyterian Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[across from Dial Cemetery on FM 824<br/><br/><b>Address:</b> 8491 FM 824, Dial<br/><br/><b>County:</b> Fannin<br/><br/><b>Marker Text:</b> Successor to Bethel Society, founded with 26 charter members in 1846 as first Presbyterian church in Bethel (present Dial) community. Early services were held in a one-room log school shared by all denominations. The first Sunday School was organized on January 27, 1874. The first church building was dedicated in 1900 on land given by James Dial, prominent citizen. In 1958 "United" was added to name after two branches of the Presbyterian church throughout America were united. The present church was built in 1925, using materials from first structure. RTHL - 1969]]></description>
-    <Point><coordinates>-95.869788,33.498132,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>First Baptist Church of Trenton</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[<b>Address:</b> 302 N. 2nd St., Trenton<br/><br/><b>County:</b> Fannin<br/><br/><b>Marker Text:</b> On January 7, 1877, Trenton Baptists began worshiping in the Burns school house. The church body organized as Smyrna Baptist Church of Christ, with Martin W. Gentry as the first pastor. In 1886, the church called their second pastor in Jno. William Connelly. The church entered into fellowship with the Sister Grove Association in 1878 until the Fannin County Baptist Association formed in 1889. In 1897, under the leadership of Rev. J. M. Harder, the church built a frame building on the present site. A fire in November 1953 completely destroyed the sanctuary. The congregation met in the high school auditorium until a new church was completed in July 1954. The church continues to support global missions and community needs. (2013)]]></description>
@@ -6201,18 +6039,6 @@ Davis Family Cemetery; from Cuero, take FM 766 north about 13.3 miles<br/><br/><
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[north side of town on FM 824<br/><br/><b>Address:</b> Dial<br/><br/><b>County:</b> Fannin<br/><br/><b>Marker Text:</b> School in this community was held 1840-80 in a log cabin used also for church and community activities. Cotton gin and grist mill of Dial family attracted settlers. Dial Post Office opened May 24, 1880. In July 1880 a site was provided for academy which gained renown under a superior educator, Robert W. Lane (1825-91), a Confederate veteran. One of later (1903-05) teachers in Dial community was the Hon. Sam Rayburn (1882-1961), United States Congressman from Texas 1913-61, who set a record of 17 years as Speaker of the House of Representatives.]]></description>
     <Point><coordinates>-95.869519,33.496813,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Site of Fort Lyday</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[FM 904, north of CR 3625<br/><br/><b>Address:</b> FM 904, Ladonia<br/><br/><b>County:</b> Fannin<br/><br/><b>Marker Text:</b> Early Texas pioneer Isaac Lyday built a fort in this area soon after settling here in 1836. The compound, located .75 mi. E. and .5 mi. N. of the old Lyday Crossing on the North Sulphur River, consisted of living quarters, storerooms, and a large community well. Many local families gathered inside the fort during Indian raids. Due to an increase in these raids, the area was almost abandoned by Anglo settlers until Texas Ranger Captain William B. Stout arrived in 1838 to organize a Ranger force. Lyday was elected captain of the company and served until 1839. Fort Lyday continued to shelter settlers until the raids subsided ca. 1843, and the fort was eventually abandoned. (1983)]]></description>
-    <Point><coordinates>-95.876905464054,33.4738305794117,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Site of Hockaday Homestead</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[.5 miles east of FM 904 and FM 64 intersection on FM 64. Marker reported damaged and in storage Jul. 2015.<br/><br/><b>Address:</b> Pecan Gap<br/><br/><b>County:</b> Fannin<br/><br/><b>Marker Text:</b> After a noted career as an educator and founder of Giles Academy (4 mi. east), Virginia-born Thomas Hart Benton Hockaday (1835-1918) bought more than 280 acres in this area in 1870. He farmed the land and built and operated a cotton gin. He later sold much of the property but maintained an eighty-acre homestead on this site for his wife Maria and their seven children. Following Maria's death in 1881, he married Misouri Bird in 1892. Hockaday sold his property to Laurence Pickard in 1916 and moved to Ladonia (4.5 mi. west) where he spent the remaining two years of his life. Pickard moved the Hockaday house in 1921 and divided it into rent houses for the farm's employees. Although the house itself is gone, the existing barn was constructed from Hockaday's cotton gin. T. H. B. Hockaday's youngest child, Ela (1875-1956), followed her father's footsteps into education. In 1913, at the peak of a teaching career that began at age eighteen, she established the Hockaday School in Dallas. In the thirty-three years she was with the institution, the Hockaday School earned national recognition as an excellent college preparatory school for girls. Ela Hockaday was instrumental in the founding of the Hockaday Alumnae Association which continues to carry on the Hockaday tradition. (1981, 1998)]]></description>
-    <Point><coordinates>-95.869072,33.43726,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Site of Steger Opera House</name>
@@ -7792,12 +7618,6 @@ RECORDED TEXAS HISTORIC LANDMARK – 2022]]></description>
     <Point><coordinates>-100.895272,34.392885,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Lacy Dry Goods Building</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[marker pending<br/><br/><b>Address:</b> 215 Main Street, Turkey<br/><br/><b>County:</b> Hall<br/><br/><b>Marker Text:</b> marker pending]]></description>
-    <Point><coordinates>-100.898606,34.392858,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Brummett Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[<b>Address:</b> 2338 CR 225, Hamilton<br/><br/><b>County:</b> Hamilton<br/><br/><b>Marker Text:</b> Established circa 1900 and designated Historic Texas cemetery in 2012.]]></description>
@@ -8316,12 +8136,6 @@ HISTORIC TEXAS CEMETERY – 2009]]></description>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Houston, 25 Courtlandt Place<br/><br/><b>Address:</b> 25 Courtlandt Place, Houston<br/><br/><b>County:</b> Harris<br/><br/><b>Marker Text:</b> THIS HOUSE, THE ONLY ONE OF GEORGIAN REVIVAL STYLE IN COURTLANDT PLACE, IS AN EXAMPLE OF THE EARLY 20TH CENTURY RESIDENTIAL WORK OF FORT WORTH FIRM SANGUINET AND STAATS. THE RED BRICK VENEERED HOUSE FEATURES A FRONT ENTRY PORTICO WITH FULL ENTABLATURE SUPPORTED BY SLENDER COLUMNS WITH COMPOSITE CAPITALS. UNDERWOOD NAZRO, HIS WIFE CLARA, AND THEIR TWO CHILDREN LIVED HERE FROM 1916-28. NAZRO WAS VICE-PRESIDENT OF THE GULF OIL COMPANY AND ALSO DID BUSINESS IN FINANCE AND COMMUNITY INVESTMENT. BANKER IKE McFARLAND AND HIS WIFE, PRESERVATIONIST MAE WYNN McFARLAND, LIVED HERE FROM 1940-69.]]></description>
     <Point><coordinates>-95.38286,29.743508,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Vollmer Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[6618 Cindy Lane<br/><br/><b>Address:</b> 6618 Cindy Lane, Houston<br/><br/><b>County:</b> Harris<br/><br/><b>Marker Text:</b> VOLLMER CEMETERY, ESTABLISHED 1848, HISTORIC TEXAS CEMETERY – 2007]]></description>
-    <Point><coordinates>-95.434156,29.795562,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>W. T. Carter, Jr., House</name>
@@ -8853,22 +8667,10 @@ HISTORIC TEXAS CEMETERY – 2009]]></description>
     <Point><coordinates>-98.098333,29.997222,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Allen Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> Murchison<br/><br/><b>County:</b> Henderson<br/><br/><b>Marker Text:</b> This burial ground has served the residents of Murchison since the late 1800s. The Murchison Community, named for confederate officer T.F. Murchison, developed as a station on the Texas and St. Louis railway. A number of individuals and families migrated to Murchison from other states, and the town soon boasted a school, post office, cotton gin, and several businesses and churches. Most area residents were farmers who grew crops including corn, cotton and peaches. Around 1902, Gideon F. Dodson moved to Murchison from Tennessee, joining his son, Hubert, who was already living here. He was joined by his wife, Molly (McCarver), and his children. Dodson was a large landowner and farmer, and served as a unity school board trustee. He purchased land bordering Kickapoo Creek and donated acreage for this cemetery, which was already in use. The oldest marked grave here is of James Mack Pettiet, dating to 1890. Another early interment is of J.C. Allen (d. 1893), whose family is the namesake of this burial ground. The Hardin, Slaton, McGlaun, Caldwell, Adams and Perry families are among other early pioneers represented here. Also interred are community leaders, farmers, ranchers and veterans from conflicts dating to the civil war. The Allen Cemetery association cares for the burial ground, which features vertical stones and fraternal organization markers. Today, Allen Cemetery continues to serve as a reminder of pioneers.]]></description>
-    <Point><coordinates>-95.755370,32.320160,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Antioch Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[2 mi. SW of Malakoff on CR 1300. Marker reported damaged Aug. 2021, being repaired by cemetery association.<br/><br/><b>Address:</b> CR 1300, Malakoff<br/><br/><b>County:</b> Henderson<br/><br/><b>Marker Text:</b> Located on a two-acre site purchased in 1883 by the trustees of the New Hope Methodist Episcopal Church from J. Thomas and Oma Henry, this cemetery has long served the Black farming community of Antioch. The earliest marked grave is that of Allen Delorah, who died in 1894. The cemetery contains numerous unmarked graves of early settlers and ministers. One of the earliest graveyards in this part of Henderson County, Antioch Cemetery is the burial site for many of the area's pioneers. (1984)]]></description>
     <Point><coordinates>-96.034400,32.139700,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Arthur C. Horton, M.D.</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[4 mi. west of Brownsboro on SH 31, then .4 mi. south on CR 3621<br/><br/><b>Address:</b> Brownsboro<br/><br/><b>County:</b> Henderson<br/><br/><b>Marker Text:</b> (August 27, 1873 - June 6, 1946) A native of Mississippi, Arthur Columbus Horton came to Texas with his family in 1876. He studied medicine at Barnes Medical College in St. Louis, Missouri and the University of Dallas Medical College (later Baylor University College of Medicine). Dr. Horton married Sallie Belle Worsham in 1899, and opened a medical practice in Henderson County, where he served the public for four decades. After the death of his first wife in 1905, Horton married Vinnie Lee Scott in 1906, and they moved from Leagueville to Murchison where he practiced medicine, served as county health officer and, as a member of the school board, was instrumental in the consolidation of local rural schools. He also was active in the local Masonic Lodge, Methodist church, and Red Cross. He later moved his family and practice to Brownsboro, where he remained until his death. Among Dr. Horton's professional accomplishments was his instrumental role in the eradication of malaria from East Texas. He volunteered for medical service during two of Texas' most devastating disasters, the 1900 Galveston storm and the 1937 New London School explosion.]]></description>
-    <Point><coordinates>-95.694400,32.282500,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Barker Cemetery</name>
@@ -8881,12 +8683,6 @@ HISTORIC TEXAS CEMETERY – 2009]]></description>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[<b>Address:</b> 3960 CR 1114, Athens<br/><br/><b>County:</b> Henderson<br/><br/><b>Marker Text:</b> As the final resting place for many of the area’s nineteenth century pioneers, the Beck’s Chapel Cemetery was established near Beck’s Chapel and Beck’s Chapel School, deeded from Stonewall Riddlesperger in 1901. The first recorded burial in the cemetery is that of Nancy Jane (Sherwood) Ward (1848-1900), the first wife of pioneer James “John Henry” Ward (1847-1941). Many of John Henry’s descendants are also buried here. The first son of 1850s pioneer William H. Beck, Robert Lee Beck (1867-1925), and his wife, Josephine (Anding) Beck (1865-1935), are buried here. Robert Beck and the Beck family were farmers in the area and supported the Beck’s Chapel for the community as well as education. A frame schoolhouse existed on the property until 1946. Robert went on to serve as justice of the peace for five terms between 1909 and 1924 and was involved in education as a school trustee. Another pioneer family buried here is the Anding family. Bud David “Buddie” Anding (1887-1946), a school trustee and school board member, and his wife, Lillie (Mills) Anding (1883-1956), are buried here along with family. In addition to pioneer families and civic leaders, there are also veteran burials and woodmen of the world burials and markers. The Beck’s Chapel Cemetery Association formed in 1997 to care for the Cemetery. Situated among the crepe myrtle trees and a large magnolia tree, this historic cemetery is a reminder of the pioneer families of Henderson County and their descendants, citizens dedicated to their families and community. Historic Texas Cemetery – 2016]]></description>
     <Point><coordinates>-95.920520,32.056390,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Black Jack Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Off FM 1803, south of CR 3704, west side of the highway. The cemetery and marker are about 800 feet west of FM 1803.<br/><br/><b>Address:</b> FM 1803, Murchison<br/><br/><b>County:</b> Henderson<br/><br/><b>Marker Text:</b> This burial ground has served this area of eastern Henderson county since the mid-1800s, when the Black Jack community was established. Cradled between the towns of Brownsboro and Murchison, Black Jack became a desirable place to settle due to the area’s rich soil, and abundance of water and timber. By the 1870s, community members organized a church. The church building was also used as a schoolhouse. William A. Burns (1819-1880), an area settler, donated land for church and a cemetery, which was already in use. The earliest dated burial is of Susan Adelaide Page, who died in 1869. She was the wife of Holly Page, a noted community and church leader. Among those interred here are pioneers and leaders of the Black Jack community, including confederate veteran, property owner and school trustee W.A. Smith (1844-1926); William F. (1837-1875) and temperance hatton (1833-1899); and William’s brother, confederate veteran James M. Hatton (1835-1877). Other burials include farmers, teachers, veterans of conflicts and other vital members of the Black Jack community. Features in this cemetery include grave slabs, woodmen of the world gravestones, vertical stones, interior fencing and curbing. Today, descendants of the interred continue to care for this burial ground. The cemetery continues to serve the area and remains as a record of the pioneers of the Black Jack community.]]></description>
-    <Point><coordinates>-95.710300,32.245600,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Bush W. Wofford Home</name>
@@ -8925,28 +8721,10 @@ HISTORIC TEXAS CEMETERY – 2009]]></description>
     <Point><coordinates>-95.8612568804681,32.1944273836003,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Cottonwood Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[6 miles east of Eustace on FM 2709, then 0.5 miles south on CR 3907<br/><br/><b>Address:</b> Eustace vicinity<br/><br/><b>County:</b> Henderson<br/><br/><b>Marker Text:</b> Permanent settlement of the area that became the Cottonwood community began in the 1840s and 1850s. Pioneer families, including the Stirmans, Greens, Cokers, Fraziers, Benges, Grahams, Hendleys and Wheelers, established a community church, school, stores, cotton gin and--in 1894--a post office known as Mance. After the post office closed in 1905,the community again was called Cottonwood. The first known use of this property as a burial ground occurred in 1871, when landowner Shadrach Green buried his son-in-law, Joseph A. P. Smith, here. Ten years later, Green sold his land to another son-in-law, William Hugh Graham. A state representative in the 25th and 26th Texas legislatures, Graham used most of the property for his homeplace and farm, but he continued to offer the area near Smith's grave as a burial place for the community, and it was referred to during this period of time as the Graham Cemetery. After Graham's death in 1919, his widow, Lydia Candace (Green), and their children donated three acres of his land to the people of the Cottonwood community and Henderson County for use as a burial ground. The Cottonwood cemetery is a reflection of the heritage of this part of Henderson County. Veterans of armed conflicts from the Civil War to Vietnam are buried here, as are early settlers and landowners, including members of the Benge, Brewer, Frazier, Foster, Garrett, Morton, Roberson, Hendley and Allison families. Descendants of those interred have gathered annually since the 1930s for a reunion and cemetery cleaning, and in 1998 they formed the Cottonwood Cemetery Association. The Texas Historical Commission has designated the graveyard a Historic Texas Cemetery. (2001)]]></description>
-    <Point><coordinates>-95.913300,32.303100,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Davis Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[CR 4511, S side, 0.8 mi. W of CR 4513<br/><br/><b>Address:</b> CR 4511, Larue<br/><br/><b>County:</b> Henderson<br/><br/><b>Marker Text:</b> This burial ground, named for the pioneering Davis family, has served this rural section of Henderson County since the mid-1800s. It was established in the early 1870s on property deeded by J.J. Deupree in 1883. The Baxter community, officially established by 1901 when it became a station for the Texas and New Orleans Railroad, is particularly represented here. Shortly after its founding, the community had a post office, stores, churches, cotton gins and a school. John L. Davis (d. 1873) came to Texas with his wife, Dorcas (Holland) (d. 1874), and their family by 1850. They settled in Henderson County before the Civil War. One of their sons, Archibald Mallard Davis, served as Henderson County sheriff. Others buried here include school trustee and community leader Willie E. Johnson (d. 1960); constable Morton G. Jepson (d. 1941); and Henderson County chief justice Samuel Tyne Owen (d. 1856), who has the earliest marked grave in the cemetery. Owen was reinterred here from another graveyard. The earliest interment in Davis Cemetery is of an infant, Ezra Davis (d. 1872). Also buried here are community leaders and veterans of conflicts dating to the Civil War. Additional property was added to the burial ground in 1952, 1989 and 1994. Cemetery features include vertical stones, curbing, unmarked graves and Woodmen of the World markers. In 1991, the Davis Cemetery Association incorporated to care for the burial ground and establish a trust fund. Today, Davis Cemetery endures as a record of the pioneering families that settled and lived in this portion of Henderson County. Historic Texas Cemetery – 2006]]></description>
     <Point><coordinates>-95.772937,32.142303,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Echols Cemetery on Jennings Mountain</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Travel hwy 31 east of Athens to Brownsboro; turn right on Ingram Street. Travel about 4 miles. This turns into CR 3600.  Cemetery located to the left side of road. It winds up to the top of Jennings Mountain.<br/><br/><b>Address:</b> 9700 C.R. 3600, Brownsboro<br/><br/><b>County:</b> Henderson<br/><br/><b>Marker Text:</b> Located on the C.B. Jennings survey and atop Jennings Mountain, the four-acre Echols Cemetery was established as a local burial ground for settlers in Brownsboro. Richard O. Echols (1851-1905) and Margaret Ann (Williams) Echols (1859-1939) settled here in 1877 and farmed the land. Echols was a large property owner and civic-minded. He served his community as a school trustee and credit lender. Children Ira Armister Echols (1897-1977), a Henderson County Commissioner (1935-1942), Joe Lee Echols (1892-1943), Callie Eastes (1890-1979) and four infants are buried at Echols Cemetery with their parents. After Richard’s death in 1905, Margaret went on to establish a bank in Brownsboro, focusing on agricultural financing, and became a successful businesswoman. On March 8, 1926, she officially deeded the 37-acre cemetery to the community as a burial ground. The first burial in the cemetery was that of Agnes Merit Hall Hopson (1813-1870), wife of William Hopson. Other burials include John Chambers Barton (1850-1919), the oldest son of Jeremiah Barton, an 1850s settler, along with the burials of John’s first wife, Catherine C. Echols (1850-1876), and their infant (1876). John’s brother, Ruben Cook Barton (1857-1899), and many other Barton descendants rest on the mountain, including lifelong resident, Isaac Anderson Barton (1860-1951), who was a mason, farmer, ginner, and the first mayor of Brownsboro. Many veterans are buried here. An association formed in 1958 to care for this historic cemetery. Historic Texas Cemetery – 2016]]></description>
-    <Point><coordinates>-95.620360,32.276220,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Evans Chapel Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> Chandler<br/><br/><b>County:</b> Henderson]]></description>
-    <Point><coordinates>-95.504350,32.217930,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Fincastle</name>
@@ -8967,36 +8745,6 @@ HISTORIC TEXAS CEMETERY – 2009]]></description>
     <Point><coordinates>-95.9223971432869,32.1539508745533,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Goshen Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[from Eustace, N 4 mi. on FM 316, then west 2 mi. on CR 2938<br/><br/><b>Address:</b> CR 2938, Eustace<br/><br/><b>County:</b> Henderson<br/><br/><b>Marker Text:</b> The community of Goshen was established after the Civil War. Named for the Biblical "land of milk and honey," the town of Goshen served the rural farms and communities as a marketing center. It was also a rest stop for trail drivers herding cattle on the Chisholm Trail from East Texas. Goshen existed through the latter part of the 19th century when the railroad was built through this area. Merchants moved their businesses to nearby Eustace, a settlement on the new rail line. Goshen Cemetery remains as the last physical reminder of the once-thriving trading center. According to local legend, the cemetery was founded when a nomadic cowboy became sick and died while working on a nearby ranch. A large grave and stone fence mark the burial place of the cowboy. Although many graves are unmarked, the first documented burial is that of Benjamin G. Hooker in 1869. Among the more than 450 marked graves are burials for several infants and children, pioneer settlers and their descendants, and veterans of America's various wars. The cemetery is managed by the Goshen Cemetery Association and continues to serve the area. (1996)]]></description>
-    <Point><coordinates>-96.0132649521713,32.3531332058823,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Ham (Pauline)</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[From Eustace, 2 mi. NW on US 175, then 0.4 mi. W on SH 334, then 0.1 mi. S on Pecan Rd (CR 2928)<br/><br/><b>Address:</b> 162 Pecan Rd., Eustace<br/><br/><b>County:</b> Henderson<br/><br/><b>Marker Text:</b> By 1900, a community had developed here on property owned by the Texas and New Orleans Railroad, which laid tracks through the area to create a more direct path to Dallas. The company purchased land in 1898 from attorney Marshal Hamlet "Ham" Gossett. The new town was named Ham in his honor.The settlement grew as many residents moved here to take advantage of the area's land, which was well suited for ranching and farming. By the early years of the 20th century, Ham had three general merchandise stores, a cotton gin, a school and a church building which was used for worship servies, town meetings and social events. The local school was housed in a one-room structure before residents added a second room to accommodate a growing population. In the 1930s, the school consolidated with Eustace School District. Also during that decade, a cannery opened in the community.From its early years, Ham also had a post office; one of the earliest postmasters in the settlement was Henry M. Faulk. Town lore indicates that Faulk made a request to rename the town to Pauline in an attempt to win the admiration of Pauline Riddle, a schoolteacher. The community officially changed its name to Pauline in 1912. By the 1930s, a number of factors, including poor economic conditions and several typhoid fever outbreaks, led to the slow decline of the Pauline community. In 1976, the railroad removed its area tracks and rerouted. Today, few vestiges remain of Pauline, which is remembered as a once-thriving community whose pioneering residents endured trying circumstances. (2008)]]></description>
-    <Point><coordinates>-96.0528513712004,32.3281844159255,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Leagueville Baptist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[0.8 miles east of Athens city limits<br/><br/><b>Address:</b> 12081 FM 317, Murchison<br/><br/><b>County:</b> Henderson]]></description>
-    <Point><coordinates>-95.6557153009694,32.2307928334533,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Leagueville Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 12081 FM 317, Murchison<br/><br/><b>County:</b> Henderson<br/><br/><b>Marker Text:</b> The Leagueville community developed out of the Aaron York survey. Tradition holds this cemetery began west of an early schoolhouse located on land donated by B.T. and Annie Roberts. The community's pioneer schoolhouse also provided space for religious services, and in 1880 the congregation that would eventually become Leagueville Baptist Church organized there. The oldest marked grave in the burial ground is that of Alabama native Jacob Colvin, who died in 1863. There are many unmarked early graves as well. Among the area pioneer families associated with the graveyard are the Reagans, Adairs, Tindels, Colvins, Bartons and Parkers, and many of their descendants are interred here, as are veterans of military service dating to the Civil War. Over the years, the Rev. Malachiah Reeves, Wes Adair, S.D. Smith and their families donated land to the cemetery. Since the early days of Leagueville community, residents and family members have held homecomings to gather and remember their common heritage that centers on historic Leagueville. The Leagueville Cemetery Association maintains the burial ground. Historic Texas Cemetery - 2004]]></description>
-    <Point><coordinates>-95.656210,32.231220,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Lee Powell Simpson</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>County:</b> Henderson]]></description>
-    <Point><coordinates>-96.070870,32.278430,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Lollar Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[10 miles N of Athens on SH 19 ; right on FM 1861 for .5 mi. Cemetery is located south of FM 1861.<br/><br/><b>Address:</b> Athens<br/><br/><b>County:</b> Henderson<br/><br/><b>Marker Text:</b> THE FIRST DOCUMENTED BURIAL AT THIS SITE WAS THE 1867 INTERMENT OF SAMUEL AND ELIZABETH PARTIN’S INFANT SON, JOHN S. PARTIN. AT THE TIME OF THE CEMETERY’S INITIAL USE, THE PROPERTY WAS OWNED BY ASA DALTON. IT IS BELIEVED THAT THE CEMETERY WAS NAMED AFTER JOHN LOLLAR, A NEIGHBOR WHOSE PROPERTY WAS SITUATED JUST ACROSS THE VAN ZANDT COUNTY LINE, ALTHOUGH WHETHER HE IS BURIED HERE IS UNKNOWN. ADDITIONAL FAMILIES REPRESENTED IN THE CEMETERY INCLUDE FANCHER, BRANNAN, DRIVER, AND LEWIS. THE CEMETERY WAS USED BY AREA FAMILIES FOR MORE THAN SEVENTY-FIVE YEARS; THE LAST BURIAL, OF ELI LOLLAR FANCHER, OCCURRED IN 1944.]]></description>
@@ -9009,34 +8757,10 @@ HISTORIC TEXAS CEMETERY – 2009]]></description>
     <Point><coordinates>-96.0149465786113,32.1768831837319,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Meredith Campground and Tabernacle</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[take SH 19 9 miles north to CR 3900; go west and north 3 mi. to CR 3901; go west on CR 3901 to marker<br/><br/><b>Address:</b> Athens<br/><br/><b>County:</b> Henderson<br/><br/><b>Marker Text:</b> North Carolina native Eber Meredith, his wife Caroline (Ross), and their four children moved to this area of Henderson County in the 1850s. Eber Meredith bought 320 acres of land in 1859 and purchased an additional 160 acres four years later. In 1875 a schoolhouse was built near the Meredith home. A Methodist church was organized under a brush arbor near the schoolhouse in 1876, and in 1878 Eber Meredith officially deeded ten acres of land for the church. An open-air tabernacle was built that same year, and the first annual camp meeting was held in the summer. The church and camp meeting became known throughout East Texas, and in some years attracted crowds of as many as 2,000 people. One of the area's early settlers, W. A. Barber, died on August 16, 1876, and was buried at the campground. His was the first grave in the cemetery, which eventually grew to include the burials of many early settlers, including Eber and Caroline Meredith and their descendants, as well as veterans of the Civil War, World War I, World War II, and Vietnam. The present tabernacle was erected in 1890. It features a hipped roof with changes in pitch capped by a cupola. Drop shutters cover openings on each side. Recorded Texas Historic Landmark - 1991]]></description>
-    <Point><coordinates>-95.871735674787,32.3445897053,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Moorehead-Melton Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[from Eustace, 2 mi. NE on CR 2904, E side between CR 2902 and CR 2906<br/><br/><b>Address:</b> 12450 CR 2904, Eustace<br/><br/><b>County:</b> Henderson<br/><br/><b>Marker Text:</b> Located in the Elizabeth Washburn Survey on land owned by Andrew and Nancy Moorehead, this site first served as a burial ground for members of their extended family. Natives of South Carolina, the Mooreheads migrated west and settled in Alabama before moving to Texas by the 1850s. In 1884, Tennessee native Elias Melton and his first wife, Anna (Capps), bought the surrounding farmland. In 1920, Elias and son Charles D. formally set aside land for the community cemetery. Gravesites here predate the founding of nearby Eustace by decades. The earliest marked grave is that of James Weakes, who died in 1870. Others buried here include pioneer area settlers and veterans of military service dating to the Civil War. There are also many early unmarked graves. In 1979, Melton family descendants gave another donation of land, and the site became known as the Moorehead-Melton Cemetery. Maintained by an association, the graveyard is the site of an annual memorial service and business meeting, where area residents, family members and others gather in honor of their common heritage. Historic Texas Cemetery - 2004]]></description>
-    <Point><coordinates>-95.986170,32.327500,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Mount Zion Baptist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[12 mi. of Athens E on FM 1803S; between Murchison and Leagueville on 1803 near CR 3703<br/><br/><b>Address:</b> FM 1803S CR 3703, Athens<br/><br/><b>County:</b> Henderson<br/><br/><b>Marker Text:</b> Mount Zion Baptist Church organized in 1873 in the rural Black Jack community of Henderson County. Members met under a brush arbor until 1885, when they built their first sanctuary, a small frame structure. The congregation became a charter affiliate of the Henderson County Baptist Association in 1902. That same year, Mr. and Mrs. Joel Morton donated the sanctuary site to the church to secure its location. The Rev. Malachiah Reeves, a resident of Henderson County and veteran of the Civil War, served as the first pastor and as a trustee of Mount Zion. Since his tenure, many pastors have preached at the church while pursuing studies at Baylor University or Southwestern Baptist Theological Seminary. Most of the church's early members were farmers, and the growth of the congregation was slow due to the sparse settlement of the agricultural community. By 1923, however, the congregation had outgrown its original sanctuary and built a new one. The present sanctuary was built in 1940, with later additions including a fellowship hall and Sunday School classrooms, as well as a baptistery. Until then, baptisms were held at many different locations, including small lakes and the First Baptist Church in Murchison. Today, the Mount Zion congregation is active in mission work, and its buildings provide meeting space for community groups. Regular Sunday School classes, and important part of the church since its formation, provide religious education for members of all ages. Mount Zion Baptist Church continues to serve the Black Jack community as a focal point of activity for area residents. (2005)]]></description>
-    <Point><coordinates>-95.711326,32.250095,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Myrtle Springs Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[<b>Address:</b> ABOUT 5 MILES EAST OF LARUE, TEXAS ON CR 4336, LaRue<br/><br/><b>County:</b> Henderson]]></description>
     <Point><coordinates>-95.619700,32.137200,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>New Hope United Methodist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[5 miles south of Brownsboro, Texas 75756 on the corner of FM 314 and FM 3607<br/><br/><b>Address:</b> 7943 FM 314 N, Brownsboro<br/><br/><b>County:</b> Henderson]]></description>
-    <Point><coordinates>-95.5966284946165,32.250725050578,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>New York Baptist Church</name>
@@ -9051,52 +8775,16 @@ HISTORIC TEXAS CEMETERY – 2009]]></description>
     <Point><coordinates>-95.5517494915728,32.2925155065479,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Payne Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[from Eustace, 3 mi. S on RR 2329, NW corner of RR 2329 and RR 3054<br/><br/><b>Address:</b> RR 2329, Athens<br/><br/><b>County:</b> Henderson<br/><br/><b>Marker Text:</b> Surrounded by a forest of trees, Payne Cemetery is the final resting place for many of the area’s pioneer settlers and their descendants. In the 1870s, early pioneers moved to this area of Henderson County hoping to improve their lives. One early pioneer to the area, William K. Payne (1821-1877), served as a delegate from Henderson County to the Texas Secession Convention, signed the Texas Ordinance of Secession from the Union in 1861 and is the namesake of the town of Payne Springs. He served during the Civil War and was later elected justice of the peace in Henderson County. He and his wife, Martha (Woodward) Payne (1835-1876), are buried here. The first burial is that of Benjamin R. Cook (1869-1874), the young child of Francis Marion Cook (1832-1910) and his wife, Susan (Starr) Cook (1838-1925). One of the couple’s children, George J. Cook (1867-1938), built one of the first brick buildings in Eustace in 1907 and was the vice president of the Eustace Bank for twenty-eight years. He and his wife, Lillie (Melton) Cook (1886-1954), are buried here. Among the hundreds of burials at Payne Cemetery, a large number are attributed to the Ballard, Dixon, Hughes, Jones and Keeton families. Veterans of the Civil War, Spanish-American War, World War I, World War II, Korean War and Vietnam War are also buried here. This cemetery features a variety of headstones including granite, marble, sandstone, wood, fieldstone and concrete. Situated among oaks, pines and crepe myrtles, this historic cemetery is a reminder of the area’s nineteenth century settlers who developed this portion of Henderson County. Historic Texas Cemetery - 2012]]></description>
-    <Point><coordinates>-95.987810,32.253300,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Payne Springs Methodist Church and Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[just south of SH 198 and FM 316, 4.5 mi. SW of Eustace<br/><br/><b>Address:</b> Eustace<br/><br/><b>County:</b> Henderson<br/><br/><b>Marker Text:</b> For over a century, this church and cemetery have served the community of Payne Springs, originally known as Mallard Prairie. By 1880 the church already had a large membership and met in a log structure. The church building served as a gathering place for elections and political rallies. Summer revivals were held under a brush arbor on the church grounds. The revivals often lasted two weeks and were social as well as religious events. Local tradition indicates the cemetery was started when a child from a family traveling west was buried by a small cedar tree in the churchyard. The first marked grave was that of a mother and daughter who were buried on the other side of the cedar. Elenor Reynolds (1812-1880) and her daughter, Mary Ann Davis (1829-1880), died within a day of each other. The Mallard Prairie School once stood near the church and cemetery. It later moved across the road, and the growth of the cemetery took in land where the school and early church buildings stood. The burial ground now contains over 1,000 graves. An annual July 4th workday evolved into a fund raising event for the cemetery's upkeep.]]></description>
-    <Point><coordinates>-96.070350,32.277650,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Red Hill Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[4 mi. west  of Brownsboro on SH 31, then .4 miles south on CR 3621<br/><br/><b>Address:</b> Brownsboro<br/><br/><b>County:</b> Henderson<br/><br/><b>Marker Text:</b> Settlement in this area began in the 1840s. By 1849 the Red Hill Methodist Church had been established about three miles northwest of here. Sometime prior to 1877 the Red Hill Methodist congregation began to hold camp meetings at this site. In 1877 Smith County resident H. E. Calehan donated more than seven acres here to the Red Hill Methodist Episcopal Church, South. Though a church building was never built at the site, Methodist congregations from the Red Hill and Blackjack communities attended summer revivals here. The religious gatherings, which included brush arbor meetings, became traditional annual events. According to local tradition burials took place here prior to the first recorded interment, that of Joel and Mary Morton's daughter Lucinda in 1877. The site became a community graveyard serving the area's rural community and the towns of Brownsboro, Blackjack, and Murchison. Red Hill Cemetery contains more than 450 marked grave sites. Among the people buried here are many of the pioneer settlers of the area and their descendants and veterans of wars ranging from the Civil War to the Vietnam conflict. The cemetery is maintained by the Red Hill Cemetery Association. Sesquicentennial of Texas Statehood 1845 - 1995]]></description>
-    <Point><coordinates>-95.694400,32.282500,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Rome Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[CR 1109, south of FM 753, 7 mi. SW of Athens<br/><br/><b>Address:</b> Athens<br/><br/><b>County:</b> Henderson]]></description>
     <Point><coordinates>-95.889410,32.113770,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Rounsavall Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> Athens<br/><br/><b>County:</b> Henderson<br/><br/><b>Marker Text:</b> This burial ground has served residents of the Flat Creek community since the years shortly after the Civil War. It is named for the Rounsavall family, which settled in Henderson County around 1857. Arba Monroe Rounsavall (1843 – 1926), a businessman who owned and operated a gristmill and later a cotton gin, owned this property. He and his wife, Fannie Emeline (Carter) Rounsavall (c. 1835 – 1887), are among those buried here. Ownership of this land later passed onto their son, farmer and school board trustee James Monroe Rounsavall (1871 – 1952), who is also interred here with his wife, Clyde (also Clide) Oma (Knowles) Rounsavall (1871 – 1939). Other pioneering families represented here include the Carrolls and the Carters. The earliest marked burial in the cemetery is of Annie E. Carroll (1869 – 1875). However, it is believed that James Walling (1797 – c. 1866) is buried in an earlier, unmarked grave. Cemetery features include vertical stones, an entry arch, and benches. Those interred included farmers, community leaders, and veterans of conflicts dating to the Civil War. The cemetery property was deeded to Henderson County in 1946 and subsequently deeded back to the Rounsavall Cemetery Association, which organized in 1959 and continues to maintain the burial ground. Additional property was added in 1991 and 1996. Today, Rounsavall Cemetery serves as a chronicle of some of eastern Henderson county’s earliest pioneers, who through both joys and difficulties established the Flat Creek community.]]></description>
-    <Point><coordinates>-95.7328558242746,32.241536059094,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Sand Flat Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> FIVE MILES NORTH ON STATE HIGHWAY 19; TURN LEFT AND TRAVEL FOR 2 1/2 MILES ON CR 3907., Athens<br/><br/><b>County:</b> Henderson<br/><br/><b>Marker Text:</b> SAND FLAT CEMETERY IN 1856, JOSEPH M. STIRMAN OF KENTUCKY DONATED FIVE ACRES OF HIS PROPERTY FOR THE BUILDING OF A CHURCH AND SCHOOL REGARDLESS OF RACE, SEX, OR RELIGION, ESTABLISHING THE SAND FLAT COMMUNITY. OF THESE FIVE ACRES, TWO ACRES SIGNIFY THE RESTING PLACE FOR THE AFRICAN AMERICAN COMMUNITY OF THIS AREA. THE FIRST KNOWN BURIAL IN 1884 IS ATTRIBUTED TO CLARRISA ANDREWS ROYALL (1844-1884), THE WIFE OF ABRAHAM “ABE” ROYALL (1835-1911). BOTH ARE BURIED HERE, ALONG WITH THEIR DESCENDANTS. NOTABLE BURIALS ALSO INCLUDE HENRY GIVENS (1843-1923), A SUCCESSFUL FARMER AND SCHOOL TRUSTEE WHO CAME TO HENDERSON COUNTY AS A SLAVE IN 1855, JOSEPH “JOE” MANION, A FARMER AND INFLUENTIAL MEMBER OF THE SAND FLAT COMMUNITY, AND ABE ROYALL, A FARMER AND SIGNIFICANT CONTRIBUTOR TO THE AREA. ALL THREE GENTLEMEN ARE BELIEVED TO HAVE BEEN BROUGHT TO HENDERSON COUNTY AS SLAVES AND THEN GAINED THEIR FREEDOM. BY 1867, ALL THREE MEN WERE REGISTERED ON THE BLACK VOTERS LIST IN HENDERSON COUNTY. THE LANDSCAPE OF THE SAND FLAT, ALSO KNOWN AS SANDFLAT, CEMETERY IS TRADITIONAL WITH CONCRETE, FIELDSTONE, SANDSTONE, AND GRANITE MONUMENTS SURROUNDED BY A CHAIN LINK FENCE AND SHADED BY A VARIETY OF TREES. BURIALS INCLUDE SETTLERS TO THE AREA AND THEIR DESCENDANTS, VETERANS FROM WORLD WAR I, WORLD WAR II, THE KOREAN WAR, AND THE VIETNAM WAR, AS WELL AS BURIALS MARKING FREE MASONS. MANY OF THE GRAVES MARK THE FINAL RESTING PLACE FOR TEACHERS, ADMINISTRATORS AND SCHOOL BOARD MEMBERS WHO WERE DEDICATED TO THE EDUCATION OF THEIR CHILDREN AND OTHERS IN THE SAND FLAT COMMUNITY. THE DESCENDANTS OF THESE EARLY FAMILIES CONTINUE TO LIVE IN THIS AREA AND CARE FOR THE CEMETERY. HISTORIC TEXAS CEMETERY – 2010]]></description>
-    <Point><coordinates>-95.884100,32.271000,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Science Hill</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[RR 3273 E, ROW; 3.5 mi. SE of Cross Roads, off FM 59S<br/><br/><b>Address:</b> Cross Roads<br/><br/><b>County:</b> Henderson<br/><br/><b>Marker Text:</b> A group of pioneers from Tennessee, Mississippi, Arkansas, and Louisiana founded the Science Hill community when they arrived in this area in 1846. Their hope for the settlement was that it would become a cultural and educational center for the county. Soon after their arrival, the residents started mills, cotton gins, mercantile businesses, churches, and schools. The decade of the 1850s was one of growth and progress for Science Hill. A Methodist church was organized by the Rev. William D. Sansom, and the Science Hill Masonic Lodge began meeting in 1857. Members of the Lodge and other citizens helped found Science Hill academy, which opened in 1858. The first school of higher education in Henderson County, the academy offered classes in arithmetic, geography, history, elocution, Latin, Greek, natural science, and logic. Educator A. J. Fowler (1815-1886) was instrumental in its founding and served as first principal. During the harsh years of the Civil War and reconstruction, families began moving away from Science Hill. The academy closed in 1872. By 1878 the Masonic Lodge had only 12 members, and its charter was surrendered. Science Hill became a ghost town, leaving only its history as a reminder of the community.]]></description>
     <Point><coordinates>-95.9410693265843,32.0278150363168,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Site of Centerville</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[from Gun Barrel City, 3 mi. E, SW corner of Old Hwy 85 and CR 2927<br/><br/><b>Address:</b> CR 2927, Gun Barrel City<br/><br/><b>County:</b> Henderson<br/><br/><b>Marker Text:</b> Replaced Buffalo as county seat, 1848, due to central location in county; on land donated by James Harper Starr (1809-90), Texas statesman. Clerk's records were kept in a log cabin courthouse. When county was reduced in area, 1850, county seat was moved to Athens, and Centerville died. (1973)]]></description>
-    <Point><coordinates>-96.08468,32.327625,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Smith Cemetery</name>
@@ -9109,12 +8797,6 @@ HISTORIC TEXAS CEMETERY – 2009]]></description>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[SW corner of FM 1214 and Barron Rd.<br/><br/><b>Address:</b> Caney City<br/><br/><b>County:</b> Henderson<br/><br/><b>Marker Text:</b> The historic St. Paul community, a self-sufficient African American settlement, became renowned for its school and its remarkable husband and wife educators. James Willliam Smothers (1896-1975) of Mt. Meggs, Alabama, was a graduate of Hampton Institute (Virginia) and Prairie View College. Alice Olenza Wingfield (1899-2000) of Greenville, Alabama, graduated from Tuskegee Institute (Alabama). Her father established the first institution for underprivileged Afriecan American children in Greenville, influencing young Alice. James and Alice married in 1926 and came to Henderson County to organize St. Paul Industrial Training School. The state department of education had asked Hampton Institute to provide a teacher of scientific agriculture. J.W. As Superintendent and Alice as Principal arrived to find a small schoolhouse for 12 students. Children began arriving from across Texas, and through assistance from the state and benefactors, the campus grew. On Decemeber 26, 1942, a tornado leveled all the school buildings. Undanted, the teachers and students retrieved the lumber and made temporaray buildings. J.W. focused on improving the school's crop and livestock yields to consume and sell for profit. Alice began statewide fundraising, and philanthropists helped build a permanent campus of brick buildings. Beyond the regular curriculum, children learned practical skills in home economics, food canning, blacksmithing, sewing and typing, as well as instruction in music and voice. By the time the school closed in the 1980s, the Smothers and their teachers had served thousands of minority students. J.W. taught young people that "if youn can't read, people will lie to you. If you can't count, they will cheat you. If you are weak, they will push you around, and if you are jittery, the world will keep you jumping." (2008)]]></description>
     <Point><coordinates>-96.04425,32.2081,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Thomas Boucher Wood Family Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> Wofford Street, Athens<br/><br/><b>County:</b> Henderson<br/><br/><b>Marker Text:</b> According to family history, Thomas Boucher Wood (1820-1897) was born in Columbus, Mississippi. He attended the University of Louisville in Kentucky in 1843 and again in 1849, at which time he received his doctoral degree in medicine with a thesis on pneumonia. Soon thereafter, Dr. Wood came to this area to farm and practice medicine. He and Susan Amanda Pinson (1833-1873) were married in July 1850. Susan's family were among the earlier pioneers of nearby Mound Prairie in Anderson County. The Wood Family Cemetery is a testament to the harsh conditions of pioneer life. It was established in 1851 when Thomas and Susan's first child, a daughter, was stillborn. Family records indicate that she was buried on the homestead. Thomas and Susan Wood had ten children. Their daughter Mary Josephine (1858-1863) was the next family member to be interred here. The following year the Woods' son, John Felix (1862-1864), died and Susan Amanda Wood miscarried a daughter on the same day. Another unnamed infant girl was stillborn in 1866. Two-year-old Amanda Joe Wood died in 1870. Susan Amanda Wood was buried here in 1873. T. B. Wood and their son, Albert (1853-1879), both succumbed to pneumonia on Albert's twenty-sixth birthday. Another daughter, Tommie Elizabeth Wood Pelham (1856-1884), was buried here next to her four infants. Some of the Wood family slaves are believed to have been buried just outside the family plot. In the late 1990s, Wood descendants returned to the site and restored the cemetery. It serves as a memorial to the Wood family pioneers of Henderson County. (2000)]]></description>
-    <Point><coordinates>-95.843070,32.215660,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Trinidad Cemetery</name>
@@ -12081,10 +11763,6 @@ RECORDED TEXAS HISTORIC LANDMARK – 2023]]></description>
     <description><![CDATA[Live Oak County Courthouse lawn, Houston Street at Guadalupe, George West<br/><br/><b>Address:</b> 301 Houston Street, George West<br/><br/><b>County:</b> Live Oak<br/><br/><b>Marker Text:</b> In memory of those who served, and gave their lives for freedom and defense of their country.]]></description>
     <Point><coordinates>-98.114211,28.334174,0</coordinates></Point>
   </Placemark>
-  </Folder>
-  <Folder>
-    <name>Llano–Zavala (1228 markers)</name>
-    <description>93 counties: Llano, Lubbock, Madison, Marion, Mason, Matagorda, Maverick, McCulloch, McLennan, McMullen, Medina, Menard, Midland, Milam, Mills, Mitchell, Montague, Montgomery, Morris, Nacogdoches, Navarro, Newton, Nolan, Nueces, Ochiltree, Oldham, Orange, Palo Pinto, Panola, Parker, Pecos, Polk, Potter, Presidio, Rains, Randall, Reagan, Real, Red River, Reeves, Refugio, Robertson, Rockwall, Runnels, Rusk, Sabine, San Augustine, San Jacinto, San Patricio, San Saba, Schleicher, Scurry, Shackelford, Shelby, Smith, Somervell, Starr, Stephens, Sterling, Stonewall, Sutton, Swisher, Tarrant, Taylor, Throckmorton, Titus, Tom Green, Travis, Trinity, Tyler, Upshur, Upton, Uvalde, Val Verde, Van Zandt, Victoria, Walker, Waller, Ward, Washington, Webb, Wharton, Wheeler, Wichita, Wilbarger, Willacy, Williamson, Wilson, Wise, Wood, Young, Zapata, Zavala</description>
   <Placemark>
     <name>Chew Cemetery</name>
     <styleUrl>#normal</styleUrl>
@@ -12235,6 +11913,10 @@ RECORDED TEXAS HISTORIC LANDMARK – 2023]]></description>
     <description><![CDATA[Madison County Courthouse Square (SW Corner, at the intersection of S Elm and W Trinity).<br/><br/><b>Address:</b> 101 W Main St, Madisonville<br/><br/><b>County:</b> Madison<br/><br/><b>Marker Text:</b> [Part of the special series of 23 markers produced to fulfill SB667 The Texas Black Reconstruction Legislators Recognition Act]]]></description>
     <Point><coordinates>-95.913795,30.949101,0</coordinates></Point>
   </Placemark>
+  </Folder>
+  <Folder>
+    <name>Marion–Zavala (1183 markers)</name>
+    <description>90 counties: Marion, Mason, Matagorda, Maverick, McCulloch, McLennan, McMullen, Medina, Menard, Midland, Milam, Mills, Mitchell, Montague, Montgomery, Morris, Nacogdoches, Navarro, Newton, Nolan, Nueces, Ochiltree, Oldham, Orange, Palo Pinto, Panola, Parker, Pecos, Polk, Potter, Presidio, Rains, Randall, Reagan, Real, Red River, Reeves, Refugio, Robertson, Rockwall, Runnels, Rusk, Sabine, San Augustine, San Jacinto, San Patricio, San Saba, Schleicher, Scurry, Shackelford, Shelby, Smith, Somervell, Starr, Stephens, Sterling, Stonewall, Sutton, Swisher, Tarrant, Taylor, Throckmorton, Titus, Tom Green, Travis, Trinity, Tyler, Upshur, Upton, Uvalde, Val Verde, Van Zandt, Victoria, Walker, Waller, Ward, Washington, Webb, Wharton, Wheeler, Wichita, Wilbarger, Willacy, Williamson, Wilson, Wise, Wood, Young, Zapata, Zavala</description>
   <Placemark>
     <name>A. M. Urquhart House</name>
     <styleUrl>#normal</styleUrl>
@@ -16185,28 +15867,10 @@ HISTORIC TEXAS CEMETERY – 2023]]></description>
     <Point><coordinates>-95.085300,32.500800,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Bascom Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[from Loop 323 in Tyler go 3.1 mi. east on SH 64, then 1.85 mi. south on FM 848 to cemetery<br/><br/><b>Address:</b> Tyler<br/><br/><b>County:</b> Smith<br/><br/><b>Marker Text:</b> Bascom was settled in the mid-1840s and named for a Tennessee Methodist bishop by early settler Lazariah Smith. Burials took place just north of this site until 1857 when one acre west of the Tyler to Henderson Road (present-day FM 848) and two acres east of the road were set aside for cemetery purposes. Graves from the early site were reinterred in Bascom Cemetery. The first recorded burial was that of John Pinkerton in 1851. Included among the more than 2,000 interments are those of the area's earliest settlers and their descendants and at least one veteran of the War of 1812.]]></description>
-    <Point><coordinates>-95.208280,32.296530,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Bascom United Methodist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[in front of church, located on the east side of FM 848, just north of the intersection of CR 262 and FM 848<br/><br/><b>Address:</b> 12565 FM 848, Tyler<br/><br/><b>County:</b> Smith]]></description>
-    <Point><coordinates>-95.374848,32.419986,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Bullard Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[FM 344 West<br/><br/><b>Address:</b> Bullard<br/><br/><b>County:</b> Smith<br/><br/><b>Marker Text:</b> Established c. 1870. Historic Texas Cemetery-2001]]></description>
     <Point><coordinates>-95.331806,32.134079,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Cedar Street United Methodist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 1420 N. Church at Cedar St., Tyler<br/><br/><b>County:</b> Smith<br/><br/><b>Marker Text:</b> This congregation traces its history to a Sunday School organized in 1887 in one of the new suburban neighborhoods north of Tyler. Created to serve people living away from the town's central Methodist Church (now Marvin United Methodist Church), the Sunday School classes met in homes until September 1888, when a new congregation was organized under the leadership of the Rev. Lacy Boone. First known as Tyler City Mission, the congregation met for worship services in private homes until this property was acquired and construction was begun on a sanctuary in early 1889. The church was renamed Cedar Street Methodist Church in the 1890s. As the congregation continued to grow, it became an integral part of its neighborhood. A new sanctuary was completed in 1916, and additional facilities were built in succeeding years. Continued growth resulted in the construction of a larger auditorium in 1948. Throughout its history, Cedar Street United Methodist Church has been closely associated with the neighborhood. Its membership has fluctuated in response to economic and physical changes in the surrounding area. It continues to serve a diverse membership and remains an important part of the city of Tyler.]]></description>
-    <Point><coordinates>-95.296753,32.363571,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>El Bethel Missionary Baptist Church</name>
@@ -16251,18 +15915,6 @@ HISTORIC TEXAS CEMETERY – 2023]]></description>
     <Point><coordinates>-95.332333,32.224306,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Hawthorne Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[W of Noonday on CR 1261, then N on FM 2661, then W on CR 1194 to end of road<br/><br/><b>Address:</b> CR 1194, Noonday<br/><br/><b>County:</b> Smith<br/><br/><b>Marker Text:</b> Mississippi natives William and Emily Hawthorne moved to this area with their family in 1867. In the 1870 census, they were recorded as having ten children. This cemetery takes its name from the Hawthornes, although their name does not appear on any of the gravestones. Several, however, are only marked with initials. The first documented burial at the site is that of J.W. Adams (1879-1882), son of T.T. and M.J. Adams. Others from the area were interred here, with family names including Cone, Gandy, Glaze, Lewis, Jones, McCoy, Oldham, Templeton, Thedford, Turman and Williams. William Turman bought the property surrounding the burial ground in 1914, and the Turman family cared for the cemetery for many years, holding an annual cleaning and dinner; that was discontinued in 1957 as the Turman family began holding annual reunions. The family deeded the site in 1982 to the Noonday Cemetery Association, which continues to maintain the grounds and oversee the cemetery's operations. Known also as Turman Cemetery, the burial ground is a link to the area's pioneers and their families. Historic Texas Cemetery - 2004]]></description>
-    <Point><coordinates>-95.458300,32.237800,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Hebron Baptist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[11151 CR 384 (Old Longview Rd.<br/><br/><b>Address:</b> 11151 CR 384 (Old Longview Rd.), Tyler<br/><br/><b>County:</b> Smith<br/><br/><b>Marker Text:</b> Although it may have been established earlier, Hebron Baptist Church petitioned to join the Cherokee Baptist Association in 1859. One of the congregation's petitioners, Reverend William H. Ray, helped to organize many area Baptist churches, including First Bpatist Church of Tyler, First Baptist Church of Winona and Harris Creek Baptist Church. Prior to 1891, two acres had been acquired by the congregation and another acre was added in 1901 when W.H. Cousins sold the property to trustees elected to represent the people of the Hebron community. This new property and the original two acres with an existing building were designated for use by the church and also as a school. In 1936, after the closing of the school, the three acres were sold to church trustees for exclusive use by the Hebron Baptist congregation. Community outreach has always been an important part of church activities. Many social events such as fish fries, hamburger and hot dog suppers and fall festivals have been hosted by the church for the community. The church has also established a food pantry and a clothes pantry for those in need. Active youth programs and a vacation Bible school have been established. Mission work is also important to the church. The congregation supports and orphanage in Monterrey, Mexico, and also supports a mission in the Philippines. Today, Hebron Baptist Church continues as a vital religious center to those in the surrounding community.]]></description>
-    <Point><coordinates>-95.2248694514893,32.3810929375335,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>[PENDING] Mason Cemetery</name>
     <styleUrl>#pending</styleUrl>
     <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/><b>Address:</b> 21820 CR 252, Arp<br/><br/><b>County:</b> Smith]]></description>
@@ -16279,12 +15931,6 @@ HISTORIC TEXAS CEMETERY – 2023]]></description>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Harris Creek Cemetery<br/><br/><b>Address:</b> 13720 Harris Creek Church Road, Winona<br/><br/><b>County:</b> Smith<br/><br/><b>Marker Text:</b> (1807-1859) Came to Texas, 1833. Became a soldier in the Texas army, 1836. Was commissioned Lieutenant of Rangers by Sam Houston, President of Texas. Fought for Texas during the Vasquez and Woll invasions. Had horse shot from under him in Battle of the Hondo. Resided in Smith County at its organization, 1846. His wife Mariah was a charter member of Harris Creek Baptist Church. Wren died here in Mount Carmel community August 28, 1859. Incise on back: Erected by grandsons of Nicholas Wren]]></description>
     <Point><coordinates>-95.2174764663427,32.4667238112055,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Noonday Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> Noonday<br/><br/><b>County:</b> Smith<br/><br/><b>Marker Text:</b> Established ca. 1890 Historic Texas cemetery – 2009]]></description>
-    <Point><coordinates>-95.394330,32.243970,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Seven League Cemetery</name>
@@ -16549,12 +16195,6 @@ HISTORIC TEXAS CEMETERY – 2023]]></description>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Texas Wesleyan University,Ann Waggoner Fine Arts Building, northeast corner Wesleyan and E. Rosedale streets. https://txwes.edu/news-and-events/all-news/texas-sized-reputation/ann-waggoner-fine-arts-started-as-church-building/<br/><br/><b>Address:</b> 1309 Wesleyan Dr., Fort Worth<br/><br/><b>County:</b> Tarrant]]></description>
     <Point><coordinates>-97.2808565942679,32.7310501978597,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Bethlehem Baptist Church</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>marker pending<br/><br/><b>Address:</b> 1188 W. Broad Street, Mansfield<br/><br/><b>County:</b> Tarrant<br/><br/><b>Marker Text:</b> marker pending]]></description>
-    <Point><coordinates>-97.162197730204,32.556361710068,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Bryce Building</name>
@@ -17052,12 +16692,6 @@ HISTORIC TEXAS CEMETERY – 2023]]></description>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Longview Neighborhood Park. Map dot approximate.<br/><br/><b>Address:</b> 7609 Longview Rd, Austin<br/><br/><b>County:</b> Travis<br/><br/><b>Marker Text:</b> -- (HTC medallion)]]></description>
     <Point><coordinates>-97.826435,30.204465,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Luther Hall</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Texas Historical Commission offices, W. 16th Street, S side between Colorado and Congress streets<br/><br/><b>Address:</b> 105 W. 16th St., Austin<br/><br/><b>County:</b> Travis<br/><br/><b>Marker Text:</b> In 1934, Gethsemane Lutheran Church pastor J.E. Chester called for a new Sunday School and Luther League facility. Dedicated on July 28, 1940, the design of contractor and church member Anton Edburg has a stepped parapet and rooflines, polychromatic brick, polished Cordova limestone and a cast stone Luther Rose. The second floor held classrooms while a large open area on the first floor hosted WWII servicemen gatherings, rehearsals, concerts, dinners and other events. When the congregation moved in 1961, the State of Texas acquired the church and hall for state agency offices.     Recorded Texas Historic Landmark - 2023]]></description>
-    <Point><coordinates>-97.739302,30.277845,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>[PENDING] Lydia Street Fire Station</name>
@@ -17754,65 +17388,10 @@ HISTORIC TEXAS CEMETERY – 2023]]></description>
     <Point><coordinates>-96.0108023893539,32.6510965182491,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Cool Springs (Tundra)</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Cool Springs Cemetery; County Road 1651 at Cool Springs Primitive
-Baptist Church, 1.3 miles off hwy 19<br/><br/><b>Address:</b> Cool Springs Cemetery, Canton<br/><br/><b>County:</b> Van Zandt<br/><br/><b>Marker Text:</b> THE COMMUNITY OF COOL SPRINGS WAS NAMED FOR APPROXIMATELY ONE DOZEN SPRINGS AND SEEPS THAT DOT THE IMMEDIATE AREA. THE SITE IS ALSO THE DIVIDING LINE BETWEEN THE WATERSHEDS OF THE TRINITY RIVER, SABINE RIVER AND NECHES RIVER. WHEN THE VAN ZANDT COUNTY COMMISSIONERS APPOINTED A GROUP OF MEN IN 1850 TO REVIEW AND LAY OUT A ROAD FROM THE NEW TOWN OF CANTON TO THE HENDERSON COUNTY SEAT OF ATHENS, COOL SPRINGS WAS AN IDEAL RESTING SPOT FOR TRAVELERS. THE CLOSE PROXIMITY OF A GIN OPERATED BY DAVID L. RILEY ON NEARBY MILL CREEK MADE COOL SPRINGS A CONVENIENT LOCATION TO PROCESS CROPS AND DREW SETTLERS TO THE AREA. COOL SPRINGS PRIMITIVE BAPTIST CHURCH WAS ORGANIZED IN 1874 WITH JOHN R. MARTIN AS ITS FIRST PASTOR. THE CHURCH ORIGINALLY STOOD ONE QUARTER MILE FROM ITS PRESENT LOCATION ADJACENT TO THE COOL SPRINGS CEMETERY. THE COMMUNITY’S BUSINESS DISTRICT OPERATED APPROXIMATELY ONE MILE WEST FROM THIS SITE. BUSINESSES INCLUDED GINS, A DRUG STORE, A GENERAL MERCHANDISE STORE, AND A SERVICE STATION. THE LONE STAR SCHOOL (1883) OPERATED ACROSS THE ROAD FROM THE CHURCH AND CEMETERY. THE SCHOOL SERVED THE CHILDREN OF THE AREA UNTIL CONSOLIDATING WITH CANTON SCHOOLS IN 1944. THE EBENEZER BAPTIST CHURCH ORGANIZED IN 1898 AND LATER CHANGED ITS NAME TO TUNDRA BAPTIST CHURCH, B. M. A. THE COMMUNITY WAS GRANTED A POST OFFICE IN 1899 UNDER THE NAME “TUNDRA.” THE COMMUNITY RETAINED THE NAME OF TUNDRA AFTER THE POST OFFICE CLOSED IN 1905. CHANGES IN AREA AGRICULTURAL PRODUCTION MADE THE ONCE VIBRANT COMMUNITY OBSOLETE, AND THE NUMBER OF RESIDENTS HAS DWINDLED THROUGH THE YEARS. (2009)]]></description>
-    <Point><coordinates>-95.8695085292419,32.4768104422657,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Corinth Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[<b>Address:</b> Grand Saline<br/><br/><b>County:</b> Van Zandt]]></description>
     <Point><coordinates>-95.7226379358982,32.5879302889491,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Cox Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[7 mi. SE of Canton on SH 64, then 3 mi. S on FM 1863, cemetery is on W. side of road<br/><br/><b>Address:</b> Canton<br/><br/><b>County:</b> Van Zandt<br/><br/><b>Marker Text:</b> Robert K. Gibbs and his family settled in this area in the early 1850s. A gravestone for an infant daughter of R. K. and Sarah Gibbs reveals the earliest documented burial in this cemetery to be November 1853. Robert Daniel Cox (1842--1898) acquired the land in 1880. He offered the small Gibbs family graveyard for use as a community cemetery. It became known as Cox Graveyard or Cox Cemetery. Land additions in 1920 and 1933 enlarged the cemetery. Some unmarked graves are believed to be those of slaves. Five generations of Cox family members are interred here. Texas Sesquicentennial 1836-1986]]></description>
-    <Point><coordinates>-95.7717560202412,32.4510485680281,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Four Mile Lutheran Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[From Canton about 9 mi. W on FM 243 then S on SH 47 about 2.5 mi. then W on SH 90 about 3.5 mi. to CR 2607 about 3/10 mi.<br/><br/><b>Address:</b> 460 VZ CR 2607, Mabank<br/><br/><b>County:</b> Van Zandt<br/><br/><b>Marker Text:</b> Congregation established 1848. Successive churches erected in 1854, 1875, 1941, 1955. Texas' first Norwegian Lutheran Church. Recorded Texas Historic Landmark - 1964]]></description>
-    <Point><coordinates>-96.070379,32.491866,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Frontier Red Hill Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[From Edom North and East via US 64 about 3.5 mi., north on CR 4913 about 2 mi.<br/><br/><b>Address:</b> Edom<br/><br/><b>County:</b> Van Zandt<br/><br/><b>Marker Text:</b> The first grave here was that of 19-year-old Elizabeth Carolina Piles, who died May 4, 1856. Buried nearby are her sister Melissa, who died two days later, and her father John Piles (1802-57), on whose land the cemetery was located. Included among the 188 graves here are those of six Confederate veterans-- Samuel W. Murphy, David Tumlinson, Robert S. Boykin, Thomas Piles, F. M. Shirey, and Robert Beam. Four acres of land were first set aside for the cemetery in 1886, and four more acres were donated in 1963. The Frontier Red Hill Cemetery Association now maintains the site. (1975)]]></description>
-    <Point><coordinates>-95.5573952273938,32.4108031781494,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Holly Springs Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[From Martin's Mill about 1.7 mi. N of FM 1653, cemetery is east on CR 4403 about .1 mi.<br/><br/><b>Address:</b> Martin's Mill<br/><br/><b>County:</b> Van Zandt<br/><br/><b>Marker Text:</b> In 1860, Robert K. Gibbs donated three acres of land near this site for the establishment of Holly Springs Methodist Episcopal Church, South. Three years later, during the height of the Civil War, W. E. and Comelia J. Roberts deeded approximately three additional acres to create this community burial ground. The site has been enlarged over the years through later land acquisitions. The first person interred here was Susan M. Hanks (d.1863), wife of Hansford Hanks. Two tombstones, those of James W. Gray (d.1850) and Sarah C. Gray (d.1856), bear earlier death dates, but the grave sites were among those reinterred from the Ephriam Gray Graveyard in 1968. The Pioneer Gray Cemetery was originally located 2.5 miles northwest of Martin's Mill. The Holly Springs Cemetery has served residents of Martin's Mill (1.7 miles southwest) and surrounding rural communities for over a century. Individuals interred here include pioneer area settlers, church and community leaders, and military veterans. Still used, the historic cemetery serves as a reminder of the area's rich heritage. Texas Sesquicentennial 1836-1986]]></description>
-    <Point><coordinates>-95.772525,32.436522,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Holly Springs United Methodist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[From Martins Mill go North on FM 1653 approximately 2 miles.<br/><br/><b>Address:</b> North on FM 1653 about 2 miles, Martins Mill<br/><br/><b>County:</b> Van Zandt<br/><br/><b>Marker Text:</b> HOLLY SPRINGS UNITED METHODIST CHURCH LOCATED 10 MILES SOUTHEAST OF CANTON IN VAN ZANDT COUNTY, THE HOLLY SPRINGS UNITED METHODIST CHURCH HAS SERVED THE COMMUNITY FOR OVER 160 YEARS. THE CHURCH WAS ORGANIZED IN 1852 AND IS NAMED FOR THE NATIVE HOLLY TREES AND FRESH WATER SPRINGS NEAR THE ORIGINAL SITE OF THE CHURCH, TWO MILES WEST OF THE CURRENT LOCATION. THE ORIGINAL STRUCTURE WAS A SMALL BOARD BUILDING USED FOR BOTH CHURCH AND SCHOOL WHERE MEMBERS RELIED ON COMMUNITY LIVING AND FARMING. IT IS ONE OF THE OLDEST CHURCHES OF ANY DENOMINATION IN THE AREA. IN 1859, MEMBERS DECIDED TO MOVE TO THE PRESENT LOCATION, WHERE IT CONTINUES TO BE AN INFLUENTIAL SPIRITUAL BEACON IN THE COMMUNITY. (2014)]]></description>
-    <Point><coordinates>-95.7737793453384,32.4368959883635,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Ingram Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[FM 279, 5 mi. E of Edom<br/><br/><b>Address:</b> Edom<br/><br/><b>County:</b> Van Zandt<br/><br/><b>Marker Text:</b> Stephen Ingram, who served in the U. S. Army in the second Seminole War (1835-1842), moved to Van Zandt County with his wife Elizabeth (McKleroy) and their family in 1850, building log homes on this site by the Tyler-Porter's Bluff Road. Stephen Ingram's burial in 1858 was the first in the Ingram Cemetery. He was soon joined by two granddaughters, infants of Mary (Ingram) and David Cade. The cemetery land was given to the descendants of Stephen Ingram by his son James in 1897. From a count of 56 graves in 1997, there are two Civil War veterans (sons of Stephen Ingram), four veterans of World Wars I and II, and two Korean War veterans. (1998) Incise on base: Polly L. Martin, Historian]]></description>
-    <Point><coordinates>-95.5295434943489,32.3640322515217,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Lexie Dean Robertson</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[Martins Mill, 301 FM 1861<br/><br/><b>Address:</b> 301 FM 1861, Martins Mill<br/><br/><b>County:</b> Van Zandt<br/><br/><b>Marker Text:</b> Educator and noted poet, Lexie Dean Robertson, was the first native born Texan to be named Poet Laureate of Texas (1939-41). Born in Lindale (Smith co.) to educators Alexander Green and Lena (Ansley) Dean, Lexie and her family moved to Martin’s Mill shortly after her birth. Her father opened a school here, naming it Lexie Academy after his eldest daughter. Lexie spent much of her formative years in Martin’s Mill, before living in Grand Saline and various other communities. She graduated from Canton High School at the age of 15 and began attending North Texas State Normal College (now the University of North Texas), where she met her future husband, James Franklin Robertson. The couple taught in Texas and Oklahoma, before settling in Rising Star (Eastland Co.), where Lexie worked as a school principal. By the mid-1920s, Robertson left the education field to focus on her writing career. Known for her homespun poetry, Robertson was published in various publications nationwide and released her first volume of poetry, Red Heels, in 1928. She followed the popular anthology by releasing I Keep a Rainbow (1932), Acorns on the Roof (1939), and Answer in the Night (1948). In 1939, a special Texas State Legislative Committee named Robertson Texas Poet Laureate. She also participated in literary clubs and in 1944, was named Poet Laureate of the Texas Federation of Women’s Clubs. Lexie Dean Robertson died unexpectedly in Abilene (Taylor Co.) in 1954. She left behind a legacy of literature through the poems read by Texas schoolchildren of all ages and by readers throughout the nation and world. (2010)]]></description>
-    <Point><coordinates>-95.7902597535872,32.4150624278231,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Mars Community</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[7 mi. S of Ben Wheeler on FM 773<br/><br/><b>Address:</b> 7 mi. S of Ben Wheeler on FM 773, Ben Wheeler<br/><br/><b>County:</b> Van Zandt<br/><br/><b>Marker Text:</b> Mars Community A settlement known as Mars flourished at this crossroads from the 1880s until about 1930. The intersection of the Tyler-Porter's Bluff Road (now FM 2339) and the Canton-Athens Road (now FM 773) provided a likely site for a community to develop. Early settlers in the area included John Ammons and his son-in-law, Henry Washington Brown, who arrived in 1869 and purchased 320 acres of land. By 1871, Ammons had deeded two of his acres to the Pleasant Ridge Church and school for constructing a church building and schoolhouse. Wheat was the original crop that area farmers grew, but cotton soon replaced it as the primary crop. H. W. Brown built a cotton gin and grist mill for the community, and a blacksmith shop and two mercantile stores soon followed. Subsequent cotton gin operators included T. J. Bristow, E. P. Miller, W. R. Dyer and W. W. McWilliams. According to local tradition, the mercantile operations were run by H. W. Brown, Thomas Hobbs, T. O Wells, W. A. "Algie" Harville, Sr., and J. W. Barefoot. In 1891, a post office was established to serve the settlement. Originally called Acme, the station's name was changed seven years later to mars to reflect the name of the community. A declining population caused the post office to close in 1907 and the school to consolidate with the Bois D'Arc School in 1916. Although little physical evidence remains of the Mars Community, its history helps illustrate the story of cotton gin settlements in Texas. (2001)]]></description>
-    <Point><coordinates>-95.7260627688504,32.3571077796183,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Morris Cemetery</name>
@@ -17821,28 +17400,10 @@ Baptist Church, 1.3 miles off hwy 19<br/><br/><b>Address:</b> Cool Springs Cemet
     <Point><coordinates>-95.8946313981468,32.4009769504839,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Mt. Zion C. M. E. Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[12.8 miles southeast of Ben Wheeler at SH 64, in the Redland community<br/><br/><b>Address:</b> 150 CR 4823, Ben Wheeler vicinity<br/><br/><b>County:</b> Van Zandt<br/><br/><b>Marker Text:</b> Members of the Redland, Bethlehem, Prairie Creek and Chandler communities met near this site on Ephraim and Malinda Curtis' farm to organize the Mt. Zion Church in 1874. The congregation provided spiritual assistance, community outreach and encouragement to those needing it during the tumultuous reconstruction era after the Civil War. The Rev. M. L. Ragsdale served as first pastor. In 1877, Ephraim and Malinda Curtis deeded part of their land to the trustees of Mt. Zion for the purpose of constructing a building for worship and fellowship. By 1898, more room was needed, which led Peter Hill to provide land at this site for a larger building, constructed during the pastorate of the Rev. L. E. Craig (1890-1894). Over the years, additional facilities were provided to accommodate the growing congregation, with a third new sanctuary completed in 1990. Throughout its history, Mt. Zion C. M. E. Church has been a focal point for Redland and surrounding communities. A number of its members have gone on to become ordained ministers. The fellowship serves as a significant part of the area's religious and cultural history. (2001)]]></description>
-    <Point><coordinates>-95.500779,32.375223,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Oak Hill Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[<b>Address:</b> Edgewood<br/><br/><b>County:</b> Van Zandt]]></description>
     <Point><coordinates>-95.8902279897308,32.6971052306673,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Prairie Springs Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[2 mi. W of Ben Wheeler on SH 64<br/><br/><b>Address:</b> Ben Wheeler<br/><br/><b>County:</b> Van Zandt<br/><br/><b>Marker Text:</b> Associated for many years with the Prairie Springs Methodist Episcopal Church, South, this cemetery dates to 1866, when the infant grandson of R. W. Berry was buried here. Berry formally deeded land for the graveyard in 1880, although several other burials took place here before that time. The Prairie Springs Church moved to the town of Ben Wheeler (2 mi. SE) in 1893, but title to the cemetery was not formally transferred to the Prairie Springs Cemetery Association until 1949. The large graveyard is the burial ground for many of the area's pioneers and their descendants. (1985)]]></description>
-    <Point><coordinates>-95.7283751812649,32.4641239407073,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Roseland Plantation Home</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[From Tyler about 11 mi. W on US 64 (on south side of road) - Burwell Hambrick / W. C. Windsor home, just west of Smith County line<br/><br/><b>Address:</b> Edom<br/><br/><b>County:</b> Van Zandt<br/><br/><b>Marker Text:</b> Built 1854 by B. H. Hambrick, from Virginia. Headquarters for 3,000-acre property. Colonial architecture. Pegged mortise and tenon construction. Joists are 48-ft. timbers. Bricks were handmade on the plantation. Site, halfway between Dallas and Shreveport, at times served as overnight stagecoach stop and change station for horses. An early-day social center. Restored in 1954 by Mrs. W. C. Windsor. Recorded Texas Historic Landmark, 1966]]></description>
-    <Point><coordinates>-95.5141582095654,32.3811068433446,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Site of C. W. Morris Cotton Gin</name>
@@ -17861,12 +17422,6 @@ Baptist Church, 1.3 miles off hwy 19<br/><br/><b>Address:</b> Cool Springs Cemet
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[5 mi. N of Edgewood on FM 859; W on CR 3701<br/><br/><b>Address:</b> Edgewood<br/><br/><b>County:</b> Van Zandt<br/><br/><b>Marker Text:</b> Small community was settled by the 1870s; the first school was opened one-half mile east of this site about 1889. A Baptist church was organized in 1895. Three years later Willis R. Henson donated land for a cemetery on this site; its first recorded burial was that of Mrs. Mary Allen. A post office was established in the mercantile store of William Henry Luster in January 1900. Despite closure of the post office in 1907, the town continued to thrive, boasting a Church of Christ and a Methodist church, a drug store, doctor's office, barber shop, photographer, gin, grist mill, blacksmith and woodworking shop. Two churches merged with congregations in nearby Edgewood in the 1930s and 1940s and the school merged with the Edgewood school in 1949. The cemetery and Baptist church were all that remained of Small in 1999. (1999)]]></description>
     <Point><coordinates>-95.8559590471964,32.7474301145898,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Stanger Springs Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[3.5 mi. E of Ben Wheeler on CR 4614<br/><br/><b>Address:</b> Ben Wheeler<br/><br/><b>County:</b> Van Zandt<br/><br/><b>Marker Text:</b> Organized in July 3, 1875, and born of the Bacon Presbytery in the Cumberland Presbyterian Church, Stanger Springs Church began with 27 charter members under the leadership of the Rev. J. W. Vance. The church building, originally made of pine and sweetgum boxing planks, stood on land owned by Eliza and John Stanger. Also on the Stanger land, directly across from this site, stood the Stanger school, known as the Union Grove School, until 1929. The turn of the century brought many changes. In 1889, local Methodists began worshipping here. The two denominations shared their resources equally. Many families claimed both Presbyterian and Methodist members for over a century. "Ruf" Stanger deeded the Stanger land to the church and school in 1896. The Bacon Presbytery became part of the Presbyterian Church U.S.A. in 1900. In 1956, a new brick church was built. The 1950s also saw the origin of an annual homecoming on the second Sunday in September. An additional acre of land was deeded to the church by two former members in 1992. Non-denominational since June 1, 1995, the members of the renamed Stanger Springs Community Church continue such programs as a Christmas Mission Fund. (1997)]]></description>
-    <Point><coordinates>-95.6636207459382,32.4243324689471,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>T. Z. Woodhouse Residence</name>

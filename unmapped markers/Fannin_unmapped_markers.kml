@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Fannin County — Unmapped Historical Markers</name>
-  <description>THC markers in Fannin County without an HMDB id (isMissing excluded). 23 with THC coords; 0 geocoded from address; 4 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Fannin County without an HMDB id (isMissing excluded). 20 with THC coords; 0 geocoded from address; 4 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -25,12 +25,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[from Leonard take SH 78 west 3 miles to FM 981; then north on FM 981 1.5 miles<br/><br/><b>Address:</b> 1025 FM 981, Leonard<br/><br/><b>Marker Text:</b> supplemental plaque: Blanton Chapel founded 1872 by Benjamin J. Blanton]]></description>
     <Point><coordinates>-96.293532154678,33.3971540995198,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Dial United Presbyterian Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[across from Dial Cemetery on FM 824<br/><br/><b>Address:</b> 8491 FM 824, Dial<br/><br/><b>Marker Text:</b> Successor to Bethel Society, founded with 26 charter members in 1846 as first Presbyterian church in Bethel (present Dial) community. Early services were held in a one-room log school shared by all denominations. The first Sunday School was organized on January 27, 1874. The first church building was dedicated in 1900 on land given by James Dial, prominent citizen. In 1958 "United" was added to name after two branches of the Presbyterian church throughout America were united. The present church was built in 1925, using materials from first structure. RTHL - 1969]]></description>
-    <Point><coordinates>-95.869788,33.498132,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>First Baptist Church of Trenton</name>
@@ -121,18 +115,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[north side of town on FM 824<br/><br/><b>Address:</b> Dial<br/><br/><b>Marker Text:</b> School in this community was held 1840-80 in a log cabin used also for church and community activities. Cotton gin and grist mill of Dial family attracted settlers. Dial Post Office opened May 24, 1880. In July 1880 a site was provided for academy which gained renown under a superior educator, Robert W. Lane (1825-91), a Confederate veteran. One of later (1903-05) teachers in Dial community was the Hon. Sam Rayburn (1882-1961), United States Congressman from Texas 1913-61, who set a record of 17 years as Speaker of the House of Representatives.]]></description>
     <Point><coordinates>-95.869519,33.496813,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Site of Fort Lyday</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[FM 904, north of CR 3625<br/><br/><b>Address:</b> FM 904, Ladonia<br/><br/><b>Marker Text:</b> Early Texas pioneer Isaac Lyday built a fort in this area soon after settling here in 1836. The compound, located .75 mi. E. and .5 mi. N. of the old Lyday Crossing on the North Sulphur River, consisted of living quarters, storerooms, and a large community well. Many local families gathered inside the fort during Indian raids. Due to an increase in these raids, the area was almost abandoned by Anglo settlers until Texas Ranger Captain William B. Stout arrived in 1838 to organize a Ranger force. Lyday was elected captain of the company and served until 1839. Fort Lyday continued to shelter settlers until the raids subsided ca. 1843, and the fort was eventually abandoned. (1983)]]></description>
-    <Point><coordinates>-95.876905464054,33.4738305794117,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Site of Hockaday Homestead</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[.5 miles east of FM 904 and FM 64 intersection on FM 64. Marker reported damaged and in storage Jul. 2015.<br/><br/><b>Address:</b> Pecan Gap<br/><br/><b>Marker Text:</b> After a noted career as an educator and founder of Giles Academy (4 mi. east), Virginia-born Thomas Hart Benton Hockaday (1835-1918) bought more than 280 acres in this area in 1870. He farmed the land and built and operated a cotton gin. He later sold much of the property but maintained an eighty-acre homestead on this site for his wife Maria and their seven children. Following Maria's death in 1881, he married Misouri Bird in 1892. Hockaday sold his property to Laurence Pickard in 1916 and moved to Ladonia (4.5 mi. west) where he spent the remaining two years of his life. Pickard moved the Hockaday house in 1921 and divided it into rent houses for the farm's employees. Although the house itself is gone, the existing barn was constructed from Hockaday's cotton gin. T. H. B. Hockaday's youngest child, Ela (1875-1956), followed her father's footsteps into education. In 1913, at the peak of a teaching career that began at age eighteen, she established the Hockaday School in Dallas. In the thirty-three years she was with the institution, the Hockaday School earned national recognition as an excellent college preparatory school for girls. Ela Hockaday was instrumental in the founding of the Hockaday Alumnae Association which continues to carry on the Hockaday tradition. (1981, 1998)]]></description>
-    <Point><coordinates>-95.869072,33.43726,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Site of Steger Opera House</name>

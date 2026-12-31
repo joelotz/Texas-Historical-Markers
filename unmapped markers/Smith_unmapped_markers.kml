@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Smith County — Unmapped Historical Markers</name>
-  <description>THC markers in Smith County without an HMDB id (isMissing excluded). 21 with THC coords; 0 geocoded from address; 7 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Smith County without an HMDB id (isMissing excluded). 15 with THC coords; 0 geocoded from address; 7 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -21,28 +21,10 @@
     <Point><coordinates>-95.0852061117719,32.5007149440101,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Bascom Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[from Loop 323 in Tyler go 3.1 mi. east on SH 64, then 1.85 mi. south on FM 848 to cemetery<br/><br/><b>Address:</b> Tyler<br/><br/><b>Marker Text:</b> Bascom was settled in the mid-1840s and named for a Tennessee Methodist bishop by early settler Lazariah Smith. Burials took place just north of this site until 1857 when one acre west of the Tyler to Henderson Road (present-day FM 848) and two acres east of the road were set aside for cemetery purposes. Graves from the early site were reinterred in Bascom Cemetery. The first recorded burial was that of John Pinkerton in 1851. Included among the more than 2,000 interments are those of the area's earliest settlers and their descendants and at least one veteran of the War of 1812.]]></description>
-    <Point><coordinates>-95.2085422822324,32.2967492051877,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Bascom United Methodist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[in front of church, located on the east side of FM 848, just north of the intersection of CR 262 and FM 848<br/><br/><b>Address:</b> 12565 FM 848, Tyler]]></description>
-    <Point><coordinates>-95.374848,32.419986,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>Bullard Cemetery</name>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[FM 344 West<br/><br/><b>Address:</b> Bullard<br/><br/><b>Marker Text:</b> Established c. 1870. Historic Texas Cemetery-2001]]></description>
     <Point><coordinates>-95.331806,32.134079,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Cedar Street United Methodist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 1420 N. Church at Cedar St., Tyler<br/><br/><b>Marker Text:</b> This congregation traces its history to a Sunday School organized in 1887 in one of the new suburban neighborhoods north of Tyler. Created to serve people living away from the town's central Methodist Church (now Marvin United Methodist Church), the Sunday School classes met in homes until September 1888, when a new congregation was organized under the leadership of the Rev. Lacy Boone. First known as Tyler City Mission, the congregation met for worship services in private homes until this property was acquired and construction was begun on a sanctuary in early 1889. The church was renamed Cedar Street Methodist Church in the 1890s. As the congregation continued to grow, it became an integral part of its neighborhood. A new sanctuary was completed in 1916, and additional facilities were built in succeeding years. Continued growth resulted in the construction of a larger auditorium in 1948. Throughout its history, Cedar Street United Methodist Church has been closely associated with the neighborhood. Its membership has fluctuated in response to economic and physical changes in the surrounding area. It continues to serve a diverse membership and remains an important part of the city of Tyler.]]></description>
-    <Point><coordinates>-95.2973690118016,32.3644334650253,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>El Bethel Missionary Baptist Church</name>
@@ -75,18 +57,6 @@
     <Point><coordinates>-95.3322273887863,32.2242614153627,0</coordinates></Point>
   </Placemark>
   <Placemark>
-    <name>Hawthorne Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[W of Noonday on CR 1261, then N on FM 2661, then W on CR 1194 to end of road<br/><br/><b>Address:</b> CR 1194, Noonday<br/><br/><b>Marker Text:</b> Mississippi natives William and Emily Hawthorne moved to this area with their family in 1867. In the 1870 census, they were recorded as having ten children. This cemetery takes its name from the Hawthornes, although their name does not appear on any of the gravestones. Several, however, are only marked with initials. The first documented burial at the site is that of J.W. Adams (1879-1882), son of T.T. and M.J. Adams. Others from the area were interred here, with family names including Cone, Gandy, Glaze, Lewis, Jones, McCoy, Oldham, Templeton, Thedford, Turman and Williams. William Turman bought the property surrounding the burial ground in 1914, and the Turman family cared for the cemetery for many years, holding an annual cleaning and dinner; that was discontinued in 1957 as the Turman family began holding annual reunions. The family deeded the site in 1982 to the Noonday Cemetery Association, which continues to maintain the grounds and oversee the cemetery's operations. Known also as Turman Cemetery, the burial ground is a link to the area's pioneers and their families. Historic Texas Cemetery - 2004]]></description>
-    <Point><coordinates>-95.4593487610881,32.2379883267993,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Hebron Baptist Church</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[11151 CR 384 (Old Longview Rd.<br/><br/><b>Address:</b> 11151 CR 384 (Old Longview Rd.), Tyler<br/><br/><b>Marker Text:</b> Although it may have been established earlier, Hebron Baptist Church petitioned to join the Cherokee Baptist Association in 1859. One of the congregation's petitioners, Reverend William H. Ray, helped to organize many area Baptist churches, including First Bpatist Church of Tyler, First Baptist Church of Winona and Harris Creek Baptist Church. Prior to 1891, two acres had been acquired by the congregation and another acre was added in 1901 when W.H. Cousins sold the property to trustees elected to represent the people of the Hebron community. This new property and the original two acres with an existing building were designated for use by the church and also as a school. In 1936, after the closing of the school, the three acres were sold to church trustees for exclusive use by the Hebron Baptist congregation. Community outreach has always been an important part of church activities. Many social events such as fish fries, hamburger and hot dog suppers and fall festivals have been hosted by the church for the community. The church has also established a food pantry and a clothes pantry for those in need. Active youth programs and a vacation Bible school have been established. Mission work is also important to the church. The congregation supports and orphanage in Monterrey, Mexico, and also supports a mission in the Philippines. Today, Hebron Baptist Church continues as a vital religious center to those in the surrounding community.]]></description>
-    <Point><coordinates>-95.2248694514893,32.3810929375335,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
     <name>[PENDING] Mason Cemetery</name>
     <styleUrl>#pending</styleUrl>
     <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/><b>Address:</b> 21820 CR 252, Arp]]></description>
@@ -103,12 +73,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Harris Creek Cemetery<br/><br/><b>Address:</b> 13720 Harris Creek Church Road, Winona<br/><br/><b>Marker Text:</b> (1807-1859) Came to Texas, 1833. Became a soldier in the Texas army, 1836. Was commissioned Lieutenant of Rangers by Sam Houston, President of Texas. Fought for Texas during the Vasquez and Woll invasions. Had horse shot from under him in Battle of the Hondo. Resided in Smith County at its organization, 1846. His wife Mariah was a charter member of Harris Creek Baptist Church. Wren died here in Mount Carmel community August 28, 1859. Incise on back: Erected by grandsons of Nicholas Wren]]></description>
     <Point><coordinates>-95.2174764663427,32.4667238112055,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Noonday Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> Noonday<br/><br/><b>Marker Text:</b> Established ca. 1890 Historic Texas cemetery – 2009]]></description>
-    <Point><coordinates>-95.3956800000991,32.2459200003406,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Seven League Cemetery</name>

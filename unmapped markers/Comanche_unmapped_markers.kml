@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Comanche County — Unmapped Historical Markers</name>
-  <description>THC markers in Comanche County without an HMDB id (isMissing excluded). 18 with THC coords; 0 geocoded from address; 12 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Comanche County without an HMDB id (isMissing excluded). 14 with THC coords; 0 geocoded from address; 9 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -31,12 +31,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[12 miles south on SH 16 to Mt. Creek Ranch on east side of road (marker is on chimney).<br/><br/><b>Address:</b> Comanche vicinity<br/><br/><b>Marker Text:</b> 1855. Lumber hauled from Waco by ox wagon. Local stone. Place of county's first wedding. Recorded Texas Historic Landmark, 1965]]></description>
     <Point><coordinates>-98.5226371539826,31.7429123507236,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Cyrus Campbell</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[De Leon City Cemetery, Weatherford and Reynosa Streets, De Leon.<br/><br/><b>Address:</b> DeLeon<br/><br/><b>Marker Text:</b> (October 11, 1810 - September 12, 1883) A blacksmith by trade, Cyrus Campbell migrated to Texas in 1828. He performed a number of jobs for the Republic of Texas, including the making of leg irons for Mexican General Antonio Lopez de Santa Anna after his capture at San Jacinto in 1836. Married twice, Campbell moved to De Leon in 1883 and was active in the Methodist Church. According to tradition, he chose the site for the De Leon Cemetery. His was the first grave here. Recorded - 1981]]></description>
-    <Point><coordinates>-98.544395,32.110142,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>First Comanche County Courthouse</name>
@@ -73,24 +67,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[From Comanche, take FM 2247 north about 2.5 miles to church (east side of road).<br/><br/><b>Address:</b> Comanche vicinity<br/><br/><b>Marker Text:</b> Organized under a brush arbor, with 21 charter members, Oct. 16, 1892. First pastor, F. M. Herring, and E. M. Moore, Jesse Cunningham and C. C. McCurdy composed the presbytery. Will Dewitt gave land, Nov. 26, 1892, on which the first building was dedicated, May 1893. Tabernacle was built in 1906 and present church, 1913. The charter members were The Revs. and Mmes. Frank Herring and Jim Fagan; Messrs. and Mmes. Will Dewitt, Jake Hodges, John Cameron, Dave Coker, Alfred Loftis and J. A. Payne; also Mrs. E. B. Farmer, Beckie Leech, Green West, Cordelia McNutt, Z. K. Smith. (1969)]]></description>
     <Point><coordinates>-98.6114966912795,31.9362321525539,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Nineveh Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[From Sipe Springs, 5 mi. E to NE corner of FM 587 and CR 170.<br/><br/><b>Address:</b> FM 587, Sipe Springs<br/><br/><b>Marker Text:</b> Settlement in the community that became known as Nineveh began as some southerners moved west after the close of the Civil War. In 1886, Hezekiah Bellamy gave two acres for a school and cemetery around this site. A young schoolmaster who was a graduate of Harvard University in Massachusetts named the school and cemetery for Nineveh in ancient Assyria. The first person to be interred here was Elizabeth McNeely (1804-1890). Her granddaughter, Minnie McNeely Dukes (1885-1972), was a teacher and community leader at Ninevah, and the Dukes family has maintained the historic graveyard. The area around the cemetery gradually became known as Old Nineveh. There are about 24 graves in the cemetery, including those of members of several pioneer Comanche County families. (2000)]]></description>
-    <Point><coordinates>-98.711786,32.106104,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Oakland Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[From Sipe Springs, 5 mi. E on FM 587 then 2 mi. N on CR 170, at NW corner of CR 170 and CR 195<br/><br/><b>Address:</b> CR 170, Sipe Springs<br/><br/><b>Marker Text:</b> Settlement of Oakland community, which was named for the abundant live oak trees in the area, began in the early 1860s. H. S. Anglin and Sarah Frances Weaver were married in 1872, and they moved to Oakland in 1875. Brother Anglin, as H. S. was known, was a circuit riding Methodist minister who built the church in Oakland while also serving nine churches in nearby communitites. The first burial on this site took place in May 1891 upon the death of Willey N. Burleson. Three months later H. S. and Sarah Anglin deeded the two acres on which the church and burial gound were located to church trustees to serve Oakland and the surrounding communities of Sipe Springs, Duster, Beattie and Gorman. In 1907 the Anglins conveyed two more acres of land to cemetery trustees D. N. Burleson, L. C. Echols and T. J. Munn and their successors. Sarah Weaver Anglin died in 1928 and H. S. Anglin died in 1931; both are interred in the Oakland Cemetery. Others buried here incude members of the Anglin, Brooks, Couch, Dennis, Dukes, Echols, Foote, Hadaway, Hamlin, Hasley, Little, Munn, Poyner, Sexton, Sutton and Underwood families. The Oakland Cemetery Association was organized in 1976. By 1998 the burial ground occupied five acres. The graves include those of more than 40 veterans of World War I and World War II. The cemetery continues to serve Oakland and the surrounding communities and remains a record of the pioneers of Comanche County. (1999)]]></description>
-    <Point><coordinates>-98.711884,32.142443,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>[PENDING] Old De Leon Cemetery</name>
-    <styleUrl>#pending</styleUrl>
-    <description><![CDATA[<b>⚠ PENDING — marker may not yet be installed at this location.</b><br/><br/>Marker pending, in production as of Sep. 2021.<br/><br/><b>Address:</b> 100 S. Festival Lane, DeLeon]]></description>
-    <Point><coordinates>-98.526342,32.112601,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Site of Indian Creek Community</name>

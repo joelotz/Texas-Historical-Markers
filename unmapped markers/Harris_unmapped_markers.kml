@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Harris County — Unmapped Historical Markers</name>
-  <description>THC markers in Harris County without an HMDB id (isMissing excluded). 55 with THC coords; 0 geocoded from address; 13 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Harris County without an HMDB id (isMissing excluded). 54 with THC coords; 0 geocoded from address; 13 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -321,12 +321,6 @@ HISTORIC TEXAS CEMETERY – 2009]]></description>
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[Houston, 25 Courtlandt Place<br/><br/><b>Address:</b> 25 Courtlandt Place, Houston<br/><br/><b>Marker Text:</b> THIS HOUSE, THE ONLY ONE OF GEORGIAN REVIVAL STYLE IN COURTLANDT PLACE, IS AN EXAMPLE OF THE EARLY 20TH CENTURY RESIDENTIAL WORK OF FORT WORTH FIRM SANGUINET AND STAATS. THE RED BRICK VENEERED HOUSE FEATURES A FRONT ENTRY PORTICO WITH FULL ENTABLATURE SUPPORTED BY SLENDER COLUMNS WITH COMPOSITE CAPITALS. UNDERWOOD NAZRO, HIS WIFE CLARA, AND THEIR TWO CHILDREN LIVED HERE FROM 1916-28. NAZRO WAS VICE-PRESIDENT OF THE GULF OIL COMPANY AND ALSO DID BUSINESS IN FINANCE AND COMMUNITY INVESTMENT. BANKER IKE McFARLAND AND HIS WIFE, PRESERVATIONIST MAE WYNN McFARLAND, LIVED HERE FROM 1940-69.]]></description>
     <Point><coordinates>-95.38286,29.743508,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Vollmer Cemetery</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[6618 Cindy Lane<br/><br/><b>Address:</b> 6618 Cindy Lane, Houston<br/><br/><b>Marker Text:</b> VOLLMER CEMETERY, ESTABLISHED 1848, HISTORIC TEXAS CEMETERY – 2007]]></description>
-    <Point><coordinates>-95.434156,29.795562,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>W. T. Carter, Jr., House</name>

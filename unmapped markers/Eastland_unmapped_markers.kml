@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Eastland County — Unmapped Historical Markers</name>
-  <description>THC markers in Eastland County without an HMDB id (isMissing excluded). 19 with THC coords; 0 geocoded from address; 2 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
+  <description>THC markers in Eastland County without an HMDB id (isMissing excluded). 17 with THC coords; 0 geocoded from address; 1 omitted (no usable address). Orange pins are isPending=True — the marker may not be installed yet.</description>
   <Style id="normal">
     <IconStyle>
       <Icon><href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href></Icon>
@@ -19,12 +19,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[8 mi. NW of Desdemona on FM 2214; 1 mi. N on FM 571; 1.2 mi. W. on CR 483<br/><br/><b>Address:</b> Desdemona vicinity<br/><br/><b>Marker Text:</b> The earliest Anglo settlers in this area were drawn together by the harsh life they found in Texas. William Mansker, who came to Texas with his family in the mid-19th century, set aside a portion of his land for use as a school and community cemetery. The first burial in Alameda Cemetery is the subject of some debate. One legend tells of a baby stolen by a large panther; another pertains to Amanda Elizabeth (Henshaw) Coffer, identified on a plaque in the cemetery as Martha Coffee, said to have been killed by Indians in 1860, at Alameda community's peak. In the late 19th century the Alameda Cemetery Association was formed. A tabernacle and community center was erected inside the cemetery. In 1911, E. L. Reid bought the Mansker land and deeded approximately 5 acres to the Alameda Cemetery Association. Though the community of Alameda had dwindled to only four homes near the cemetery by 1936, the cemetery continued to thrive. A 1996 count revealed 879 graves, several marked only by rocks, in seven acres. Veterans of several American and international wars and conflicts are interred here. Family clusters like that of the Bell children, four of whom died in 1877, testify to the conditions endured by these pioneers. Alameda Cemetery is still in use. (1998)]]></description>
     <Point><coordinates>-98.646108,32.332186,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Burkett House</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 1301 S. Mulberry St., Eastland<br/><br/><b>Marker Text:</b> Joe Burkett, who with his brother and father discovered and cultivated the original Burkett pecan tree in 1900, was a school teacher, county official, and state legislator. He and his wife Fannye Pullig Burkett built this home in 1919 and 1920. It originally included a large farm lot with outbuildings. The Foursquare house was modified by new owners in the 1930s to reflect the Romantic period revival styles popular in that era. The stucco finish, low hipped tile roof with overhanging eaves, front porch, and porte cochere contribute to the home's Spanish Colonial Revival appearance. Recorded Texas Historic Landmark - 1998]]></description>
-    <Point><coordinates>-98.8200498398586,32.3889307420647,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Christ Lutheran Cemetery</name>
@@ -79,12 +73,6 @@
     <styleUrl>#normal</styleUrl>
     <description><![CDATA[From Carbon take FM 2526 west about 6.3 miles to church.<br/><br/><b>Address:</b> Carbon vicinity<br/><br/><b>Marker Text:</b> Eight charter members met in the Old Pleasant Hill Schoolhouse in 1892 and organized the Pleasant Hill Baptist Church. The congregation joined the regional Cisco Baptist Association in 1893 and organized a Sunday school the following year. Although the first church structure, built in 1905, was destroyed by fire later that year, another was erected in 1906. A new structure was built in 1945. Several pastors of this church have also held eminent positions at institutions of higher learning in the area. This congregation has remained active in community and missionary programs. (1992)]]></description>
     <Point><coordinates>-98.932027,32.277336,0</coordinates></Point>
-  </Placemark>
-  <Placemark>
-    <name>Prairie Oil and Gas Company Housing</name>
-    <styleUrl>#normal</styleUrl>
-    <description><![CDATA[<b>Address:</b> 1201 S. Seaman, Eastland<br/><br/><b>Marker Text:</b> The Eastland County oil boom, 1917-1922, prompted construction of many of Eastland's substantial public and residential structures. Prairie Oil and Gas Company began oil exploration in the county, and in 1919 erected housing in this area for their company officials. W.I. Clark, the Eastland Superintendent, occupied this two-story structure, which was typical of 2 other company houses located directly north of this residence, one of which still stands. Sinclair Oil Co. purchased the operation in 1932 and in 1935 sold these houses to individuals. (1983)]]></description>
-    <Point><coordinates>-98.8183499628295,32.3899296082742,0</coordinates></Point>
   </Placemark>
   <Placemark>
     <name>Ranger National Guard Armory and the Barrow Gang</name>
